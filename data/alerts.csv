@@ -8937,3 +8937,10 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T21:42:02+00:00,FORM_144,NBIX,"NEUROCRINE BIOSCIENCES, INC.",proposed sale $1.25M,1248265,,https://www.sec.gov/Archives/edgar/data/1776977/000195004726011643/0001950047-26-011643-index.htm,LOW
 2026-11-30T21:42:02+00:00,FORM_144,RGS,REGIS CORP,proposed sale $11K,11131,,https://www.sec.gov/Archives/edgar/data/1910507/000195917326008408/0001959173-26-008408-index.htm,LOW
 2026-11-30T21:46:53+00:00,FORM_144,VVV,VALVOLINE INC,proposed sale $257K,256564,,https://www.sec.gov/Archives/edgar/data/1809539/000195917326008409/0001959173-26-008409-index.htm,LOW
+2026-11-30T21:51:46+00:00,INSIDER_BUY,LINC,LINCOLN EDUCATIONAL SERVICES CORP,BURKE JAMES J JR $319K,318750,5,https://www.sec.gov/Archives/edgar/data/1286613/000128661326000102/0001286613-26-000102-index.htm,MEDIUM
+2026-11-30T21:51:48+00:00,FORM_144,CDRE,"Cadre Holdings, Inc.",proposed sale $42.51M,42511170,,https://www.sec.gov/Archives/edgar/data/1860543/000110465926132846/0001104659-26-132846-index.htm,MEDIUM
+2026-11-30T21:51:49+00:00,FORM_144,ALRM,"ALARM.COM HOLDINGS, INC.",proposed sale $3.16M,3161301,,https://www.sec.gov/Archives/edgar/data/1642717/000195004726011644/0001950047-26-011644-index.htm,LOW
+2026-11-30T21:51:50+00:00,FORM_144,AMPL,"Amplitude, Inc.",proposed sale $3.33M,3334667,,https://www.sec.gov/Archives/edgar/data/1883022/000195917326008411/0001959173-26-008411-index.htm,LOW
+2026-11-30T21:51:50+00:00,FORM_144,CBLL,"Ceribell, Inc.",proposed sale $3K,3000,,https://www.sec.gov/Archives/edgar/data/2035784/000195917326008410/0001959173-26-008410-index.htm,LOW
+2026-11-30T21:51:51+00:00,FORM_144,PAYC,"Paycom Software, Inc.",proposed sale $319K,319130,,https://www.sec.gov/Archives/edgar/data/2082976/000119312526482175/0001193125-26-482175-index.htm,LOW
+2026-11-30T21:51:51+00:00,FORM_144,ONEW,OneWater Marine Inc.,proposed sale $475K,475000,,https://www.sec.gov/Archives/edgar/data/1789800/000197407826000431/0001974078-26-000431-index.htm,LOW
