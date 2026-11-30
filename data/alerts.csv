@@ -8823,3 +8823,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T14:47:01+00:00,FORM_144,CCEP,COCA-COLA EUROPACIFIC PARTNERS plc,proposed sale $231K,231273,,https://www.sec.gov/Archives/edgar/data/2118061/000197337926000385/0001973379-26-000385-index.htm,LOW
 2026-11-30T14:51:48+00:00,FORM_144,CARL,"CARLSMED, INC.",proposed sale $5K,4808,,https://www.sec.gov/Archives/edgar/data/2147819/000195917326008375/0001959173-26-008375-index.htm,LOW
 2026-11-30T14:51:49+00:00,FORM_144,ANF,ABERCROMBIE & FITCH CO /DE/,proposed sale $92K,92195,,https://www.sec.gov/Archives/edgar/data/1923467/000195917326008374/0001959173-26-008374-index.htm,LOW
+2026-11-30T14:56:41+00:00,FORM_144,VREX,Varex Imaging Corp,proposed sale $150K,149770,,https://www.sec.gov/Archives/edgar/data/1681622/000195917326008376/0001959173-26-008376-index.htm,LOW
