@@ -8807,3 +8807,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-27T22:27:10+00:00,FORM_144,BBY,BEST BUY CO INC,proposed sale $682K,682014,,https://www.sec.gov/Archives/edgar/data/1773763/000195917326008372/0001959173-26-008372-index.htm,LOW
 2026-11-27T22:51:34+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $2.02M,2022780,,https://www.sec.gov/Archives/edgar/data/2135135/000213513526000016/0002135135-26-000016-index.htm,LOW
 2026-11-27T22:56:40+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $8K,7632,,https://www.sec.gov/Archives/edgar/data/2152878/000215287826000006/0002152878-26-000006-index.htm,LOW
+2026-11-30T11:06:38+00:00,FORM_144,CMP,"Compass Minerals International, Inc.",proposed sale $48.12M,48124053,,https://www.sec.gov/Archives/edgar/data/1947799/000119312526480736/0001193125-26-480736-index.htm,MEDIUM
