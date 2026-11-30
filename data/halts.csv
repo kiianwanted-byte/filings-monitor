@@ -309,3 +309,5 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-11-28T02:01:25+00:00,WHLRP,Wheeler REIT Cl B Prfd Stk,T1,News pending,16:50:00.003 11/27/2026,,NASDAQ,yes
 2026-11-28T02:01:25+00:00,NIVFW,NewGenIvf Group Limited Wt,T1,News pending,16:50:00.003 11/27/2026,,NASDAQ,yes
 2026-11-28T02:01:25+00:00,WHLRD,Wheeler Real Estate PrefD,T1,News pending,16:50:00.003 11/27/2026,,NASDAQ,yes
+2026-11-30T12:25:51+00:00,SMMT,Summit Therapeutics Cmn,T3,News and resumption times,06:55:00.000 11/30/2026,07:20 ET 30 Nov (20:20 SGT),NASDAQ,no
+2026-11-30T12:25:51+00:00,POWB,PowerBank Corp Cmn,T1,News pending,03:58:00.020 11/30/2026,,NASDAQ,yes
