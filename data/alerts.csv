@@ -8827,3 +8827,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T15:01:54+00:00,FORM_144,FSLY,"Fastly, Inc.",proposed sale $17K,16750,,https://www.sec.gov/Archives/edgar/data/1517413/000195917326008377/0001959173-26-008377-index.htm,LOW
 2026-11-30T15:07:01+00:00,FORM_144,PGR,PROGRESSIVE CORP/OH/,proposed sale $646K,645589,,https://www.sec.gov/Archives/edgar/data/1898852/000195917326008378/0001959173-26-008378-index.htm,LOW
 2026-11-30T15:31:49+00:00,FORM_144,RDWR,RADWARE LTD,proposed sale $3.05M,3048961,,https://www.sec.gov/Archives/edgar/data/2031729/000194984626000691/0001949846-26-000691-index.htm,LOW
+2026-11-30T15:36:39+00:00,FORM_144,AFG,"American Financial Group, Inc.",proposed sale $407K,407165,,https://www.sec.gov/Archives/edgar/data/1105805/000119312526481156/0001193125-26-481156-index.htm,LOW
+2026-11-30T15:36:40+00:00,FORM_144,TXG,10X Genomics Inc,proposed sale $945K,944722,,https://www.sec.gov/Archives/edgar/data/1786391/000196858226001191/0001968582-26-001191-index.htm,LOW
+2026-11-30T15:36:41+00:00,FORM_144,IHT,INNSUITES HOSPITALITY TRUST,proposed sale $73K,72800,,https://www.sec.gov/Archives/edgar/data/1055365/000194984626000692/0001949846-26-000692-index.htm,LOW
