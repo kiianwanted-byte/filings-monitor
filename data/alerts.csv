@@ -8972,3 +8972,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T22:51:56+00:00,FORM_144,SKWD,Skyward Specialty Insurance Inc.,proposed sale $812K,812150,,https://www.sec.gov/Archives/edgar/data/1936023/000162828026076301/0001628280-26-076301-index.htm,LOW
 2026-11-30T22:51:56+00:00,STAKE_13D,,Brady Todd C,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1579179/000119312526482346/0001193125-26-482346-index.htm,LOW
 2026-11-30T22:56:47+00:00,FORM_144,DHR,DANAHER CORP /DE/,proposed sale $16.02M,16022300,,https://www.sec.gov/Archives/edgar/data/1015014/000119312526482356/0001193125-26-482356-index.htm,LOW
+2026-11-30T23:01:41+00:00,INSIDER_BUY,LOOP,"Loop Industries, Inc.",GEYGAN JEFFREY RICHART $3.23B,3226569526,5,https://www.sec.gov/Archives/edgar/data/1733547/000173354726000004/0001733547-26-000004-index.htm,HIGH
+2026-11-30T23:01:46+00:00,STAKE_13D,,McDonald Robert W. IV,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2167141/000092189526003268/0000921895-26-003268-index.htm,LOW
