@@ -8964,3 +8964,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T22:16:55+00:00,STAKE_13G,,"Dogwood Therapeutics, Inc.","Dogwood Therapeutics, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/1818844/000110465926132870/0001104659-26-132870-index.htm,LOW
 2026-11-30T22:21:50+00:00,FORM_144,TYRA,"Tyra Biosciences, Inc.",proposed sale $940K,940000,,https://www.sec.gov/Archives/edgar/data/2125370/000162828026076286/0001628280-26-076286-index.htm,LOW
 2026-11-30T22:31:55+00:00,STAKE_13G,,Jacobse Justin,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2167617/000216761726000001/0002167617-26-000001-index.htm,LOW
+2026-11-30T22:36:45+00:00,STAKE_13G,,Cizzle Brands Corp,Cizzle Brands Corp (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2105038/000175392626002266/0001753926-26-002266-index.htm,LOW
