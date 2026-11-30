@@ -8850,3 +8850,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T20:21:42+00:00,FORM_144,DGICB,DONEGAL GROUP INC,proposed sale $84K,83624,,https://www.sec.gov/Archives/edgar/data/1320609/000197337926000386/0001973379-26-000386-index.htm,LOW
 2026-11-30T20:21:42+00:00,FORM_144,OKLO,Oklo Inc.,proposed sale $8K,8132,,https://www.sec.gov/Archives/edgar/data/2080717/000195917326008395/0001959173-26-008395-index.htm,LOW
 2026-11-30T20:21:43+00:00,FORM_144,OKLO,Oklo Inc.,proposed sale $8K,7607,,https://www.sec.gov/Archives/edgar/data/2146828/000195917326008394/0001959173-26-008394-index.htm,LOW
+2026-11-30T20:26:55+00:00,FORM_144,LEGH,Legacy Housing Corp,proposed sale $491K,491002,,https://www.sec.gov/Archives/edgar/data/2165383/000100027526000137/0001000275-26-000137-index.htm,LOW
+2026-11-30T20:26:56+00:00,FORM_144,OKLO,Oklo Inc.,proposed sale $46K,45641,,https://www.sec.gov/Archives/edgar/data/2147680/000195917326008397/0001959173-26-008397-index.htm,LOW
+2026-11-30T20:26:56+00:00,FORM_144,TOST,"Toast, Inc.",proposed sale $179K,179124,,https://www.sec.gov/Archives/edgar/data/1860725/000195917326008396/0001959173-26-008396-index.htm,LOW
