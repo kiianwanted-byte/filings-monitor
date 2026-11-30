@@ -3367,3 +3367,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-11-30T23:16:56+00:00,2026-11-26,NMAD,"NOMAD POWER SOLUTIONS, INC.",Holloway Michael Andrew,Director,10000,2.48,24800,18.2,0001493152-26-054706
 2026-11-30T23:26:48+00:00,2026-11-25,DCGO,DocGo Inc.,Burdiek Michael J,Director,70000,0.27,19047,8.8,0001628280-26-076310
 2026-11-30T23:26:48+00:00,2026-11-25,LCTX,"Lineage Cell Therapeutics, Inc.","BROADWOOD PARTNERS, L.P.","Director, 10% owner",4750,0.77,3665,0.0,0000919574-26-008296
+2026-11-30T23:41:52+00:00,2026-11-27,DXYZ,Destiny Tech100 Inc.,"Saba Capital Management, L.P.",10% owner,700,24.02,16814,0.0,0001510281-26-000490
