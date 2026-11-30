@@ -8845,3 +8845,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T18:46:49+00:00,FORM_144,ARW,"ARROW ELECTRONICS, INC.",proposed sale $304K,304200,,https://www.sec.gov/Archives/edgar/data/1307939/000195917326008389/0001959173-26-008389-index.htm,LOW
 2026-11-30T19:16:39+00:00,FORM_144,EHC,Encompass Health Corp,proposed sale $7.96M,7957655,,https://www.sec.gov/Archives/edgar/data/1186879/000195917326008390/0001959173-26-008390-index.htm,LOW
 2026-11-30T19:21:39+00:00,FORM_144,WD,"Walker & Dunlop, Inc.",proposed sale $364K,363539,,https://www.sec.gov/Archives/edgar/data/1507723/000195917326008391/0001959173-26-008391-index.htm,LOW
+2026-11-30T20:11:50+00:00,FORM_144,HUN,Huntsman CORP,proposed sale $319K,319482,,https://www.sec.gov/Archives/edgar/data/1777573/000195917326008392/0001959173-26-008392-index.htm,LOW
