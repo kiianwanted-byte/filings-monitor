@@ -341,3 +341,5 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-11-30T14:46:35+00:00,XIGV,Defiance US 100 Tech Ex Software ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:46:18.190 11/30/2026,,Non NASDAQ,no
 2026-11-30T14:46:35+00:00,BLCK,Corgi Crypto Infrastructure ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:43:53.426 11/30/2026,,Non NASDAQ,no
 2026-11-30T14:51:32+00:00,BLCK,Corgi Crypto Infrastructure ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:49:21.433 11/30/2026,,Non NASDAQ,no
+2026-11-30T14:56:38+00:00,BLCK,Corgi Crypto Infrastructure ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:54:49.603 11/30/2026,,Non NASDAQ,no
+2026-11-30T14:56:38+00:00,XIGV,Defiance US 100 Tech Ex Software ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:51:39.473 11/30/2026,,Non NASDAQ,no
