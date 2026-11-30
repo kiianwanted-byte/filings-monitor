@@ -8843,3 +8843,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T18:06:53+00:00,FORM_144,SFM,"Sprouts Farmers Market, Inc.",proposed sale $63K,62881,,https://www.sec.gov/Archives/edgar/data/1992919/000195917326008387/0001959173-26-008387-index.htm,LOW
 2026-11-30T18:16:45+00:00,FORM_144,TTWO,TAKE TWO INTERACTIVE SOFTWARE INC,proposed sale $118K,117949,,https://www.sec.gov/Archives/edgar/data/1395704/000195917326008388/0001959173-26-008388-index.htm,LOW
 2026-11-30T18:46:49+00:00,FORM_144,ARW,"ARROW ELECTRONICS, INC.",proposed sale $304K,304200,,https://www.sec.gov/Archives/edgar/data/1307939/000195917326008389/0001959173-26-008389-index.htm,LOW
+2026-11-30T19:16:39+00:00,FORM_144,EHC,Encompass Health Corp,proposed sale $7.96M,7957655,,https://www.sec.gov/Archives/edgar/data/1186879/000195917326008390/0001959173-26-008390-index.htm,LOW
