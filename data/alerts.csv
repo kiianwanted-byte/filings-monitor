@@ -8816,3 +8816,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T12:31:38+00:00,STAKE_13D,,Palella Holdings LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2161296/000121390026124667/0001213900-26-124667-index.htm,LOW
 2026-11-30T13:16:39+00:00,FORM_144,CB,Chubb Limited,proposed sale $762K,762040,,https://www.sec.gov/Archives/edgar/data/1439107/000119312526480950/0001193125-26-480950-index.htm,LOW
 2026-11-30T13:56:46+00:00,STAKE_13G,,Womack Financial LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2107079/000210707926000012/0002107079-26-000012-index.htm,LOW
+2026-11-30T14:01:58+00:00,FORM_144,NYAX,Nayax Ltd.,proposed sale $313K,313085,,https://www.sec.gov/Archives/edgar/data/2083020/000197640826000980/0001976408-26-000980-index.htm,LOW
