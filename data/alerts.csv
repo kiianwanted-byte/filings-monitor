@@ -8847,3 +8847,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T19:21:39+00:00,FORM_144,WD,"Walker & Dunlop, Inc.",proposed sale $364K,363539,,https://www.sec.gov/Archives/edgar/data/1507723/000195917326008391/0001959173-26-008391-index.htm,LOW
 2026-11-30T20:11:50+00:00,FORM_144,HUN,Huntsman CORP,proposed sale $319K,319482,,https://www.sec.gov/Archives/edgar/data/1777573/000195917326008392/0001959173-26-008392-index.htm,LOW
 2026-11-30T20:16:53+00:00,FORM_144,OKLO,Oklo Inc.,proposed sale $6K,6409,,https://www.sec.gov/Archives/edgar/data/2164059/000195917326008393/0001959173-26-008393-index.htm,LOW
+2026-11-30T20:21:42+00:00,FORM_144,DGICB,DONEGAL GROUP INC,proposed sale $84K,83624,,https://www.sec.gov/Archives/edgar/data/1320609/000197337926000386/0001973379-26-000386-index.htm,LOW
+2026-11-30T20:21:42+00:00,FORM_144,OKLO,Oklo Inc.,proposed sale $8K,8132,,https://www.sec.gov/Archives/edgar/data/2080717/000195917326008395/0001959173-26-008395-index.htm,LOW
+2026-11-30T20:21:43+00:00,FORM_144,OKLO,Oklo Inc.,proposed sale $8K,7607,,https://www.sec.gov/Archives/edgar/data/2146828/000195917326008394/0001959173-26-008394-index.htm,LOW
