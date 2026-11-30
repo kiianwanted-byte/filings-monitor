@@ -8854,3 +8854,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T20:26:56+00:00,FORM_144,OKLO,Oklo Inc.,proposed sale $46K,45641,,https://www.sec.gov/Archives/edgar/data/2147680/000195917326008397/0001959173-26-008397-index.htm,LOW
 2026-11-30T20:26:56+00:00,FORM_144,TOST,"Toast, Inc.",proposed sale $179K,179124,,https://www.sec.gov/Archives/edgar/data/1860725/000195917326008396/0001959173-26-008396-index.htm,LOW
 2026-11-30T20:36:37+00:00,FORM_144,OKLO,Oklo Inc.,proposed sale $3K,3068,,https://www.sec.gov/Archives/edgar/data/2163354/000195917326008398/0001959173-26-008398-index.htm,LOW
+2026-11-30T20:41:36+00:00,FORM_144,CRCT,"Cricut, Inc.",proposed sale $456K,456397,,https://www.sec.gov/Archives/edgar/data/2070858/000195917326008399/0001959173-26-008399-index.htm,LOW
