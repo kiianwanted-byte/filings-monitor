@@ -8879,3 +8879,9 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T21:07:04+00:00,FORM_144,ROK,"ROCKWELL AUTOMATION, INC",proposed sale $1.19M,1194522,,https://www.sec.gov/Archives/edgar/data/1862211/000192109426001261/0001921094-26-001261-index.htm,LOW
 2026-11-30T21:07:04+00:00,FORM_144,BETA,"BETA Technologies, Inc.",proposed sale $268K,268130,,https://www.sec.gov/Archives/edgar/data/2090083/000195917326008401/0001959173-26-008401-index.htm,LOW
 2026-11-30T21:07:05+00:00,STAKE_13D,,Rollins Aaron,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1889646/000092189526003263/0000921895-26-003263-index.htm,LOW
+2026-11-30T21:12:10+00:00,FORM_144,KIDS,ORTHOPEDIATRICS CORP,proposed sale $502K,502362,,https://www.sec.gov/Archives/edgar/data/1719296/000197248126000306/0001972481-26-000306-index.htm,LOW
+2026-11-30T21:12:11+00:00,FORM_144,ENVA,ENOVA INTERNATIONAL INC.,proposed sale $3.08M,3080097,,https://www.sec.gov/Archives/edgar/data/1529864/000162828026076222/0001628280-26-076222-index.htm,LOW
+2026-11-30T21:12:11+00:00,FORM_144,KIDS,ORTHOPEDIATRICS CORP,proposed sale $870K,870108,,https://www.sec.gov/Archives/edgar/data/1718972/000197248126000305/0001972481-26-000305-index.htm,LOW
+2026-11-30T21:12:12+00:00,FORM_144,NDAQ,"NASDAQ, INC.",proposed sale $804K,804084,,https://www.sec.gov/Archives/edgar/data/1233150/000195004726011605/0001950047-26-011605-index.htm,LOW
+2026-11-30T21:12:12+00:00,FORM_144,UMBF,UMB FINANCIAL CORP,proposed sale $163K,162637,,https://www.sec.gov/Archives/edgar/data/1976289/000197636326000040/0001976363-26-000040-index.htm,LOW
+2026-11-30T21:12:12+00:00,FORM_144,CLH,"CLEAN HARBORS, INC.",proposed sale $133K,133308,,https://www.sec.gov/Archives/edgar/data/1611303/000195004726011604/0001950047-26-011604-index.htm,LOW
