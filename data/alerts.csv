@@ -8825,3 +8825,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T14:51:49+00:00,FORM_144,ANF,ABERCROMBIE & FITCH CO /DE/,proposed sale $92K,92195,,https://www.sec.gov/Archives/edgar/data/1923467/000195917326008374/0001959173-26-008374-index.htm,LOW
 2026-11-30T14:56:41+00:00,FORM_144,VREX,Varex Imaging Corp,proposed sale $150K,149770,,https://www.sec.gov/Archives/edgar/data/1681622/000195917326008376/0001959173-26-008376-index.htm,LOW
 2026-11-30T15:01:54+00:00,FORM_144,FSLY,"Fastly, Inc.",proposed sale $17K,16750,,https://www.sec.gov/Archives/edgar/data/1517413/000195917326008377/0001959173-26-008377-index.htm,LOW
+2026-11-30T15:07:01+00:00,FORM_144,PGR,PROGRESSIVE CORP/OH/,proposed sale $646K,645589,,https://www.sec.gov/Archives/edgar/data/1898852/000195917326008378/0001959173-26-008378-index.htm,LOW
