@@ -8837,3 +8837,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T16:31:58+00:00,INSIDER_CLUSTER,SRTS,"Sensus Healthcare, Inc.",Sachetta Eric $90K,89783,5,https://www.sec.gov/Archives/edgar/data/2097345/000209734526000020/0002097345-26-000020-index.htm,HIGH
 2026-11-30T17:01:41+00:00,FORM_144,KEYS,"Keysight Technologies, Inc.",proposed sale $2.01M,2010960,,https://www.sec.gov/Archives/edgar/data/1891656/000195917326008383/0001959173-26-008383-index.htm,LOW
 2026-11-30T17:11:51+00:00,FORM_144,ESP,ESPEY MFG & ELECTRONICS CORP,proposed sale $59K,59136,,https://www.sec.gov/Archives/edgar/data/1200033/000195917326008384/0001959173-26-008384-index.htm,LOW
+2026-11-30T17:26:55+00:00,FORM_144,PGNY,"Progyny, Inc.",proposed sale $67K,67372,,https://www.sec.gov/Archives/edgar/data/1956339/000195917326008385/0001959173-26-008385-index.htm,LOW
