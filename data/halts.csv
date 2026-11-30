@@ -311,3 +311,18 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-11-28T02:01:25+00:00,WHLRD,Wheeler Real Estate PrefD,T1,News pending,16:50:00.003 11/27/2026,,NASDAQ,yes
 2026-11-30T12:25:51+00:00,SMMT,Summit Therapeutics Cmn,T3,News and resumption times,06:55:00.000 11/30/2026,07:20 ET 30 Nov (20:20 SGT),NASDAQ,no
 2026-11-30T12:25:51+00:00,POWB,PowerBank Corp Cmn,T1,News pending,03:58:00.020 11/30/2026,,NASDAQ,yes
+2026-11-30T14:01:37+00:00,POWB,PowerBank Corp Cmn,T3,News and resumption times,03:58:00.020 11/30/2026,09:00 ET 30 Nov (22:00 SGT),NASDAQ,no
+2026-11-30T14:01:37+00:00,LAB,Standard BioTools Inc.,T3,News and resumption times,16:50:00.000 11/27/2026,09:00 ET 30 Nov (22:00 SGT),NASDAQ,no
+2026-11-30T14:01:37+00:00,CHAI,Core AI Hldgs Cmn,T3,News and resumption times,16:50:00.000 11/27/2026,09:00 ET 30 Nov (22:00 SGT),NASDAQ,no
+2026-11-30T14:01:37+00:00,BFRGW,"Bullfrog AI Holdings, Inc. Wt",T3,News and resumption times,16:50:00.003 11/27/2026,09:05 ET 30 Nov (22:05 SGT),NASDAQ,no
+2026-11-30T14:01:37+00:00,WHLR,Wheeler Real Estate Investment,T3,News and resumption times,16:50:00.000 11/27/2026,09:00 ET 30 Nov (22:00 SGT),NASDAQ,no
+2026-11-30T14:01:37+00:00,PBK,PowerBank Corp Cmn,D,Security deletion or delisting,16:50:00.000 11/27/2026,00:00 ET 30 Nov (13:00 SGT),NASDAQ,no
+2026-11-30T14:01:37+00:00,WHLRL,Wheeler Real Est 7 Sr Cnv Nts,T3,News and resumption times,16:50:00.003 11/27/2026,09:05 ET 30 Nov (22:05 SGT),NASDAQ,no
+2026-11-30T14:01:37+00:00,BFRG,"Bullfrog AI Holdings, Inc. Cs",T3,News and resumption times,16:50:00.000 11/27/2026,09:00 ET 30 Nov (22:00 SGT),NASDAQ,no
+2026-11-30T14:01:37+00:00,GDHG,Golden Heaven Grp Hld Ord A,T3,News and resumption times,16:50:00.000 11/27/2026,09:00 ET 30 Nov (22:00 SGT),NASDAQ,no
+2026-11-30T14:01:37+00:00,VBIO,Valion Bio Cmn,T3,News and resumption times,16:50:00.000 11/27/2026,09:00 ET 30 Nov (22:00 SGT),NASDAQ,no
+2026-11-30T14:01:37+00:00,MTEN,Mingteng Intl Cl A Ordinary Sh,T3,News and resumption times,16:50:00.000 11/27/2026,09:00 ET 30 Nov (22:00 SGT),NASDAQ,no
+2026-11-30T14:01:37+00:00,WHLRP,Wheeler REIT Cl B Prfd Stk,T3,News and resumption times,16:50:00.003 11/27/2026,09:05 ET 30 Nov (22:05 SGT),NASDAQ,no
+2026-11-30T14:01:37+00:00,NIVF,NewGenIvf Group Limited Os,T3,News and resumption times,16:50:00.000 11/27/2026,09:00 ET 30 Nov (22:00 SGT),NASDAQ,no
+2026-11-30T14:01:37+00:00,NIVFW,NewGenIvf Group Limited Wt,T3,News and resumption times,16:50:00.003 11/27/2026,09:05 ET 30 Nov (22:05 SGT),NASDAQ,no
+2026-11-30T14:01:37+00:00,WHLRD,Wheeler Real Estate PrefD,T3,News and resumption times,16:50:00.003 11/27/2026,09:05 ET 30 Nov (22:05 SGT),NASDAQ,no
