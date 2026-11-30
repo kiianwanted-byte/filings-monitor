@@ -3511,3 +3511,7 @@ timestamp,chamber,member,ticker,asset,action,amount_low,amount_high,trade_date,f
 2026-11-25T17:01:42+00:00,House,Robert For Onder,,US Bancorp Del DEPOSITARY SH S G,SELL,1001,15000,2026-10-29,2026-11-24,26,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf,ST
 2026-11-25T17:01:42+00:00,House,Robert For Onder,VZ,Verizon Communications Inc,SELL,1001,15000,2026-10-29,2026-11-24,26,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf,ST
 2026-11-25T17:01:42+00:00,House,Robert For Onder,DIS,Walt Disney Company,SELL,1001,15000,2026-10-29,2026-11-24,26,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036908.pdf,ST
+2026-11-30T15:11:36+00:00,House,David J. Taylor,HD,"Home Depot, Inc",SELL,1001,15000,2026-11-24,2026-11-29,5,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf,ST
+2026-11-30T15:11:36+00:00,House,David J. Taylor,LRCX,Lam Research Corporation - Common,BUY,1001,15000,2026-11-24,2026-11-29,5,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf,ST
+2026-11-30T15:11:36+00:00,House,David J. Taylor,PG,Procter & Gamble Company,SELL,1001,15000,2026-11-24,2026-11-29,5,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037919.pdf,ST
+2026-11-30T15:11:37+00:00,House,Suzan K. DelBene,,Black Belt Energy Gas Dist Ala Gas,BUY,15001,50000,2026-11-04,2026-11-27,23,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036857.pdf,GS
