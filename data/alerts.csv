@@ -8953,3 +8953,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T22:01:51+00:00,STAKE_13G,,Hyperliquid Strategies Inc,Hyperliquid Strategies Inc (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2078856/000110465926132852/0001104659-26-132852-index.htm,LOW
 2026-11-30T22:01:51+00:00,STAKE_13G,,"NEA 18 Venture Growth Equity, L.P.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1880239/000107261326000936/0001072613-26-000936-index.htm,LOW
 2026-11-30T22:07:18+00:00,FORM_144,MSI,"MOTOROLA SOLUTIONS, INC.",proposed sale $9.42M,9424206,,https://www.sec.gov/Archives/edgar/data/1816511/000195004726011647/0001950047-26-011647-index.htm,LOW
+2026-11-30T22:11:53+00:00,STAKE_13G,,"Artiva Biotherapeutics, Inc.","Artiva Biotherapeutics, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/1817241/000121465926014883/0001214659-26-014883-index.htm,LOW
+2026-11-30T22:11:54+00:00,STAKE_13G,,"Corbus Pharmaceuticals Holdings, Inc.","Corbus Pharmaceuticals Holdings, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/1595097/000121465926014882/0001214659-26-014882-index.htm,LOW
