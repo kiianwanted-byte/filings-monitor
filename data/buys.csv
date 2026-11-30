@@ -3336,3 +3336,5 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-11-30T21:17:15+00:00,2026-11-25,BG,Bunge Global SA,Mahoney Christopher,Director,5000,88.37,441850,18.3,0001628280-26-076221
 2026-11-30T21:22:06+00:00,2026-11-30,SHBI,SHORE BANCSHARES INC,WAYSON KONRAD,Director,1500,21.76,32640,2.4,0001463181-26-000010
 2026-11-30T21:22:09+00:00,2026-11-30,RELY,"Remitly Global, Inc.",Gunningham Sebastian J,"Director, Chief Executive Officer",50000,21.78,1089000,7.0,0001392259-26-000009
+2026-11-30T21:27:03+00:00,2026-11-25,SEI,"Solaris Energy Infrastructure, Inc.",BURKE JAMES R,Director,400,55.97,22388,50.0,0001628280-26-076231
+2026-11-30T21:27:05+00:00,2026-11-24,SEI,"Solaris Energy Infrastructure, Inc.",TEAGUE AJ,Director,180,55.35,9963,1.1,0001628280-26-076229
