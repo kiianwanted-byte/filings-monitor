@@ -8839,3 +8839,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T17:11:51+00:00,FORM_144,ESP,ESPEY MFG & ELECTRONICS CORP,proposed sale $59K,59136,,https://www.sec.gov/Archives/edgar/data/1200033/000195917326008384/0001959173-26-008384-index.htm,LOW
 2026-11-30T17:26:55+00:00,FORM_144,PGNY,"Progyny, Inc.",proposed sale $67K,67372,,https://www.sec.gov/Archives/edgar/data/1956339/000195917326008385/0001959173-26-008385-index.htm,LOW
 2026-11-30T17:46:38+00:00,FORM_144,TENB,"Tenable Holdings, Inc.",proposed sale $1.48M,1475250,,https://www.sec.gov/Archives/edgar/data/1660280/000195917326008386/0001959173-26-008386-index.htm,LOW
+2026-11-30T17:51:57+00:00,FORM_144,TKR,TIMKEN CO,proposed sale $1.86M,1855253,,https://www.sec.gov/Archives/edgar/data/1507947/000197249026000025/0001972490-26-000025-index.htm,LOW
