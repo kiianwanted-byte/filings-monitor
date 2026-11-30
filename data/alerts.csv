@@ -8977,3 +8977,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T23:16:57+00:00,FORM_144,LUXE,LUXEXPERIENCE B.V.,proposed sale $13.64M,13637162,,https://www.sec.gov/Archives/edgar/data/1986167/000195004726011648/0001950047-26-011648-index.htm,LOW
 2026-11-30T23:26:48+00:00,INSIDER_CLUSTER,LCTX,"Lineage Cell Therapeutics, Inc.","BROADWOOD PARTNERS, L.P. $4K",3665,5,https://www.sec.gov/Archives/edgar/data/1278388/000091957426008296/0000919574-26-008296-index.htm,HIGH
 2026-11-30T23:41:53+00:00,FORM_144,KNTK,Kinetik Holdings Inc.,proposed sale $48.04M,48038127,,https://www.sec.gov/Archives/edgar/data/1904934/000090514826005190/0000905148-26-005190-index.htm,MEDIUM
+2026-11-30T23:46:38+00:00,FORM_144,ECL,Ecolab Inc.,proposed sale $5.38M,5383788,,https://www.sec.gov/Archives/edgar/data/1727287/000162828026076311/0001628280-26-076311-index.htm,LOW
