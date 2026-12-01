@@ -9080,3 +9080,11 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T20:46:35+00:00,FORM_144,IRM,IRON MOUNTAIN INC,proposed sale $1.06M,1062100,,https://www.sec.gov/Archives/edgar/data/1732058/000195917326008461/0001959173-26-008461-index.htm,LOW
 2026-12-01T20:46:36+00:00,FORM_144,ETON,"Eton Pharmaceuticals, Inc.",proposed sale $964K,964259,,https://www.sec.gov/Archives/edgar/data/1968254/000197407826000432/0001974078-26-000432-index.htm,LOW
 2026-12-01T20:46:36+00:00,FORM_144,VIR,"Vir Biotechnology, Inc.",proposed sale $7K,6713,,https://www.sec.gov/Archives/edgar/data/2036234/000195917326008460/0001959173-26-008460-index.htm,LOW
+2026-12-01T21:01:52+00:00,FORM_144,GOOGL,Alphabet Inc.,proposed sale $24K,23917,,https://www.sec.gov/Archives/edgar/data/1665419/000192109426001265/0001921094-26-001265-index.htm,LOW
+2026-12-01T21:01:54+00:00,FORM_144,BATRA,"Atlanta Braves Holdings, Inc.",proposed sale $6.04M,6035160,,https://www.sec.gov/Archives/edgar/data/2036190/000196922326001226/0001969223-26-001226-index.htm,LOW
+2026-12-01T21:01:55+00:00,FORM_144,KEYS,"Keysight Technologies, Inc.",proposed sale $149K,149363,,https://www.sec.gov/Archives/edgar/data/2140283/000195917326008463/0001959173-26-008463-index.htm,LOW
+2026-12-01T21:01:55+00:00,FORM_144,VSAT,"VIASAT, INC.",proposed sale $553K,552830,,https://www.sec.gov/Archives/edgar/data/2150577/000195004726011649/0001950047-26-011649-index.htm,LOW
+2026-12-01T21:01:56+00:00,FORM_144,TMO,THERMO FISHER SCIENTIFIC INC.,proposed sale $195K,194607,,https://www.sec.gov/Archives/edgar/data/1216055/000195917326008462/0001959173-26-008462-index.htm,LOW
+2026-12-01T21:01:57+00:00,FORM_144,JAZZ,Jazz Pharmaceuticals Plc,proposed sale $1.49M,1488120,,https://www.sec.gov/Archives/edgar/data/1232524/000162828026076447/0001628280-26-076447-index.htm,LOW
+2026-12-01T21:01:58+00:00,FORM_144,CRTO,Criteo S.A.,proposed sale $19K,18952,,https://www.sec.gov/Archives/edgar/data/1749338/000197337926000391/0001973379-26-000391-index.htm,LOW
+2026-12-01T21:01:58+00:00,FORM_144,WHLR,"WHEELER REAL ESTATE INVESTMENT TRUST, INC.",proposed sale $568K,568000,,https://www.sec.gov/Archives/edgar/data/1527541/000139707626000020/0001397076-26-000020-index.htm,LOW
