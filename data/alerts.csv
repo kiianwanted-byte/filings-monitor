@@ -9286,3 +9286,9 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T22:36:35+00:00,FORM_144,SHOP,SHOPIFY INC.,proposed sale $1.92M,1920125,,https://www.sec.gov/Archives/edgar/data/1962731/000195004726011757/0001950047-26-011757-index.htm,LOW
 2026-12-01T22:36:37+00:00,FORM_144,ARHS,"Arhaus, Inc.",proposed sale $1.41M,1406905,,https://www.sec.gov/Archives/edgar/data/1888118/000195824426000756/0001958244-26-000756-index.htm,LOW
 2026-12-01T22:36:37+00:00,FORM_144,FRMI,Fermi Inc.,proposed sale $5.50M,5495189,,https://www.sec.gov/Archives/edgar/data/2071778/000195824426000755/0001958244-26-000755-index.htm,LOW
+2026-12-01T22:41:44+00:00,FORM_144,IRON,"Disc Medicine, Inc.",proposed sale $24K,23504,,https://www.sec.gov/Archives/edgar/data/1816736/000162828026076545/0001628280-26-076545-index.htm,LOW
+2026-12-01T22:41:44+00:00,FORM_144,ALRM,"ALARM.COM HOLDINGS, INC.",proposed sale $1.24M,1235777,,https://www.sec.gov/Archives/edgar/data/2062242/000195004726011759/0001950047-26-011759-index.htm,LOW
+2026-12-01T22:41:44+00:00,FORM_144,IRON,"Disc Medicine, Inc.",proposed sale $8K,8043,,https://www.sec.gov/Archives/edgar/data/1885327/000162828026076544/0001628280-26-076544-index.htm,LOW
+2026-12-01T22:41:45+00:00,FORM_144,OKLO,"Oklo, Inc.",proposed sale $10.28M,10283750,,https://www.sec.gov/Archives/edgar/data/2021786/000196858226001200/0001968582-26-001200-index.htm,LOW
+2026-12-01T22:41:45+00:00,FORM_144,BLLN,"BillionToOne, Inc.",proposed sale $1K,1292,,https://www.sec.gov/Archives/edgar/data/2099035/000110465926133460/0001104659-26-133460-index.htm,LOW
+2026-12-01T22:41:46+00:00,FORM_144,PBI,PITNEY BOWES INC /DE/,proposed sale $4.39M,4390260,,https://www.sec.gov/Archives/edgar/data/1456565/000117893726000049/0001178937-26-000049-index.htm,LOW
