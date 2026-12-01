@@ -9023,3 +9023,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T15:36:36+00:00,FORM_144,MRSH,"MARSH & MCLENNAN COMPANIES, INC.",proposed sale $3.58M,3578708,,https://www.sec.gov/Archives/edgar/data/1580963/000195917326008413/0001959173-26-008413-index.htm,LOW
 2026-12-01T15:41:49+00:00,FORM_144,PNR,PENTAIR plc,proposed sale $373K,373267,,https://www.sec.gov/Archives/edgar/data/1197608/000195917326008414/0001959173-26-008414-index.htm,LOW
 2026-12-01T15:51:54+00:00,FORM_144,TER,"TERADYNE, INC",proposed sale $40K,40313,,https://www.sec.gov/Archives/edgar/data/1225110/000195917326008415/0001959173-26-008415-index.htm,LOW
+2026-12-01T16:01:48+00:00,FORM_144,CRCL,"Circle Internet Group, Inc.",proposed sale $250K,250099,,https://www.sec.gov/Archives/edgar/data/1876042/000195917326008417/0001959173-26-008417-index.htm,LOW
+2026-12-01T16:01:48+00:00,FORM_144,TRU,TransUnion,proposed sale $77K,76540,,https://www.sec.gov/Archives/edgar/data/1879101/000195917326008416/0001959173-26-008416-index.htm,LOW
