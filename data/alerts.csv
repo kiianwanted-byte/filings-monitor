@@ -9066,3 +9066,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T19:51:47+00:00,FORM_144,MAR,MARRIOTT INTERNATIONAL INC /MD/,proposed sale $1.01M,1007981,,https://www.sec.gov/Archives/edgar/data/1898688/000195917326008447/0001959173-26-008447-index.htm,LOW
 2026-12-01T20:02:06+00:00,FORM_144,MCO,MOODYS CORP /DE/,proposed sale $838K,837824,,https://www.sec.gov/Archives/edgar/data/1481153/000195917326008448/0001959173-26-008448-index.htm,LOW
 2026-12-01T20:06:53+00:00,FORM_144,TRU,TransUnion,proposed sale $77K,76540,,https://www.sec.gov/Archives/edgar/data/1776865/000195917326008449/0001959173-26-008449-index.htm,LOW
+2026-12-01T20:21:46+00:00,FORM_144,DDOG,"Datadog, Inc.",proposed sale $173K,173245,,https://www.sec.gov/Archives/edgar/data/1757760/000162828026076427/0001628280-26-076427-index.htm,LOW
+2026-12-01T20:21:52+00:00,FORM_144,DRS,"Leonardo DRS, Inc.",proposed sale $228K,227500,,https://www.sec.gov/Archives/edgar/data/2107246/000195917326008452/0001959173-26-008452-index.htm,LOW
+2026-12-01T20:21:52+00:00,FORM_144,HAYW,"Hayward Holdings, Inc.",proposed sale $170K,170000,,https://www.sec.gov/Archives/edgar/data/1850060/000195917326008451/0001959173-26-008451-index.htm,LOW
+2026-12-01T20:21:52+00:00,FORM_144,DXCM,DEXCOM INC,proposed sale $91K,91223,,https://www.sec.gov/Archives/edgar/data/1760581/000195917326008450/0001959173-26-008450-index.htm,LOW
