@@ -9304,3 +9304,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T23:11:45+00:00,FORM_144,FLYW,Flywire Corporation,proposed sale $2.65M,2653875,,https://www.sec.gov/Archives/edgar/data/1862130/000195824426000758/0001958244-26-000758-index.htm,LOW
 2026-12-01T23:21:36+00:00,FORM_144,URGN,Urogen Pharma Ltd.,proposed sale $1.19M,1194000,,https://www.sec.gov/Archives/edgar/data/1668243/000196858226001204/0001968582-26-001204-index.htm,LOW
 2026-12-01T23:21:36+00:00,FORM_144,OWL,Blue Owl Capital Inc.,proposed sale $4.07M,4069276,,https://www.sec.gov/Archives/edgar/data/2002470/000119312526483969/0001193125-26-483969-index.htm,LOW
+2026-12-01T23:26:34+00:00,FORM_144,ATOM,"Atomera, Inc.",proposed sale $14K,14352,,https://www.sec.gov/Archives/edgar/data/1680617/000168316826009217/0001683168-26-009217-index.htm,LOW
+2026-12-01T23:26:35+00:00,FORM_144,ATOM,"Atomera, Inc.",proposed sale $17K,17379,,https://www.sec.gov/Archives/edgar/data/1680612/000168316826009216/0001683168-26-009216-index.htm,LOW
+2026-12-01T23:26:35+00:00,FORM_144,ATOM,"Atomera, Inc.",proposed sale $37K,36674,,https://www.sec.gov/Archives/edgar/data/1464249/000168316826009215/0001683168-26-009215-index.htm,LOW
