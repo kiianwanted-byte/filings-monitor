@@ -3421,3 +3421,5 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-01T21:17:01+00:00,2026-11-27,UVV,UNIVERSAL CORP /VA/,Wigner Preston Douglas,"Director, Chairman, President & CEO",6114,32.85,200861,5.0,0001193125-26-483738
 2026-12-01T21:31:50+00:00,2026-11-30,BHR,Braemar Hotels & Resorts Inc.,Haiman Robert G.,Chief Legal Officer,30510,3.24,98988,NEW,0001104659-26-133377
 2026-12-01T21:31:52+00:00,2026-11-27,BHR,Braemar Hotels & Resorts Inc.,Stockton Richard J,"Director, President and CEO",60000,3.81,228800,5.2,0001104659-26-133376
+2026-12-01T21:36:42+00:00,2026-12-01,NAT,NORDIC AMERICAN TANKERS Ltd,Hansson Alexander,Director,200000,6.87,1374000,3.2,0000919574-26-008314
+2026-12-01T21:36:44+00:00,2026-11-30,JUSH,Jushi Holdings Inc.,Arsenault Denis J.,10% owner,70000,0.43,30100,0.8,0001628280-26-076498
