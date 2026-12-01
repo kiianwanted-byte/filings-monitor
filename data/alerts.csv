@@ -9045,3 +9045,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T17:16:54+00:00,FORM_144,HBAN,HUNTINGTON BANCSHARES INC /MD/,proposed sale $291K,290777,,https://www.sec.gov/Archives/edgar/data/1810614/000195917326008431/0001959173-26-008431-index.htm,LOW
 2026-12-01T17:21:39+00:00,FORM_144,TCMD,TACTILE SYSTEMS TECHNOLOGY INC,proposed sale $33K,33096,,https://www.sec.gov/Archives/edgar/data/2049487/000195917326008432/0001959173-26-008432-index.htm,LOW
 2026-12-01T17:36:52+00:00,FORM_144,SLB,SLB LIMITED/NV,proposed sale $1.26M,1257250,,https://www.sec.gov/Archives/edgar/data/1497824/000195917326008433/0001959173-26-008433-index.htm,LOW
+2026-12-01T17:41:48+00:00,FORM_144,CON,"Concentra Group Holdings Parent, Inc.",proposed sale $392K,391534,,https://www.sec.gov/Archives/edgar/data/2029684/000195917326008435/0001959173-26-008435-index.htm,LOW
+2026-12-01T17:41:49+00:00,FORM_144,CRCL,"Circle Internet Group, Inc.",proposed sale $5.00M,4999000,,https://www.sec.gov/Archives/edgar/data/1876042/000195917326008434/0001959173-26-008434-index.htm,LOW
