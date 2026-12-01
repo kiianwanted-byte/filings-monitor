@@ -9255,3 +9255,13 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T21:57:00+00:00,FORM_144,BFLY,"Butterfly Network, Inc.",proposed sale $2.13M,2135000,,https://www.sec.gov/Archives/edgar/data/1804176/000197415826000116/0001974158-26-000116-index.htm,LOW
 2026-12-01T21:57:00+00:00,FORM_144,INTR,"Inter&Co, Inc",proposed sale $809K,809200,,https://www.sec.gov/Archives/edgar/data/2131558/000207097926000301/0002070979-26-000301-index.htm,LOW
 2026-12-01T21:57:01+00:00,FORM_144,HMN,HORACE MANN EDUCATORS CORP /DE/,proposed sale $388K,388368,,https://www.sec.gov/Archives/edgar/data/1198960/000195917326008475/0001959173-26-008475-index.htm,LOW
+2026-12-01T22:01:52+00:00,FORM_144,VIK,VIKING HOLDINGS LTD,proposed sale $3.59M,3593580,,https://www.sec.gov/Archives/edgar/data/2025652/000195004726011754/0001950047-26-011754-index.htm,LOW
+2026-12-01T22:01:52+00:00,FORM_144,VIK,VIKING HOLDINGS LTD,proposed sale $375K,374599,,https://www.sec.gov/Archives/edgar/data/1745201/000195004726011753/0001950047-26-011753-index.htm,LOW
+2026-12-01T22:01:53+00:00,FORM_144,FRVO,Fervo Energy Co,proposed sale $3.65M,3645156,,https://www.sec.gov/Archives/edgar/data/2128758/000195917326008478/0001959173-26-008478-index.htm,LOW
+2026-12-01T22:01:53+00:00,FORM_144,VIK,VIKING HOLDINGS LTD,proposed sale $2.78M,2779128,,https://www.sec.gov/Archives/edgar/data/2028238/000195004726011752/0001950047-26-011752-index.htm,LOW
+2026-12-01T22:01:53+00:00,FORM_144,JHX,James Hardie Industries plc,proposed sale $1.70M,1697660,,https://www.sec.gov/Archives/edgar/data/1594032/000195917326008477/0001959173-26-008477-index.htm,LOW
+2026-12-01T22:01:54+00:00,FORM_144,VIK,VIKING HOLDINGS LTD,proposed sale $374K,373891,,https://www.sec.gov/Archives/edgar/data/2036075/000195004726011751/0001950047-26-011751-index.htm,LOW
+2026-12-01T22:01:54+00:00,FORM_144,CENT,CENTRAL GARDEN & PET COMPANY,proposed sale $229K,228954,,https://www.sec.gov/Archives/edgar/data/1057369/000195004726011750/0001950047-26-011750-index.htm,LOW
+2026-12-01T22:01:55+00:00,FORM_144,VIK,VIKING HOLDINGS LTD,proposed sale $3.59M,3587053,,https://www.sec.gov/Archives/edgar/data/2029965/000195004726011749/0001950047-26-011749-index.htm,LOW
+2026-12-01T22:01:55+00:00,FORM_144,RGS,REGIS CORP,proposed sale $55K,55218,,https://www.sec.gov/Archives/edgar/data/1910507/000195917326008476/0001959173-26-008476-index.htm,LOW
+2026-12-01T22:01:55+00:00,STAKE_13G,,NORTHSTRIVE FUND II LP,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2099270/000121390026125531/0001213900-26-125531-index.htm,LOW
