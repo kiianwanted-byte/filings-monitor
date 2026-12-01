@@ -9010,3 +9010,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T11:06:55+00:00,STAKE_13D,,"Oriental Land Innovations Co., Ltd.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2165027/000110465926132975/0001104659-26-132975-index.htm,LOW
 2026-12-01T11:21:46+00:00,STAKE_13G,,WBT Value Ltd,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2122455/000149315226054742/0001493152-26-054742-index.htm,LOW
 2026-12-01T12:07:00+00:00,STAKE_13D,,Prospero Holding Ltd,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2163488/000216348826000002/0002163488-26-000002-index.htm,LOW
+2026-12-01T13:01:46+00:00,FORM_144,CLNE,Clean Energy Fuels Corp.,proposed sale $16.90M,16897524,,https://www.sec.gov/Archives/edgar/data/1743086/000110465926133093/0001104659-26-133093-index.htm,LOW
+2026-12-01T13:01:46+00:00,STAKE_13D,,FDB I,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2094716/000149315226054771/0001493152-26-054771-index.htm,LOW
+2026-12-01T13:01:46+00:00,STAKE_13D,,ARC Group Securities Acquisition I,ARC Group Securities Acquisition I (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2094712/000149315226054769/0001493152-26-054769-index.htm,LOW
