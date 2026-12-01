@@ -8981,3 +8981,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-11-30T23:51:54+00:00,FORM_144,TLN,TALEN ENERGY CORPORATION,proposed sale $67K,67404,,https://www.sec.gov/Archives/edgar/data/2028524/000195824426000751/0001958244-26-000751-index.htm,LOW
 2026-12-01T00:07:09+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $51K,50571,,https://www.sec.gov/Archives/edgar/data/2137243/000213724326000002/0002137243-26-000002-index.htm,LOW
 2026-12-01T00:07:09+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.51M,1510142,,https://www.sec.gov/Archives/edgar/data/2135147/000213514726000016/0002135147-26-000016-index.htm,LOW
+2026-12-01T00:11:47+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $3.17M,3169841,,https://www.sec.gov/Archives/edgar/data/2135135/000213513526000017/0002135135-26-000017-index.htm,LOW
+2026-12-01T00:11:48+00:00,FORM_144,BFLY,"Butterfly Network, Inc.",proposed sale $431K,431000,,https://www.sec.gov/Archives/edgar/data/1804176/000197415826000114/0001974158-26-000114-index.htm,LOW
+2026-12-01T00:11:48+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $488K,488119,,https://www.sec.gov/Archives/edgar/data/2135137/000213513726000020/0002135137-26-000020-index.htm,LOW
