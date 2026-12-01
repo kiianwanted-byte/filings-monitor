@@ -9072,3 +9072,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T20:21:52+00:00,FORM_144,DXCM,DEXCOM INC,proposed sale $91K,91223,,https://www.sec.gov/Archives/edgar/data/1760581/000195917326008450/0001959173-26-008450-index.htm,LOW
 2026-12-01T20:26:54+00:00,FORM_144,ULS,UL Solutions Inc.,proposed sale $470K,469631,,https://www.sec.gov/Archives/edgar/data/1901440/000195917326008454/0001959173-26-008454-index.htm,LOW
 2026-12-01T20:26:55+00:00,FORM_144,HIMS,"Hims & Hers Health, Inc.",proposed sale $2K,1558,,https://www.sec.gov/Archives/edgar/data/1894602/000195917326008453/0001959173-26-008453-index.htm,LOW
+2026-12-01T20:31:54+00:00,FORM_144,KEYS,"Keysight Technologies, Inc.",proposed sale $3.91M,3912697,,https://www.sec.gov/Archives/edgar/data/1781319/000195917326008457/0001959173-26-008457-index.htm,LOW
+2026-12-01T20:31:54+00:00,FORM_144,POWL,POWELL INDUSTRIES INC,proposed sale $37K,36984,,https://www.sec.gov/Archives/edgar/data/2024984/000195917326008456/0001959173-26-008456-index.htm,LOW
+2026-12-01T20:31:55+00:00,FORM_144,VIR,"Vir Biotechnology, Inc.",proposed sale $5K,5221,,https://www.sec.gov/Archives/edgar/data/2037272/000195917326008455/0001959173-26-008455-index.htm,LOW
