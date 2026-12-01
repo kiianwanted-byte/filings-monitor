@@ -9058,3 +9058,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T18:31:39+00:00,FORM_144,POOL,POOL CORP,proposed sale $204K,204035,,https://www.sec.gov/Archives/edgar/data/1318766/000162828026076395/0001628280-26-076395-index.htm,LOW
 2026-12-01T18:31:39+00:00,FORM_144,OKLO,Oklo Inc.,proposed sale $370K,370190,,https://www.sec.gov/Archives/edgar/data/1855623/000195917326008444/0001959173-26-008444-index.htm,LOW
 2026-12-01T18:31:40+00:00,FORM_144,SKY,"Champion Homes, Inc.",proposed sale $64K,64077,,https://www.sec.gov/Archives/edgar/data/1788491/000195917326008443/0001959173-26-008443-index.htm,LOW
+2026-12-01T18:51:52+00:00,FORM_144,KEYS,"Keysight Technologies, Inc.",proposed sale $501K,500846,,https://www.sec.gov/Archives/edgar/data/2069480/000195917326008445/0001959173-26-008445-index.htm,LOW
+2026-12-01T18:51:52+00:00,FORM_144,MDB,"MongoDB, Inc.",proposed sale $2.61M,2611672,,https://www.sec.gov/Archives/edgar/data/1441816/000195779926000214/0001957799-26-000214-index.htm,LOW
