@@ -9111,3 +9111,18 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T21:07:06+00:00,FORM_144,MANE,VERADERMICS INC,proposed sale $2.96M,2961450,,https://www.sec.gov/Archives/edgar/data/2107415/000196858226001195/0001968582-26-001195-index.htm,LOW
 2026-12-01T21:07:06+00:00,FORM_144,WWD,"WOODWARD, INC.",proposed sale $1.05M,1049400,,https://www.sec.gov/Archives/edgar/data/1454930/000195004726011650/0001950047-26-011650-index.htm,LOW
 2026-12-01T21:07:07+00:00,FORM_144,BETA,"BETA Technologies, Inc.",proposed sale $279K,278728,,https://www.sec.gov/Archives/edgar/data/2090083/000195917326008464/0001959173-26-008464-index.htm,LOW
+2026-12-01T21:11:44+00:00,INSIDER_BUY,UMAC,"Unusual Machines, Inc.",Evans Allan Thomas $992K,991590,1,https://www.sec.gov/Archives/edgar/data/1956955/000168316826009210/0001683168-26-009210-index.htm,MEDIUM
+2026-12-01T21:11:56+00:00,FORM_144,MRVL,"MARVELL TECHNOLOGY, INC.",proposed sale $1.50M,1504400,,https://www.sec.gov/Archives/edgar/data/1835632/000195004726011665/0001950047-26-011665-index.htm,LOW
+2026-12-01T21:11:57+00:00,FORM_144,YELP,YELP INC.,proposed sale $10K,9680,,https://www.sec.gov/Archives/edgar/data/1919747/000195004726011664/0001950047-26-011664-index.htm,LOW
+2026-12-01T21:11:57+00:00,FORM_144,ATOM,ATOMERA INCORPORATED,proposed sale $3K,2710,,https://www.sec.gov/Archives/edgar/data/1680617/000195004726011663/0001950047-26-011663-index.htm,LOW
+2026-12-01T21:11:58+00:00,FORM_144,AMLX,"Amylyx Pharmaceuticals, Inc.",proposed sale $245K,244593,,https://www.sec.gov/Archives/edgar/data/1658551/000119312526483724/0001193125-26-483724-index.htm,LOW
+2026-12-01T21:11:58+00:00,FORM_144,SLGL,Sol-Gel Technologies Ltd.,proposed sale $82K,82188,,https://www.sec.gov/Archives/edgar/data/1983527/000197640826000996/0001976408-26-000996-index.htm,LOW
+2026-12-01T21:11:58+00:00,FORM_144,GDDY,GODADDY INC.,proposed sale $36K,35850,,https://www.sec.gov/Archives/edgar/data/1854208/000195004726011662/0001950047-26-011662-index.htm,LOW
+2026-12-01T21:11:59+00:00,FORM_144,IRM,IRON MOUNTAIN INC,proposed sale $4.08M,4077239,,https://www.sec.gov/Archives/edgar/data/1566391/000195917326008465/0001959173-26-008465-index.htm,LOW
+2026-12-01T21:12:00+00:00,FORM_144,OBK,"Origin Bancorp, Inc.",proposed sale $390K,390369,,https://www.sec.gov/Archives/edgar/data/1773178/000194984626000694/0001949846-26-000694-index.htm,LOW
+2026-12-01T21:12:00+00:00,FORM_144,DOCU,"DOCUSIGN, INC.",proposed sale $252K,252351,,https://www.sec.gov/Archives/edgar/data/1842656/000195004726011661/0001950047-26-011661-index.htm,LOW
+2026-12-01T21:12:01+00:00,FORM_144,PINS,"PINTEREST, INC.",proposed sale $943K,942819,,https://www.sec.gov/Archives/edgar/data/1773914/000192109426001268/0001921094-26-001268-index.htm,LOW
+2026-12-01T21:12:01+00:00,FORM_144,DOCU,"DOCUSIGN, INC.",proposed sale $42K,41905,,https://www.sec.gov/Archives/edgar/data/1767659/000195004726011660/0001950047-26-011660-index.htm,LOW
+2026-12-01T21:12:02+00:00,FORM_144,GDDY,GODADDY INC.,proposed sale $205K,204860,,https://www.sec.gov/Archives/edgar/data/1865639/000195004726011659/0001950047-26-011659-index.htm,LOW
+2026-12-01T21:12:03+00:00,FORM_144,VSAT,"VIASAT, INC.",proposed sale $150K,149920,,https://www.sec.gov/Archives/edgar/data/1992819/000195004726011658/0001950047-26-011658-index.htm,LOW
+2026-12-01T21:12:03+00:00,STAKE_13G,,Pharvaris N.V.,Pharvaris N.V. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1830487/000091957426008311/0000919574-26-008311-index.htm,LOW
