@@ -9307,3 +9307,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T23:26:34+00:00,FORM_144,ATOM,"Atomera, Inc.",proposed sale $14K,14352,,https://www.sec.gov/Archives/edgar/data/1680617/000168316826009217/0001683168-26-009217-index.htm,LOW
 2026-12-01T23:26:35+00:00,FORM_144,ATOM,"Atomera, Inc.",proposed sale $17K,17379,,https://www.sec.gov/Archives/edgar/data/1680612/000168316826009216/0001683168-26-009216-index.htm,LOW
 2026-12-01T23:26:35+00:00,FORM_144,ATOM,"Atomera, Inc.",proposed sale $37K,36674,,https://www.sec.gov/Archives/edgar/data/1464249/000168316826009215/0001683168-26-009215-index.htm,LOW
+2026-12-01T23:31:46+00:00,FORM_144,MSI,"MOTOROLA SOLUTIONS, INC.",proposed sale $561K,561494,,https://www.sec.gov/Archives/edgar/data/1750793/000195004726011761/0001950047-26-011761-index.htm,LOW
