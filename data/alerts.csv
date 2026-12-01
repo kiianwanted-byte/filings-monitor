@@ -9292,3 +9292,9 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T22:41:45+00:00,FORM_144,OKLO,"Oklo, Inc.",proposed sale $10.28M,10283750,,https://www.sec.gov/Archives/edgar/data/2021786/000196858226001200/0001968582-26-001200-index.htm,LOW
 2026-12-01T22:41:45+00:00,FORM_144,BLLN,"BillionToOne, Inc.",proposed sale $1K,1292,,https://www.sec.gov/Archives/edgar/data/2099035/000110465926133460/0001104659-26-133460-index.htm,LOW
 2026-12-01T22:41:46+00:00,FORM_144,PBI,PITNEY BOWES INC /DE/,proposed sale $4.39M,4390260,,https://www.sec.gov/Archives/edgar/data/1456565/000117893726000049/0001178937-26-000049-index.htm,LOW
+2026-12-01T22:46:35+00:00,INSIDER_CLUSTER,CWBC,Community West Bancshares,BARTLEIN ROBERT $72K,71700,0,https://www.sec.gov/Archives/edgar/data/1127371/000162828026076549/0001628280-26-076549-index.htm,HIGH
+2026-12-01T22:46:37+00:00,FORM_144,SYK,Stryker Corp,proposed sale $284K,284124,,https://www.sec.gov/Archives/edgar/data/2104636/000196922326001236/0001969223-26-001236-index.htm,LOW
+2026-12-01T22:46:38+00:00,FORM_144,CBRS,Cerebras Systems Inc.,proposed sale $12.50M,12501848,,https://www.sec.gov/Archives/edgar/data/2021728/000162828026076550/0001628280-26-076550-index.htm,LOW
+2026-12-01T22:46:38+00:00,FORM_144,BELFA,BEL FUSE INC.,proposed sale $70K,70415,,https://www.sec.gov/Archives/edgar/data/1008963/000195004726011760/0001950047-26-011760-index.htm,LOW
+2026-12-01T22:46:39+00:00,FORM_144,IRON,"Disc Medicine, Inc.",proposed sale $10K,9651,,https://www.sec.gov/Archives/edgar/data/1816736/000162828026076547/0001628280-26-076547-index.htm,LOW
+2026-12-01T22:46:39+00:00,FORM_144,IRON,"Disc Medicine, Inc.",proposed sale $179,178,,https://www.sec.gov/Archives/edgar/data/1816736/000162828026076546/0001628280-26-076546-index.htm,LOW
