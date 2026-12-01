@@ -9018,3 +9018,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T14:21:45+00:00,STAKE_13D,,"Blackbeard Security Holdings, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2152060/000121390026125254/0001213900-26-125254-index.htm,LOW
 2026-12-01T14:21:45+00:00,STAKE_13G,,Liu Tao (Zopo),filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2155948/000121390026125252/0001213900-26-125252-index.htm,LOW
 2026-12-01T14:26:31+00:00,FORM_144,WTRG,Essential Utilities,proposed sale $151K,150666,,https://www.sec.gov/Archives/edgar/data/1957696/000162828026076355/0001628280-26-076355-index.htm,LOW
+2026-12-01T15:26:42+00:00,FORM_144,NBHC,National Bank Holdings Corporation,proposed sale $36K,35608,,https://www.sec.gov/Archives/edgar/data/1558071/000162828026076362/0001628280-26-076362-index.htm,LOW
