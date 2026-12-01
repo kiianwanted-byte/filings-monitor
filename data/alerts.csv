@@ -9070,3 +9070,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T20:21:52+00:00,FORM_144,DRS,"Leonardo DRS, Inc.",proposed sale $228K,227500,,https://www.sec.gov/Archives/edgar/data/2107246/000195917326008452/0001959173-26-008452-index.htm,LOW
 2026-12-01T20:21:52+00:00,FORM_144,HAYW,"Hayward Holdings, Inc.",proposed sale $170K,170000,,https://www.sec.gov/Archives/edgar/data/1850060/000195917326008451/0001959173-26-008451-index.htm,LOW
 2026-12-01T20:21:52+00:00,FORM_144,DXCM,DEXCOM INC,proposed sale $91K,91223,,https://www.sec.gov/Archives/edgar/data/1760581/000195917326008450/0001959173-26-008450-index.htm,LOW
+2026-12-01T20:26:54+00:00,FORM_144,ULS,UL Solutions Inc.,proposed sale $470K,469631,,https://www.sec.gov/Archives/edgar/data/1901440/000195917326008454/0001959173-26-008454-index.htm,LOW
+2026-12-01T20:26:55+00:00,FORM_144,HIMS,"Hims & Hers Health, Inc.",proposed sale $2K,1558,,https://www.sec.gov/Archives/edgar/data/1894602/000195917326008453/0001959173-26-008453-index.htm,LOW
