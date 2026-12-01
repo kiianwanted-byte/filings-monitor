@@ -9301,3 +9301,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T22:51:42+00:00,FORM_144,OKLO,"Oklo, Inc.",proposed sale $10.28M,10283750,,https://www.sec.gov/Archives/edgar/data/2021433/000196858226001202/0001968582-26-001202-index.htm,LOW
 2026-12-01T23:01:50+00:00,FORM_144,PBI,PITNEY BOWES INC /DE/,proposed sale $434K,434199,,https://www.sec.gov/Archives/edgar/data/1513523/000117893726000050/0001178937-26-000050-index.htm,LOW
 2026-12-01T23:01:51+00:00,FORM_144,KGS,"Kodiak Gas Services, Inc.",proposed sale $124K,124342,,https://www.sec.gov/Archives/edgar/data/1971122/000195824426000757/0001958244-26-000757-index.htm,LOW
+2026-12-01T23:11:45+00:00,FORM_144,FLYW,Flywire Corporation,proposed sale $2.65M,2653875,,https://www.sec.gov/Archives/edgar/data/1862130/000195824426000758/0001958244-26-000758-index.htm,LOW
