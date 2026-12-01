@@ -9032,3 +9032,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T16:16:48+00:00,FORM_144,IBTA,"Ibotta, Inc.",proposed sale $345K,344520,,https://www.sec.gov/Archives/edgar/data/1873513/000195917326008420/0001959173-26-008420-index.htm,LOW
 2026-12-01T16:26:44+00:00,FORM_144,OBIO,"Orchestra BioMed Holdings, Inc.",proposed sale $102K,102358,,https://www.sec.gov/Archives/edgar/data/1814114/000195917326008423/0001959173-26-008423-index.htm,LOW
 2026-12-01T16:26:44+00:00,FORM_144,YOU,"Clear Secure, Inc.",proposed sale $653K,653037,,https://www.sec.gov/Archives/edgar/data/1856314/000195917326008422/0001959173-26-008422-index.htm,LOW
+2026-12-01T16:31:39+00:00,FORM_144,IBTA,"Ibotta, Inc.",proposed sale $345K,344520,,https://www.sec.gov/Archives/edgar/data/1873513/000195917326008424/0001959173-26-008424-index.htm,LOW
+2026-12-01T16:31:40+00:00,FORM_144,SCHW,SCHWAB CHARLES CORP,proposed sale $944K,944277,,https://www.sec.gov/Archives/edgar/data/1879974/000194984626000693/0001949846-26-000693-index.htm,LOW
