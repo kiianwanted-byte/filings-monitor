@@ -9013,3 +9013,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T13:01:46+00:00,FORM_144,CLNE,Clean Energy Fuels Corp.,proposed sale $16.90M,16897524,,https://www.sec.gov/Archives/edgar/data/1743086/000110465926133093/0001104659-26-133093-index.htm,LOW
 2026-12-01T13:01:46+00:00,STAKE_13D,,FDB I,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2094716/000149315226054771/0001493152-26-054771-index.htm,LOW
 2026-12-01T13:01:46+00:00,STAKE_13D,,ARC Group Securities Acquisition I,ARC Group Securities Acquisition I (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2094712/000149315226054769/0001493152-26-054769-index.htm,LOW
+2026-12-01T13:46:36+00:00,FORM_144,RVI,Robinhood Ventures Fund I,proposed sale $22.42M,22422526,,https://www.sec.gov/Archives/edgar/data/2085091/000095010326018540/0000950103-26-018540-index.htm,LOW
