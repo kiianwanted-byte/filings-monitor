@@ -9049,3 +9049,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T17:41:49+00:00,FORM_144,CRCL,"Circle Internet Group, Inc.",proposed sale $5.00M,4999000,,https://www.sec.gov/Archives/edgar/data/1876042/000195917326008434/0001959173-26-008434-index.htm,LOW
 2026-12-01T17:56:48+00:00,FORM_144,WHD,Cactus Inc,proposed sale $63.00M,63000000,,https://www.sec.gov/Archives/edgar/data/1992549/000162828026076391/0001628280-26-076391-index.htm,MEDIUM
 2026-12-01T17:56:51+00:00,FORM_144,NEM,NEWMONT Corp /DE/,proposed sale $414K,414364,,https://www.sec.gov/Archives/edgar/data/1994131/000195917326008436/0001959173-26-008436-index.htm,LOW
+2026-12-01T18:01:48+00:00,FORM_144,PTCT,"PTC THERAPEUTICS, INC.",proposed sale $1.47M,1465640,,https://www.sec.gov/Archives/edgar/data/1288952/000195917326008439/0001959173-26-008439-index.htm,LOW
+2026-12-01T18:01:48+00:00,FORM_144,GNRC,GENERAC HOLDINGS INC.,proposed sale $137K,137320,,https://www.sec.gov/Archives/edgar/data/1851000/000195917326008438/0001959173-26-008438-index.htm,LOW
+2026-12-01T18:01:49+00:00,FORM_144,ADI,ANALOG DEVICES INC,proposed sale $538K,537930,,https://www.sec.gov/Archives/edgar/data/2009110/000195917326008437/0001959173-26-008437-index.htm,LOW
