@@ -9003,3 +9003,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T02:21:40+00:00,FORM_144,MWH,"SOLV Energy, Inc.",proposed sale $39.37M,39368943,,https://www.sec.gov/Archives/edgar/data/2109979/000119312526482569/0001193125-26-482569-index.htm,MEDIUM
 2026-12-01T02:21:42+00:00,FORM_144,MWH,"SOLV Energy, Inc.",proposed sale $67.75M,67747379,,https://www.sec.gov/Archives/edgar/data/2109986/000119312526482567/0001193125-26-482567-index.htm,MEDIUM
 2026-12-01T02:21:43+00:00,FORM_144,MWH,"SOLV Energy, Inc.",proposed sale $144.30M,144301235,,https://www.sec.gov/Archives/edgar/data/2110368/000119312526482565/0001193125-26-482565-index.htm,MEDIUM
+2026-12-01T02:56:45+00:00,INSIDER_BUY,LOOP,"Loop Industries, Inc.",GEYGAN JEFFREY RICHART $3.23M,3226448,5,https://www.sec.gov/Archives/edgar/data/1733547/000173354726000006/0001733547-26-000006-index.htm,MEDIUM
+2026-12-01T02:56:47+00:00,FORM_144,SKWD,Skyward Specialty Insurance Inc,proposed sale $1.78M,1777603,,https://www.sec.gov/Archives/edgar/data/1937132/000162828026076326/0001628280-26-076326-index.htm,LOW
