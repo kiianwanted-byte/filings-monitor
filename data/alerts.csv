@@ -9042,3 +9042,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T17:01:46+00:00,FORM_144,IRM,IRON MOUNTAIN INC,proposed sale $531K,531050,,https://www.sec.gov/Archives/edgar/data/1769841/000195917326008429/0001959173-26-008429-index.htm,LOW
 2026-12-01T17:06:37+00:00,FORM_144,NEM,NEWMONT Corp /DE/,proposed sale $320K,320220,,https://www.sec.gov/Archives/edgar/data/1936354/000195917326008430/0001959173-26-008430-index.htm,LOW
 2026-12-01T17:06:37+00:00,FORM_144,SMWB,SIMILARWEB LTD.,proposed sale $6.65M,6652800,,https://www.sec.gov/Archives/edgar/data/1910424/000197640826000995/0001976408-26-000995-index.htm,LOW
+2026-12-01T17:16:54+00:00,FORM_144,HBAN,HUNTINGTON BANCSHARES INC /MD/,proposed sale $291K,290777,,https://www.sec.gov/Archives/edgar/data/1810614/000195917326008431/0001959173-26-008431-index.htm,LOW
