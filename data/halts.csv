@@ -358,3 +358,7 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-01T14:11:40+00:00,CRIS,Curis Inc.,T3,News and resumption times,19:50:00.000 11/30/2026,09:00 ET 1 Dec (22:00 SGT),NASDAQ,no
 2026-12-01T14:11:40+00:00,VIVK,"Vivakor, Inc. Cm St",T3,News and resumption times,19:50:00.000 11/30/2026,09:00 ET 1 Dec (22:00 SGT),NASDAQ,no
 2026-12-01T14:11:40+00:00,HXHX,Haoxin Holdings Ltd CL A Ord,T3,News and resumption times,19:50:00.000 11/30/2026,09:00 ET 1 Dec (22:00 SGT),NASDAQ,no
+2026-12-01T14:36:38+00:00,RBRK,"Rubrik, Inc. Class A Common Stock",M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:41.476 12/01/2026,09:35 ET 1 Dec (22:35 SGT),NYSE,no
+2026-12-01T14:36:38+00:00,BZZ,Corgi Drones & Urban Air Mobility ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:36.196 12/01/2026,09:35 ET 1 Dec (22:35 SGT),Non NASDAQ,no
+2026-12-01T14:36:38+00:00,FHIL,Federated Hermes International Leaders ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:33.833 12/01/2026,09:35 ET 1 Dec (22:35 SGT),Non NASDAQ,no
+2026-12-01T14:36:38+00:00,BRIA,BrilliA Inc Class A Ordinary Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:15.113 12/01/2026,,AMEX,no
