@@ -9053,3 +9053,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T18:01:48+00:00,FORM_144,GNRC,GENERAC HOLDINGS INC.,proposed sale $137K,137320,,https://www.sec.gov/Archives/edgar/data/1851000/000195917326008438/0001959173-26-008438-index.htm,LOW
 2026-12-01T18:01:49+00:00,FORM_144,ADI,ANALOG DEVICES INC,proposed sale $538K,537930,,https://www.sec.gov/Archives/edgar/data/2009110/000195917326008437/0001959173-26-008437-index.htm,LOW
 2026-12-01T18:11:41+00:00,FORM_144,LIF,"Life360, Inc.",proposed sale $333K,332720,,https://www.sec.gov/Archives/edgar/data/1933232/000195917326008440/0001959173-26-008440-index.htm,LOW
+2026-12-01T18:16:40+00:00,FORM_144,SNOW,Snowflake Inc.,proposed sale $2.95M,2954700,,https://www.sec.gov/Archives/edgar/data/1979088/000195917326008441/0001959173-26-008441-index.htm,LOW
