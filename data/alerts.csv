@@ -9064,3 +9064,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T19:11:37+00:00,FORM_144,TGT,TARGET CORP,proposed sale $4.30M,4300000,,https://www.sec.gov/Archives/edgar/data/1288709/000128870926000017/0001288709-26-000017-index.htm,LOW
 2026-12-01T19:16:44+00:00,FORM_144,SLNH,"Soluna Holdings, Inc",proposed sale $8K,8020,,https://www.sec.gov/Archives/edgar/data/1891684/000195917326008446/0001959173-26-008446-index.htm,LOW
 2026-12-01T19:51:47+00:00,FORM_144,MAR,MARRIOTT INTERNATIONAL INC /MD/,proposed sale $1.01M,1007981,,https://www.sec.gov/Archives/edgar/data/1898688/000195917326008447/0001959173-26-008447-index.htm,LOW
+2026-12-01T20:02:06+00:00,FORM_144,MCO,MOODYS CORP /DE/,proposed sale $838K,837824,,https://www.sec.gov/Archives/edgar/data/1481153/000195917326008448/0001959173-26-008448-index.htm,LOW
