@@ -9000,3 +9000,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T01:41:46+00:00,STAKE_13G,,"Foresite Capital Fund V, L.P.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1792204/000110465926132953/0001104659-26-132953-index.htm,LOW
 2026-12-01T01:51:58+00:00,FORM_144,ALMR,"Alamar Biosciences, Inc.",proposed sale $2.68M,2680869,,https://www.sec.gov/Archives/edgar/data/2104204/000119312526482525/0001193125-26-482525-index.htm,LOW
 2026-12-01T02:16:52+00:00,FORM_144,MWH,"SOLV Energy, Inc.",proposed sale $23.71M,23709344,,https://www.sec.gov/Archives/edgar/data/2109987/000119312526482563/0001193125-26-482563-index.htm,LOW
+2026-12-01T02:21:40+00:00,FORM_144,MWH,"SOLV Energy, Inc.",proposed sale $39.37M,39368943,,https://www.sec.gov/Archives/edgar/data/2109979/000119312526482569/0001193125-26-482569-index.htm,MEDIUM
+2026-12-01T02:21:42+00:00,FORM_144,MWH,"SOLV Energy, Inc.",proposed sale $67.75M,67747379,,https://www.sec.gov/Archives/edgar/data/2109986/000119312526482567/0001193125-26-482567-index.htm,MEDIUM
+2026-12-01T02:21:43+00:00,FORM_144,MWH,"SOLV Energy, Inc.",proposed sale $144.30M,144301235,,https://www.sec.gov/Archives/edgar/data/2110368/000119312526482565/0001193125-26-482565-index.htm,MEDIUM
