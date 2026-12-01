@@ -9027,3 +9027,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T16:01:48+00:00,FORM_144,TRU,TransUnion,proposed sale $77K,76540,,https://www.sec.gov/Archives/edgar/data/1879101/000195917326008416/0001959173-26-008416-index.htm,LOW
 2026-12-01T16:06:55+00:00,FORM_144,DGX,QUEST DIAGNOSTICS INC,proposed sale $2.65M,2648900,,https://www.sec.gov/Archives/edgar/data/1599837/000195917326008418/0001959173-26-008418-index.htm,LOW
 2026-12-01T16:06:55+00:00,FORM_144,NBHC,National Bank Holdings Corp,proposed sale $627K,627418,,https://www.sec.gov/Archives/edgar/data/2102775/000197309726000026/0001973097-26-000026-index.htm,LOW
+2026-12-01T16:11:58+00:00,FORM_144,COUR,"Coursera, Inc.",proposed sale $38K,37716,,https://www.sec.gov/Archives/edgar/data/1847374/000195917326008419/0001959173-26-008419-index.htm,LOW
