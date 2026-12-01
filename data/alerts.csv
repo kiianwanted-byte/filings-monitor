@@ -9280,3 +9280,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T22:21:53+00:00,FORM_144,AMWL,American Well Corporation,proposed sale $153K,153229,,https://www.sec.gov/Archives/edgar/data/1393584/000119312526483895/0001193125-26-483895-index.htm,LOW
 2026-12-01T22:26:48+00:00,FORM_144,ASPI,"ASP Isotopes, Inc.",proposed sale $84K,83703,,https://www.sec.gov/Archives/edgar/data/2026548/000197449426000348/0001974494-26-000348-index.htm,LOW
 2026-12-01T22:26:48+00:00,FORM_144,ASPI,"ASP Isotopes, Inc.",proposed sale $21K,20951,,https://www.sec.gov/Archives/edgar/data/2079961/000197449426000347/0001974494-26-000347-index.htm,LOW
+2026-12-01T22:31:49+00:00,FORM_144,CORT,CORCEPT THERAPEUTICS INC,proposed sale $6.82M,6822710,,https://www.sec.gov/Archives/edgar/data/1698310/000197248126000311/0001972481-26-000311-index.htm,LOW
+2026-12-01T22:31:49+00:00,FORM_144,AN,"AutoNation, Inc.",proposed sale $1.49M,1492920,,https://www.sec.gov/Archives/edgar/data/1914706/000162828026076540/0001628280-26-076540-index.htm,LOW
