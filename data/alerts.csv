@@ -9015,3 +9015,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T13:01:46+00:00,STAKE_13D,,ARC Group Securities Acquisition I,ARC Group Securities Acquisition I (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2094712/000149315226054769/0001493152-26-054769-index.htm,LOW
 2026-12-01T13:46:36+00:00,FORM_144,RVI,Robinhood Ventures Fund I,proposed sale $22.42M,22422526,,https://www.sec.gov/Archives/edgar/data/2085091/000095010326018540/0000950103-26-018540-index.htm,LOW
 2026-12-01T14:11:50+00:00,FORM_144,SBGI,"Sinclair, Inc.",proposed sale $1.60M,1602000,,https://www.sec.gov/Archives/edgar/data/1971213/000162828026076352/0001628280-26-076352-index.htm,LOW
+2026-12-01T14:21:45+00:00,STAKE_13D,,"Blackbeard Security Holdings, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2152060/000121390026125254/0001213900-26-125254-index.htm,LOW
+2026-12-01T14:21:45+00:00,STAKE_13G,,Liu Tao (Zopo),filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2155948/000121390026125252/0001213900-26-125252-index.htm,LOW
