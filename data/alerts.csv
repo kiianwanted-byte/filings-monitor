@@ -9265,3 +9265,8 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T22:01:55+00:00,FORM_144,VIK,VIKING HOLDINGS LTD,proposed sale $3.59M,3587053,,https://www.sec.gov/Archives/edgar/data/2029965/000195004726011749/0001950047-26-011749-index.htm,LOW
 2026-12-01T22:01:55+00:00,FORM_144,RGS,REGIS CORP,proposed sale $55K,55218,,https://www.sec.gov/Archives/edgar/data/1910507/000195917326008476/0001959173-26-008476-index.htm,LOW
 2026-12-01T22:01:55+00:00,STAKE_13G,,NORTHSTRIVE FUND II LP,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2099270/000121390026125531/0001213900-26-125531-index.htm,LOW
+2026-12-01T22:07:06+00:00,INSIDER_CLUSTER,BKD,Brookdale Senior Living Inc.,FIORAVANTI MARK $461K,460759,0,https://www.sec.gov/Archives/edgar/data/1332349/000133234926000078/0001332349-26-000078-index.htm,HIGH
+2026-12-01T22:07:10+00:00,FORM_144,AMPL,"Amplitude, Inc.",proposed sale $510K,509590,,https://www.sec.gov/Archives/edgar/data/1882913/000195917326008480/0001959173-26-008480-index.htm,LOW
+2026-12-01T22:07:11+00:00,FORM_144,AON,Aon plc,proposed sale $1.10M,1099266,,https://www.sec.gov/Archives/edgar/data/2076043/000195917326008479/0001959173-26-008479-index.htm,LOW
+2026-12-01T22:07:11+00:00,FORM_144,VIK,VIKING HOLDINGS LTD,proposed sale $3.59M,3587003,,https://www.sec.gov/Archives/edgar/data/2029920/000195004726011755/0001950047-26-011755-index.htm,LOW
+2026-12-01T22:07:12+00:00,FORM_144,OFG,OFG Bancorp,proposed sale $382K,382000,,https://www.sec.gov/Archives/edgar/data/1963953/000196395326000012/0001963953-26-000012-index.htm,LOW
