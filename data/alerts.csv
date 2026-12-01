@@ -9270,3 +9270,8 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T22:07:11+00:00,FORM_144,AON,Aon plc,proposed sale $1.10M,1099266,,https://www.sec.gov/Archives/edgar/data/2076043/000195917326008479/0001959173-26-008479-index.htm,LOW
 2026-12-01T22:07:11+00:00,FORM_144,VIK,VIKING HOLDINGS LTD,proposed sale $3.59M,3587003,,https://www.sec.gov/Archives/edgar/data/2029920/000195004726011755/0001950047-26-011755-index.htm,LOW
 2026-12-01T22:07:12+00:00,FORM_144,OFG,OFG Bancorp,proposed sale $382K,382000,,https://www.sec.gov/Archives/edgar/data/1963953/000196395326000012/0001963953-26-000012-index.htm,LOW
+2026-12-01T22:16:45+00:00,INSIDER_CLUSTER,APLD,Applied Digital Corp.,MILLER DOUGLAS S $276K,275800,1,https://www.sec.gov/Archives/edgar/data/1193054/000162828026076532/0001628280-26-076532-index.htm,HIGH
+2026-12-01T22:16:48+00:00,FORM_144,TLN,TALEN ENERGY CORPORATION,proposed sale $5.65M,5651373,,https://www.sec.gov/Archives/edgar/data/2028524/000195824426000754/0001958244-26-000754-index.htm,LOW
+2026-12-01T22:16:49+00:00,FORM_144,CDNA,"CareDx, Inc.",proposed sale $239K,239047,,https://www.sec.gov/Archives/edgar/data/1781127/000195824426000753/0001958244-26-000753-index.htm,LOW
+2026-12-01T22:16:49+00:00,FORM_144,LARK,LANDMARK BANCORP INC,proposed sale $31K,30746,,https://www.sec.gov/Archives/edgar/data/1141688/000100027526000138/0001000275-26-000138-index.htm,LOW
+2026-12-01T22:16:50+00:00,FORM_144,AMWL,American Well Corporation,proposed sale $39K,38831,,https://www.sec.gov/Archives/edgar/data/1824038/000119312526483867/0001193125-26-483867-index.htm,LOW
