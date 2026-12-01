@@ -9037,3 +9037,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T16:36:47+00:00,FORM_144,TLN,Talen Energy Corp,proposed sale $1.09M,1090510,,https://www.sec.gov/Archives/edgar/data/2028467/000195917326008425/0001959173-26-008425-index.htm,LOW
 2026-12-01T16:41:34+00:00,FORM_144,MKSI,MKS INC,proposed sale $61K,61206,,https://www.sec.gov/Archives/edgar/data/1548935/000195917326008426/0001959173-26-008426-index.htm,LOW
 2026-12-01T16:51:45+00:00,FORM_144,MTG,MGIC INVESTMENT CORP,proposed sale $806K,805800,,https://www.sec.gov/Archives/edgar/data/1687897/000195917326008427/0001959173-26-008427-index.htm,LOW
+2026-12-01T16:56:46+00:00,FORM_144,TENB,"Tenable Holdings, Inc.",proposed sale $215K,215039,,https://www.sec.gov/Archives/edgar/data/1660280/000195917326008428/0001959173-26-008428-index.htm,LOW

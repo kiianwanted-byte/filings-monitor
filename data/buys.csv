@@ -3396,3 +3396,5 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-01T15:16:45+00:00,2026-11-25,BGDE,"Big Digital Energy, Inc.","Endeavor Blockchain, LLC",10% owner,1000,2.05,2045,2.3,0000912282-26-001586
 2026-12-01T15:16:47+00:00,2026-11-30,NRGV,"Energy Vault Holdings, Inc.",Dahiya Nitin,Chief Financial Officer,6000,3.21,19260,1.5,0002148111-26-000005
 2026-12-01T16:46:48+00:00,2026-11-27,SNNF,"Seneca Bancorp, Inc.",Vitale Joseph G,"Director, President and CEO",2000,12.85,25700,14.4,0001437749-26-038523
+2026-12-01T16:56:44+00:00,2026-11-30,OVLY,Oak Valley Bancorp,Leonard Daniel J,Director,125,33.59,4198,0.2,0001437749-26-038525
+2026-12-01T16:56:45+00:00,2026-11-30,RVP,RETRACTABLE TECHNOLOGIES INC,SHAW THOMAS J,"Director, PRESIDENT AND CEO, 10% owner",1717,0.59,1011,0.0,0001174567-26-000004
