@@ -9021,3 +9021,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T15:26:42+00:00,FORM_144,NBHC,National Bank Holdings Corporation,proposed sale $36K,35608,,https://www.sec.gov/Archives/edgar/data/1558071/000162828026076362/0001628280-26-076362-index.htm,LOW
 2026-12-01T15:36:35+00:00,FORM_144,ACEL,Accel Entertainment Inc,proposed sale $338K,338000,,https://www.sec.gov/Archives/edgar/data/1794567/000162828026076363/0001628280-26-076363-index.htm,LOW
 2026-12-01T15:36:36+00:00,FORM_144,MRSH,"MARSH & MCLENNAN COMPANIES, INC.",proposed sale $3.58M,3578708,,https://www.sec.gov/Archives/edgar/data/1580963/000195917326008413/0001959173-26-008413-index.htm,LOW
+2026-12-01T15:41:49+00:00,FORM_144,PNR,PENTAIR plc,proposed sale $373K,373267,,https://www.sec.gov/Archives/edgar/data/1197608/000195917326008414/0001959173-26-008414-index.htm,LOW
