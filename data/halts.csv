@@ -348,3 +348,9 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-11-30T16:26:31+00:00,LUD,Luda Technology Group Limited Ordinary Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",11:23:28.666 11/30/2026,,AMEX,no
 2026-11-30T16:36:34+00:00,KCA=,,M,"Volatility pause, single stock (NYSE or other exchange listed)",11:34:59.710 11/30/2026,,NYSE,no
 2026-11-30T18:16:40+00:00,WPAC=,,M,"Volatility pause, single stock (NYSE or other exchange listed)",13:15:14.626 11/30/2026,,NYSE,no
+2026-12-01T02:55:32+00:00,PSNL,"Personalis, Inc. Common Stock",T12,Additional information requested,19:50:00.000 11/30/2026,,NASDAQ,no
+2026-12-01T02:55:32+00:00,TRUG,TruGolf Holdings Inc Cl A Cm,T1,News pending,19:50:00.000 11/30/2026,,NASDAQ,yes
+2026-12-01T02:55:32+00:00,CRIS,Curis Inc.,T1,News pending,19:50:00.000 11/30/2026,,NASDAQ,yes
+2026-12-01T02:55:32+00:00,VIVK,"Vivakor, Inc. Cm St",T1,News pending,19:50:00.000 11/30/2026,,NASDAQ,yes
+2026-12-01T02:55:32+00:00,DSGR,Distribution Solutions Gp Cmn,T12,Additional information requested,19:50:00.000 11/30/2026,,NASDAQ,no
+2026-12-01T02:55:32+00:00,HXHX,Haoxin Holdings Ltd CL A Ord,T1,News pending,19:50:00.000 11/30/2026,,NASDAQ,yes
