@@ -3389,3 +3389,6 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-01T11:11:50+00:00,2026-11-27,MSC,STUDIO CITY INTERNATIONAL HOLDINGS Ltd,HO LAWRENCE YAU LUNG,Director,20,0.31,6,0.0,0001193125-26-482788
 2026-12-01T11:26:34+00:00,2026-11-27,OWLS,OBOOK HOLDINGS INC.,WANG CHUN KAI,"Director, Chief Executive Officer",2431,2.38,5783,0.1,0002109337-26-000022
 2026-12-01T13:01:44+00:00,2026-11-30,ARAI,Arrive AI Inc.,O'Toole Daniel Steven,"Director, Chief Executive Officer, 10% owner",10000,1.82,18220,2.0,0001493152-26-054767
+2026-12-01T13:26:39+00:00,2026-11-27,SRTA,"Strata Critical Medical, Inc.",Tomkiel Melissa M.,"Director, Co-CEO and General Counsel",5250,4.71,24701,0.2,0001628280-26-076349
+2026-12-01T13:26:40+00:00,2026-11-27,SRTA,"Strata Critical Medical, Inc.",Heyburn William A.,"Director, Co-CEO and CFO",20879,4.79,99995,1.2,0001628280-26-076348
+2026-12-01T13:26:40+00:00,2026-11-30,SRTA,"Strata Critical Medical, Inc.",LAUCK ANDREW,Director,5000,4.77,23849,2.9,0001628280-26-076347
