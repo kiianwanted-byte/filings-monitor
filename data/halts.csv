@@ -362,3 +362,5 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-01T14:36:38+00:00,BZZ,Corgi Drones & Urban Air Mobility ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:36.196 12/01/2026,09:35 ET 1 Dec (22:35 SGT),Non NASDAQ,no
 2026-12-01T14:36:38+00:00,FHIL,Federated Hermes International Leaders ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:33.833 12/01/2026,09:35 ET 1 Dec (22:35 SGT),Non NASDAQ,no
 2026-12-01T14:36:38+00:00,BRIA,BrilliA Inc Class A Ordinary Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:15.113 12/01/2026,,AMEX,no
+2026-12-01T14:41:41+00:00,APUS,"Apimeds Pharmaceuticals US, Inc. Common Stock",M,"Volatility pause, single stock (NYSE or other exchange listed)",09:36:35.766 12/01/2026,,AMEX,no
+2026-12-01T14:41:41+00:00,AIRI,Air Industries Group Common Stock,T1,News pending,09:34:00.777 12/01/2026,,AMEX,yes
