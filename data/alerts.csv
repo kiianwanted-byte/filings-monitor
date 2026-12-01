@@ -9240,3 +9240,12 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T21:46:52+00:00,FORM_144,PGNY,PROGYNY INC,proposed sale $3.67M,3670000,,https://www.sec.gov/Archives/edgar/data/1576145/000195004726011735/0001950047-26-011735-index.htm,LOW
 2026-12-01T21:46:53+00:00,FORM_144,BIRD,"Smartbird, Inc.",proposed sale $38K,38150,,https://www.sec.gov/Archives/edgar/data/2139664/000192109426001275/0001921094-26-001275-index.htm,LOW
 2026-12-01T21:46:53+00:00,FORM_144,PGNY,"Progyny, Inc.",proposed sale $5.78M,5775442,,https://www.sec.gov/Archives/edgar/data/1576147/000195004726011734/0001950047-26-011734-index.htm,LOW
+2026-12-01T21:51:33+00:00,INSIDER_CLUSTER,TMS,Teamshares Inc,Shiiba Kevin Rikio $517K,517085,4,https://www.sec.gov/Archives/edgar/data/2134151/000162828026076517/0001628280-26-076517-index.htm,HIGH
+2026-12-01T21:51:37+00:00,FORM_144,CBLL,"Ceribell, Inc.",proposed sale $43K,43212,,https://www.sec.gov/Archives/edgar/data/2035786/000195917326008474/0001959173-26-008474-index.htm,LOW
+2026-12-01T21:51:38+00:00,FORM_144,WAB,Westinghouse Air Brake Technologies Corporation,proposed sale $1.95M,1951251,,https://www.sec.gov/Archives/edgar/data/1767799/000195824426000752/0001958244-26-000752-index.htm,LOW
+2026-12-01T21:51:39+00:00,FORM_144,SIBN,"SI-BONE, INC.",proposed sale $1.15M,1154187,,https://www.sec.gov/Archives/edgar/data/1459839/000195004726011747/0001950047-26-011747-index.htm,LOW
+2026-12-01T21:51:39+00:00,FORM_144,ROIV,ROIVANT SCIENCES LTD,proposed sale $1.96M,1960500,,https://www.sec.gov/Archives/edgar/data/1647805/000195004726011746/0001950047-26-011746-index.htm,LOW
+2026-12-01T21:51:40+00:00,FORM_144,GRND,Grindr Inc.,proposed sale $7.33M,7325000,,https://www.sec.gov/Archives/edgar/data/1833678/000195004726011745/0001950047-26-011745-index.htm,LOW
+2026-12-01T21:51:41+00:00,FORM_144,SYRE,SPYRE THERAPEUTICS INC,proposed sale $3.19M,3186000,,https://www.sec.gov/Archives/edgar/data/1853327/000195004726011744/0001950047-26-011744-index.htm,LOW
+2026-12-01T21:51:41+00:00,FORM_144,LCID,LUCID GROUP INC NEW,proposed sale $8K,8250,,https://www.sec.gov/Archives/edgar/data/1974165/000195004726011743/0001950047-26-011743-index.htm,LOW
+2026-12-01T21:51:41+00:00,FORM_144,RKLB,ROCKET LAB CORPORATION,proposed sale $7.61M,7606320,,https://www.sec.gov/Archives/edgar/data/1819994/000195004726011742/0001950047-26-011742-index.htm,LOW
