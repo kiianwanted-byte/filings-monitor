@@ -9088,3 +9088,26 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T21:01:57+00:00,FORM_144,JAZZ,Jazz Pharmaceuticals Plc,proposed sale $1.49M,1488120,,https://www.sec.gov/Archives/edgar/data/1232524/000162828026076447/0001628280-26-076447-index.htm,LOW
 2026-12-01T21:01:58+00:00,FORM_144,CRTO,Criteo S.A.,proposed sale $19K,18952,,https://www.sec.gov/Archives/edgar/data/1749338/000197337926000391/0001973379-26-000391-index.htm,LOW
 2026-12-01T21:01:58+00:00,FORM_144,WHLR,"WHEELER REAL ESTATE INVESTMENT TRUST, INC.",proposed sale $568K,568000,,https://www.sec.gov/Archives/edgar/data/1527541/000139707626000020/0001397076-26-000020-index.htm,LOW
+2026-12-01T21:06:55+00:00,FORM_144,KSPI,Joint Stock Co Kaspi.kz,proposed sale $69.06M,69062370,,https://www.sec.gov/Archives/edgar/data/2029485/000196922326001229/0001969223-26-001229-index.htm,MEDIUM
+2026-12-01T21:06:56+00:00,FORM_144,WK,WORKIVA INC.,proposed sale $134K,134180,,https://www.sec.gov/Archives/edgar/data/1523753/000195004726011657/0001950047-26-011657-index.htm,LOW
+2026-12-01T21:06:57+00:00,FORM_144,LBRT,Liberty Energy Inc.,proposed sale $44K,43694,,https://www.sec.gov/Archives/edgar/data/1705066/000192109426001267/0001921094-26-001267-index.htm,LOW
+2026-12-01T21:06:57+00:00,FORM_144,SO,Southern Company,proposed sale $9K,9454,,https://www.sec.gov/Archives/edgar/data/2082705/000162828026076460/0001628280-26-076460-index.htm,LOW
+2026-12-01T21:06:58+00:00,FORM_144,VSAT,"VIASAT, INC.",proposed sale $8.10M,8102128,,https://www.sec.gov/Archives/edgar/data/1229083/000195004726011656/0001950047-26-011656-index.htm,LOW
+2026-12-01T21:06:58+00:00,FORM_144,MANE,VERADERMICS INC,proposed sale $1.91M,1908490,,https://www.sec.gov/Archives/edgar/data/2107508/000196858226001196/0001968582-26-001196-index.htm,LOW
+2026-12-01T21:06:59+00:00,FORM_144,CRTO,Criteo S.A.,proposed sale $21K,20824,,https://www.sec.gov/Archives/edgar/data/1769573/000197337926000393/0001973379-26-000393-index.htm,LOW
+2026-12-01T21:06:59+00:00,FORM_144,SYK,STRYKER CORPORATION,proposed sale $316K,315745,,https://www.sec.gov/Archives/edgar/data/1886518/000195004726011655/0001950047-26-011655-index.htm,LOW
+2026-12-01T21:06:59+00:00,FORM_144,EGAN,EGAIN CORPORATION,proposed sale $36K,36020,,https://www.sec.gov/Archives/edgar/data/2040340/000195004726011654/0001950047-26-011654-index.htm,LOW
+2026-12-01T21:07:00+00:00,FORM_144,MAZE,"Maze Therapeutics, Inc.",proposed sale $1.26M,1256181,,https://www.sec.gov/Archives/edgar/data/1842295/000196922326001228/0001969223-26-001228-index.htm,LOW
+2026-12-01T21:07:00+00:00,FORM_144,LNSR,"LENSAR, INC.",proposed sale $31K,30638,,https://www.sec.gov/Archives/edgar/data/1744662/000195004726011653/0001950047-26-011653-index.htm,LOW
+2026-12-01T21:07:01+00:00,FORM_144,YUM,"YUM! Brands, Inc.",proposed sale $86K,86480,,https://www.sec.gov/Archives/edgar/data/1783787/000162828026076458/0001628280-26-076458-index.htm,LOW
+2026-12-01T21:07:02+00:00,FORM_144,CERS,CERUS CORPORATION,proposed sale $63K,63315,,https://www.sec.gov/Archives/edgar/data/1564252/000195004726011652/0001950047-26-011652-index.htm,LOW
+2026-12-01T21:07:02+00:00,FORM_144,YUM,"YUM! Brands, Inc.",proposed sale $93K,92552,,https://www.sec.gov/Archives/edgar/data/2057807/000162828026076456/0001628280-26-076456-index.htm,LOW
+2026-12-01T21:07:03+00:00,FORM_144,PACS,"PACS Group, Inc.",proposed sale $5.49M,5494800,,https://www.sec.gov/Archives/edgar/data/2014386/000196922326001227/0001969223-26-001227-index.htm,LOW
+2026-12-01T21:07:03+00:00,FORM_144,LYFT,"Lyft, Inc.",proposed sale $117K,117181,,https://www.sec.gov/Archives/edgar/data/2034826/000192109426001266/0001921094-26-001266-index.htm,LOW
+2026-12-01T21:07:04+00:00,FORM_144,VMRK,VIVMARK RESIDENTIAL,proposed sale $960K,960395,,https://www.sec.gov/Archives/edgar/data/1564771/000162828026076454/0001628280-26-076454-index.htm,LOW
+2026-12-01T21:07:04+00:00,FORM_144,VSXY,Victoria's Secret & Co.,proposed sale $725K,724780,,https://www.sec.gov/Archives/edgar/data/1916977/000162828026076453/0001628280-26-076453-index.htm,LOW
+2026-12-01T21:07:05+00:00,FORM_144,CRTO,Criteo S.A.,proposed sale $8K,7507,,https://www.sec.gov/Archives/edgar/data/2148390/000197337926000392/0001973379-26-000392-index.htm,LOW
+2026-12-01T21:07:05+00:00,FORM_144,MPWR,"MONOLITHIC POWER SYSTEMS, INC.",proposed sale $28K,28000,,https://www.sec.gov/Archives/edgar/data/2159561/000195004726011651/0001950047-26-011651-index.htm,LOW
+2026-12-01T21:07:06+00:00,FORM_144,MANE,VERADERMICS INC,proposed sale $2.96M,2961450,,https://www.sec.gov/Archives/edgar/data/2107415/000196858226001195/0001968582-26-001195-index.htm,LOW
+2026-12-01T21:07:06+00:00,FORM_144,WWD,"WOODWARD, INC.",proposed sale $1.05M,1049400,,https://www.sec.gov/Archives/edgar/data/1454930/000195004726011650/0001950047-26-011650-index.htm,LOW
+2026-12-01T21:07:07+00:00,FORM_144,BETA,"BETA Technologies, Inc.",proposed sale $279K,278728,,https://www.sec.gov/Archives/edgar/data/2090083/000195917326008464/0001959173-26-008464-index.htm,LOW
