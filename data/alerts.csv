@@ -9030,3 +9030,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T16:11:58+00:00,FORM_144,COUR,"Coursera, Inc.",proposed sale $38K,37716,,https://www.sec.gov/Archives/edgar/data/1847374/000195917326008419/0001959173-26-008419-index.htm,LOW
 2026-12-01T16:16:48+00:00,FORM_144,GNRC,GENERAC HOLDINGS INC.,proposed sale $1.12M,1121900,,https://www.sec.gov/Archives/edgar/data/1483001/000195917326008421/0001959173-26-008421-index.htm,LOW
 2026-12-01T16:16:48+00:00,FORM_144,IBTA,"Ibotta, Inc.",proposed sale $345K,344520,,https://www.sec.gov/Archives/edgar/data/1873513/000195917326008420/0001959173-26-008420-index.htm,LOW
+2026-12-01T16:26:44+00:00,FORM_144,OBIO,"Orchestra BioMed Holdings, Inc.",proposed sale $102K,102358,,https://www.sec.gov/Archives/edgar/data/1814114/000195917326008423/0001959173-26-008423-index.htm,LOW
+2026-12-01T16:26:44+00:00,FORM_144,YOU,"Clear Secure, Inc.",proposed sale $653K,653037,,https://www.sec.gov/Archives/edgar/data/1856314/000195917326008422/0001959173-26-008422-index.htm,LOW
