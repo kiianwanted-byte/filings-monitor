@@ -9282,3 +9282,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-01T22:26:48+00:00,FORM_144,ASPI,"ASP Isotopes, Inc.",proposed sale $21K,20951,,https://www.sec.gov/Archives/edgar/data/2079961/000197449426000347/0001974494-26-000347-index.htm,LOW
 2026-12-01T22:31:49+00:00,FORM_144,CORT,CORCEPT THERAPEUTICS INC,proposed sale $6.82M,6822710,,https://www.sec.gov/Archives/edgar/data/1698310/000197248126000311/0001972481-26-000311-index.htm,LOW
 2026-12-01T22:31:49+00:00,FORM_144,AN,"AutoNation, Inc.",proposed sale $1.49M,1492920,,https://www.sec.gov/Archives/edgar/data/1914706/000162828026076540/0001628280-26-076540-index.htm,LOW
+2026-12-01T22:36:35+00:00,FORM_144,REPL,"REPLIMUNE GROUP, INC.",proposed sale $314K,314075,,https://www.sec.gov/Archives/edgar/data/1978705/000195004726011758/0001950047-26-011758-index.htm,LOW
+2026-12-01T22:36:35+00:00,FORM_144,SHOP,SHOPIFY INC.,proposed sale $1.92M,1920125,,https://www.sec.gov/Archives/edgar/data/1962731/000195004726011757/0001950047-26-011757-index.htm,LOW
+2026-12-01T22:36:37+00:00,FORM_144,ARHS,"Arhaus, Inc.",proposed sale $1.41M,1406905,,https://www.sec.gov/Archives/edgar/data/1888118/000195824426000756/0001958244-26-000756-index.htm,LOW
+2026-12-01T22:36:37+00:00,FORM_144,FRMI,Fermi Inc.,proposed sale $5.50M,5495189,,https://www.sec.gov/Archives/edgar/data/2071778/000195824426000755/0001958244-26-000755-index.htm,LOW
