@@ -3417,3 +3417,5 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-01T21:11:44+00:00,2026-11-30,UMAC,"Unusual Machines, Inc.",Evans Allan Thomas,"Director, Chief Executive Officer",100000,9.92,991590,60.4,0001683168-26-009210
 2026-12-01T21:11:49+00:00,2026-11-30,SER,"Serina Therapeutics, Inc.",Bailey Gregory,Director,4902,1.45,7107,0.1,0001329505-26-000011
 2026-12-01T21:11:52+00:00,2026-12-01,ATLO,AMES NATIONAL CORP,Swartz Kevin L,Director,200,32.33,6466,3.7,0001670150-26-000001
+2026-12-01T21:16:59+00:00,2026-11-30,VENU,Venu Holding Corp,ROTH JAY W,"Director, CEO & Chairman, 10% owner",3941,1.27,4999,0.0,0001493152-26-054849
+2026-12-01T21:17:01+00:00,2026-11-27,UVV,UNIVERSAL CORP /VA/,Wigner Preston Douglas,"Director, Chairman, President & CEO",6114,32.85,200861,5.0,0001193125-26-483738
