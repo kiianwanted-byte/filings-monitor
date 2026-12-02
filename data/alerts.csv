@@ -9414,3 +9414,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T20:31:46+00:00,FORM_144,PTCT,"PTC THERAPEUTICS, INC.",proposed sale $192K,191679,,https://www.sec.gov/Archives/edgar/data/1808968/000195917326008504/0001959173-26-008504-index.htm,LOW
 2026-12-02T20:42:09+00:00,FORM_144,AMCR,Amcor plc,proposed sale $90K,90098,,https://www.sec.gov/Archives/edgar/data/2040293/000195917326008507/0001959173-26-008507-index.htm,LOW
 2026-12-02T20:42:09+00:00,FORM_144,SGHT,"Sight Sciences, Inc.",proposed sale $30K,29536,,https://www.sec.gov/Archives/edgar/data/1961970/000195917326008506/0001959173-26-008506-index.htm,LOW
+2026-12-02T20:46:51+00:00,FORM_144,AMCR,Amcor plc,proposed sale $81K,81335,,https://www.sec.gov/Archives/edgar/data/1828255/000195917326008509/0001959173-26-008509-index.htm,LOW
+2026-12-02T20:46:51+00:00,FORM_144,SPT,"Sprout Social, Inc.",proposed sale $8K,7641,,https://www.sec.gov/Archives/edgar/data/1791946/000195917326008508/0001959173-26-008508-index.htm,LOW
