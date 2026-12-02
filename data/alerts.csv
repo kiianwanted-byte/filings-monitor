@@ -9403,3 +9403,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T18:51:55+00:00,FORM_144,RNG,Ringcentral Inc.,proposed sale $885K,884905,,https://www.sec.gov/Archives/edgar/data/1586648/000162828026076660/0001628280-26-076660-index.htm,LOW
 2026-12-02T18:51:55+00:00,STAKE_13D,,LOO SEE YUEN,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2159016/000149315226054951/0001493152-26-054951-index.htm,LOW
 2026-12-02T19:07:00+00:00,FORM_144,NXST,"NEXSTAR MEDIA GROUP, INC.",proposed sale $221K,220848,,https://www.sec.gov/Archives/edgar/data/1418459/000195917326008500/0001959173-26-008500-index.htm,LOW
+2026-12-02T19:31:40+00:00,FORM_144,LSCC,Lattice Semiconductor Corporation,proposed sale $511K,511000,,https://www.sec.gov/Archives/edgar/data/1560798/000162828026076679/0001628280-26-076679-index.htm,LOW
+2026-12-02T19:31:40+00:00,FORM_144,TOST,"Toast, Inc.",proposed sale $505K,504512,,https://www.sec.gov/Archives/edgar/data/2004790/000195917326008501/0001959173-26-008501-index.htm,LOW
