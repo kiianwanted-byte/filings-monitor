@@ -9416,3 +9416,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T20:42:09+00:00,FORM_144,SGHT,"Sight Sciences, Inc.",proposed sale $30K,29536,,https://www.sec.gov/Archives/edgar/data/1961970/000195917326008506/0001959173-26-008506-index.htm,LOW
 2026-12-02T20:46:51+00:00,FORM_144,AMCR,Amcor plc,proposed sale $81K,81335,,https://www.sec.gov/Archives/edgar/data/1828255/000195917326008509/0001959173-26-008509-index.htm,LOW
 2026-12-02T20:46:51+00:00,FORM_144,SPT,"Sprout Social, Inc.",proposed sale $8K,7641,,https://www.sec.gov/Archives/edgar/data/1791946/000195917326008508/0001959173-26-008508-index.htm,LOW
+2026-12-02T20:51:54+00:00,FORM_144,FLD,"Fold Holdings, Inc.",proposed sale $2,2,,https://www.sec.gov/Archives/edgar/data/2057497/000195917326008512/0001959173-26-008512-index.htm,LOW
+2026-12-02T20:51:54+00:00,FORM_144,SPT,"Sprout Social, Inc.",proposed sale $120K,120418,,https://www.sec.gov/Archives/edgar/data/1791816/000195917326008511/0001959173-26-008511-index.htm,LOW
+2026-12-02T20:51:55+00:00,FORM_144,ALAB,"Astera Labs, Inc.",proposed sale $2.56M,2564544,,https://www.sec.gov/Archives/edgar/data/1736297/000197325126000045/0001973251-26-000045-index.htm,LOW
+2026-12-02T20:51:55+00:00,FORM_144,AMCR,Amcor plc,proposed sale $12K,11503,,https://www.sec.gov/Archives/edgar/data/1748790/000195917326008510/0001959173-26-008510-index.htm,LOW
