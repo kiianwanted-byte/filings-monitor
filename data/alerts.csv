@@ -9523,3 +9523,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T21:52:06+00:00,STAKE_13G,,Smart Logistics Global Ltd,Smart Logistics Global Ltd (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1987189/000169967326000014/0001699673-26-000014-index.htm,LOW
 2026-12-02T21:57:06+00:00,FORM_144,BAND,"Bandwidth, Inc.",proposed sale $164K,163520,,https://www.sec.gov/Archives/edgar/data/1807759/000196858226001216/0001968582-26-001216-index.htm,LOW
 2026-12-02T21:57:06+00:00,FORM_144,TMO,THERMO FISHER SCIENTIFIC INC.,proposed sale $7.01M,7012376,,https://www.sec.gov/Archives/edgar/data/1216055/000195917326008526/0001959173-26-008526-index.htm,LOW
+2026-12-02T22:01:46+00:00,FORM_144,SPIR,"SPIRE GLOBAL, INC.",proposed sale $8K,8027,,https://www.sec.gov/Archives/edgar/data/1856304/000195004726011814/0001950047-26-011814-index.htm,LOW
+2026-12-02T22:01:46+00:00,FORM_144,TDOC,"Teladoc Health, Inc.",proposed sale $48K,48051,,https://www.sec.gov/Archives/edgar/data/2037711/000195917326008527/0001959173-26-008527-index.htm,LOW
+2026-12-02T22:01:47+00:00,FORM_144,MSI,"MOTOROLA SOLUTIONS, INC.",proposed sale $19.46M,19456192,,https://www.sec.gov/Archives/edgar/data/1201232/000195004726011813/0001950047-26-011813-index.htm,LOW
+2026-12-02T22:01:47+00:00,STAKE_13G,,"Foresite Capital Fund V, L.P.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1792204/000110465926133857/0001104659-26-133857-index.htm,LOW
