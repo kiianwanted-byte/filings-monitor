@@ -9546,3 +9546,9 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T22:21:52+00:00,FORM_144,NWL,NEWELL BRANDS INC.,proposed sale $351K,350739,,https://www.sec.gov/Archives/edgar/data/1633076/000195917326008532/0001959173-26-008532-index.htm,LOW
 2026-12-02T22:21:53+00:00,STAKE_13G,,"BlackRock, Inc.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2012383/000201238326004000/0002012383-26-004000-index.htm,LOW
 2026-12-02T22:21:53+00:00,STAKE_13G,,"BlackRock, Inc.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2012383/000201238326003998/0002012383-26-003998-index.htm,LOW
+2026-12-02T22:31:50+00:00,INSIDER_BUY,LAKEX,Clearlake Private Markets Fund,"Clearlake Capital RIC Management, LLC $9.90M",9900000,1,https://www.sec.gov/Archives/edgar/data/2130102/000119312526485500/0001193125-26-485500-index.htm,MEDIUM
+2026-12-02T22:31:58+00:00,INSIDER_BUY,IESC,"IES Holdings, Inc.",Fouts John Louis $485K,485475,2,https://www.sec.gov/Archives/edgar/data/2039454/000104826826000202/0001048268-26-000202-index.htm,MEDIUM
+2026-12-02T22:32:05+00:00,FORM_144,STUB,"StubHub Holdings, Inc.",proposed sale $3.90M,3901406,,https://www.sec.gov/Archives/edgar/data/2059741/000196858226001218/0001968582-26-001218-index.htm,LOW
+2026-12-02T22:32:06+00:00,FORM_144,IT,"GARTNER, INC.",proposed sale $143K,142949,,https://www.sec.gov/Archives/edgar/data/1843710/000195004726011816/0001950047-26-011816-index.htm,LOW
+2026-12-02T22:32:07+00:00,FORM_144,CVLT,COMMVAULT SYSTEMS INC,proposed sale $2.50M,2500319,,https://www.sec.gov/Archives/edgar/data/1560814/000195917326008536/0001959173-26-008536-index.htm,LOW
+2026-12-02T22:32:07+00:00,FORM_144,OSCR,"Oscar Health, Inc.",proposed sale $766K,766074,,https://www.sec.gov/Archives/edgar/data/1568651/000195917326008535/0001959173-26-008535-index.htm,LOW
