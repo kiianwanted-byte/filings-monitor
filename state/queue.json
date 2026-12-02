@@ -1,33 +1,11 @@
 [
 {
-"key": "4|0001918704-26-038060",
+"key": "4|0001660111-26-000008",
 "form": "4",
-"accession": "0001918704-26-038060",
-"company": "BofA Finance LLC",
-"cik": "0001682472",
-"link": "https://www.sec.gov/Archives/edgar/data/1682472/000191870426038060/0001918704-26-038060-index.htm",
-"filed": "2026-12-02",
-"actual_form": "424B2",
-"tries": 1
-},
-{
-"key": "4|0001402419-26-000009",
-"form": "4",
-"accession": "0001402419-26-000009",
-"company": "Sutton Mark S",
-"cik": "0001402419",
-"link": "https://www.sec.gov/Archives/edgar/data/1402419/000140241926000009/0001402419-26-000009-index.htm",
-"filed": "2026-12-02",
-"actual_form": "4",
-"tries": 1
-},
-{
-"key": "4|0001183768-26-000016",
-"form": "4",
-"accession": "0001183768-26-000016",
-"company": "Dalrymple Robert H",
-"cik": "0001183768",
-"link": "https://www.sec.gov/Archives/edgar/data/1183768/000118376826000016/0001183768-26-000016-index.htm",
+"accession": "0001660111-26-000008",
+"company": "Gates Anne",
+"cik": "0001660111",
+"link": "https://www.sec.gov/Archives/edgar/data/1660111/000166011126000008/0001660111-26-000008-index.htm",
 "filed": "2026-12-02",
 "actual_form": "4",
 "tries": 1

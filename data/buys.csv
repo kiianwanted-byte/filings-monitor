@@ -3482,3 +3482,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-02T16:06:36+00:00,2026-11-30,,John Hancock GA Mortgage Trust,Manulife (Singapore) Pte. Ltd.,10% owner,111389,17.95,1999990,0.7,0001837478-26-000020
 2026-12-02T16:11:54+00:00,2026-11-30,,John Hancock GA Mortgage Trust,Manulife (International) Ltd,10% owner,556945,17.95,9999950,1.1,0001765518-26-000008
 2026-12-02T16:57:05+00:00,2026-12-01,ADMQ,"ADM ENDEAVORS, INC.",Tsang Chi Kwong,CFO,88000,0.03,2992,118.5,0001493152-26-054924
+2026-12-02T17:31:36+00:00,2026-11-30,BBCI,Bradbury Capital Inc.,LOO SEE YUEN,"Director, Chief Executive Officer, 10% owner",85000,3.41,289550,10.6,0001493152-26-054932
