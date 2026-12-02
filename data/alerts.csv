@@ -9467,3 +9467,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T21:22:16+00:00,FORM_144,PWP,PERELLA WEINBERG PARTNERS,proposed sale $194K,193907,,https://www.sec.gov/Archives/edgar/data/1777835/000195004726011776/0001950047-26-011776-index.htm,LOW
 2026-12-02T21:22:17+00:00,FORM_144,TTWO,TAKE TWO INTERACTIVE SOFTWARE INC,proposed sale $323K,322988,,https://www.sec.gov/Archives/edgar/data/1399513/000195917326008520/0001959173-26-008520-index.htm,LOW
 2026-12-02T21:22:17+00:00,STAKE_13G,,"Column Group IV GP, LP",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1796356/000119312526485224/0001193125-26-485224-index.htm,LOW
+2026-12-02T21:27:15+00:00,FORM_144,JHX,James Hardie Industries plc,proposed sale $44K,43556,,https://www.sec.gov/Archives/edgar/data/1594032/000195917326008522/0001959173-26-008522-index.htm,LOW
+2026-12-02T21:27:16+00:00,FORM_144,EVRG,"EVERGY KANSAS CENTRAL, INC.",proposed sale $204K,204357,,https://www.sec.gov/Archives/edgar/data/1711269/000195004726011784/0001950047-26-011784-index.htm,LOW
+2026-12-02T21:27:16+00:00,FORM_144,RGS,REGIS CORP,proposed sale $76K,75683,,https://www.sec.gov/Archives/edgar/data/1211005/000195917326008521/0001959173-26-008521-index.htm,LOW
+2026-12-02T21:27:20+00:00,FORM_144,FOXA,FOX CORPORATION,proposed sale $351K,350611,,https://www.sec.gov/Archives/edgar/data/1769066/000195004726011782/0001950047-26-011782-index.htm,LOW
