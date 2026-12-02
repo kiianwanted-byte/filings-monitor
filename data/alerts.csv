@@ -9406,3 +9406,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T19:31:40+00:00,FORM_144,LSCC,Lattice Semiconductor Corporation,proposed sale $511K,511000,,https://www.sec.gov/Archives/edgar/data/1560798/000162828026076679/0001628280-26-076679-index.htm,LOW
 2026-12-02T19:31:40+00:00,FORM_144,TOST,"Toast, Inc.",proposed sale $505K,504512,,https://www.sec.gov/Archives/edgar/data/2004790/000195917326008501/0001959173-26-008501-index.htm,LOW
 2026-12-02T19:36:48+00:00,FORM_144,AVY,Avery Dennison Corp,proposed sale $50K,50136,,https://www.sec.gov/Archives/edgar/data/1823327/000195917326008502/0001959173-26-008502-index.htm,LOW
+2026-12-02T19:42:04+00:00,INSIDER_BUY,,Fidelity Private Credit Fund,Icuss Therese $250K,250050,2,https://www.sec.gov/Archives/edgar/data/1940934/000119312526485002/0001193125-26-485002-index.htm,LOW
+2026-12-02T19:42:04+00:00,FORM_144,RJF,RAYMOND JAMES FINANCIAL INC,proposed sale $818K,818047,,https://www.sec.gov/Archives/edgar/data/2054725/000197407826000433/0001974078-26-000433-index.htm,LOW
