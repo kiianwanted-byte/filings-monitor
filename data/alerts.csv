@@ -9387,3 +9387,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T16:11:59+00:00,FORM_144,PRI,"Primerica, Inc.",proposed sale $103K,102550,,https://www.sec.gov/Archives/edgar/data/1527144/000197337926000394/0001973379-26-000394-index.htm,LOW
 2026-12-02T16:21:35+00:00,FORM_144,FIX,COMFORT SYSTEMS USA INC,proposed sale $222K,221588,,https://www.sec.gov/Archives/edgar/data/2141345/000214134526000004/0002141345-26-000004-index.htm,LOW
 2026-12-02T16:26:39+00:00,FORM_144,ULS,UL Solutions Inc.,proposed sale $168K,167576,,https://www.sec.gov/Archives/edgar/data/1901440/000195917326008494/0001959173-26-008494-index.htm,LOW
+2026-12-02T16:31:37+00:00,FORM_144,VMRK,VIVMARK RESIDENTIAL,proposed sale $1.02M,1021426,,https://www.sec.gov/Archives/edgar/data/1722913/000195917326008495/0001959173-26-008495-index.htm,LOW
