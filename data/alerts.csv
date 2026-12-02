@@ -9360,3 +9360,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T11:51:41+00:00,STAKE_13D,,EXXARO RESOURCES LTD,EXXARO RESOURCES LTD (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1161863/000092878526000010/0000928785-26-000010-index.htm,LOW
 2026-12-02T12:31:41+00:00,STAKE_13G,,Cizzle Brands Corp,Cizzle Brands Corp (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2105038/000146179026000046/0001461790-26-000046-index.htm,LOW
 2026-12-02T12:46:51+00:00,FORM_144,PRCH,"Porch Group, Inc.",proposed sale $110K,110200,,https://www.sec.gov/Archives/edgar/data/1954327/000195432726000055/0001954327-26-000055-index.htm,LOW
+2026-12-02T12:51:46+00:00,FORM_144,PRCH,"Porch Group, Inc.",proposed sale $2.95M,2953360,,https://www.sec.gov/Archives/edgar/data/1877426/000187742626000007/0001877426-26-000007-index.htm,LOW
+2026-12-02T12:51:46+00:00,FORM_144,RSKD,RISKIFIED LTD.,proposed sale $6.77M,6773000,,https://www.sec.gov/Archives/edgar/data/1899771/000197640826000997/0001976408-26-000997-index.htm,LOW
