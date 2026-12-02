@@ -9323,3 +9323,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T00:11:38+00:00,INSIDER_CLUSTER,CWBC,Community West Bancshares,LIVINGSTON SHANNON R $2K,1948,1,https://www.sec.gov/Archives/edgar/data/1966223/000162828026076571/0001628280-26-076571-index.htm,HIGH
 2026-12-02T00:11:40+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $66K,65726,,https://www.sec.gov/Archives/edgar/data/2135151/000213515126000014/0002135151-26-000014-index.htm,LOW
 2026-12-02T00:11:40+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.17M,1165171,,https://www.sec.gov/Archives/edgar/data/2135135/000213513526000018/0002135135-26-000018-index.htm,LOW
+2026-12-02T00:21:50+00:00,STAKE_13G,,"PLIANT THERAPEUTICS, INC.","PLIANT THERAPEUTICS, INC. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/1746473/000121465926014975/0001214659-26-014975-index.htm,LOW
