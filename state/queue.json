@@ -1,46 +1,35 @@
 [
 {
-"key": "4|0001081400-26-000614",
+"key": "4|0001918704-26-038060",
 "form": "4",
-"accession": "0001081400-26-000614",
-"company": "ALLSPRING FUNDS TRUST",
-"cik": "0001081400",
-"link": "https://www.sec.gov/Archives/edgar/data/1081400/000108140026000614/0001081400-26-000614-index.htm",
-"filed": "2026-12-02",
-"actual_form": "497",
-"tries": 1
-},
-{
-"key": "4|0001918704-26-038055",
-"form": "4",
-"accession": "0001918704-26-038055",
+"accession": "0001918704-26-038060",
 "company": "BofA Finance LLC",
 "cik": "0001682472",
-"link": "https://www.sec.gov/Archives/edgar/data/1682472/000191870426038055/0001918704-26-038055-index.htm",
+"link": "https://www.sec.gov/Archives/edgar/data/1682472/000191870426038060/0001918704-26-038060-index.htm",
 "filed": "2026-12-02",
 "actual_form": "424B2",
 "tries": 1
 },
 {
-"key": "4|0001839882-26-059097",
+"key": "4|0001402419-26-000009",
 "form": "4",
-"accession": "0001839882-26-059097",
-"company": "Morgan Stanley Finance LLC",
-"cik": "0001666268",
-"link": "https://www.sec.gov/Archives/edgar/data/1666268/000183988226059097/0001839882-26-059097-index.htm",
+"accession": "0001402419-26-000009",
+"company": "Sutton Mark S",
+"cik": "0001402419",
+"link": "https://www.sec.gov/Archives/edgar/data/1402419/000140241926000009/0001402419-26-000009-index.htm",
 "filed": "2026-12-02",
-"actual_form": "424B2",
+"actual_form": "4",
 "tries": 1
 },
 {
-"key": "4|0001918704-26-038051",
+"key": "4|0001183768-26-000016",
 "form": "4",
-"accession": "0001918704-26-038051",
-"company": "BofA Finance LLC",
-"cik": "0001682472",
-"link": "https://www.sec.gov/Archives/edgar/data/1682472/000191870426038051/0001918704-26-038051-index.htm",
+"accession": "0001183768-26-000016",
+"company": "Dalrymple Robert H",
+"cik": "0001183768",
+"link": "https://www.sec.gov/Archives/edgar/data/1183768/000118376826000016/0001183768-26-000016-index.htm",
 "filed": "2026-12-02",
-"actual_form": "424B2",
+"actual_form": "4",
 "tries": 1
 }
 ]
