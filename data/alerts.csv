@@ -9518,3 +9518,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T21:46:58+00:00,FORM_144,SYM,SYMBOTIC INC.,proposed sale $76K,76203,,https://www.sec.gov/Archives/edgar/data/1933434/000195004726011807/0001950047-26-011807-index.htm,LOW
 2026-12-02T21:46:59+00:00,FORM_144,MASS,908 DEVICES INC.,proposed sale $304K,303900,,https://www.sec.gov/Archives/edgar/data/1836988/000195004726011806/0001950047-26-011806-index.htm,LOW
 2026-12-02T21:46:59+00:00,STAKE_13D,,Paulson Advisers LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2168007/000101359426001244/0001013594-26-001244-index.htm,LOW
+2026-12-02T21:52:05+00:00,FORM_144,EVTC,"EVERTEC, INC.",proposed sale $1.02M,1020286,,https://www.sec.gov/Archives/edgar/data/1684794/000195004726011812/0001950047-26-011812-index.htm,LOW
+2026-12-02T21:52:06+00:00,FORM_144,IRDM,IRIDIUM COMMUNICATIONS INC.,proposed sale $126K,125711,,https://www.sec.gov/Archives/edgar/data/1897799/000195004726011811/0001950047-26-011811-index.htm,LOW
+2026-12-02T21:52:06+00:00,STAKE_13G,,Smart Logistics Global Ltd,Smart Logistics Global Ltd (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1987189/000169967326000014/0001699673-26-000014-index.htm,LOW
