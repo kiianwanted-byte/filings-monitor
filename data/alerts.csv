@@ -9318,3 +9318,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T00:02:01+00:00,FORM_144,ALEC,"Alector, Inc.",proposed sale $18K,17897,,https://www.sec.gov/Archives/edgar/data/2074667/000119312526484012/0001193125-26-484012-index.htm,LOW
 2026-12-02T00:02:02+00:00,FORM_144,ALEC,"Alector, Inc.",proposed sale $119K,118977,,https://www.sec.gov/Archives/edgar/data/1757770/000119312526484013/0001193125-26-484013-index.htm,LOW
 2026-12-02T00:02:02+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $585K,584941,,https://www.sec.gov/Archives/edgar/data/2135147/000213514726000017/0002135147-26-000017-index.htm,LOW
+2026-12-02T00:06:50+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $163K,162801,,https://www.sec.gov/Archives/edgar/data/2135137/000213513726000021/0002135137-26-000021-index.htm,LOW
+2026-12-02T00:06:50+00:00,FORM_144,CRCT,"Cricut, Inc.",proposed sale $3.91M,3906000,,https://www.sec.gov/Archives/edgar/data/1851564/000195824426000766/0001958244-26-000766-index.htm,LOW
