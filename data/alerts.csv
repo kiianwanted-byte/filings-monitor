@@ -9564,3 +9564,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T23:06:41+00:00,FORM_144,LFTO,"Liftoff Mobile, Inc.",proposed sale $80K,80386,,https://www.sec.gov/Archives/edgar/data/2108300/000195824426000769/0001958244-26-000769-index.htm,LOW
 2026-12-02T23:11:40+00:00,FORM_144,LFTO,"Liftoff Mobile, Inc.",proposed sale $104K,103555,,https://www.sec.gov/Archives/edgar/data/2108317/000195824426000770/0001958244-26-000770-index.htm,LOW
 2026-12-02T23:11:40+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $2.99M,2989519,,https://www.sec.gov/Archives/edgar/data/2126752/000212675226000032/0002126752-26-000032-index.htm,LOW
+2026-12-02T23:16:35+00:00,INSIDER_CLUSTER,WKHS,Workhorse Group Inc.,MAGNESS GARY D $365K,364710,2,https://www.sec.gov/Archives/edgar/data/1425287/000094154226000007/0000941542-26-000007-index.htm,HIGH
+2026-12-02T23:16:37+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $33K,32621,,https://www.sec.gov/Archives/edgar/data/2126748/000212674826000016/0002126748-26-000016-index.htm,LOW
+2026-12-02T23:16:39+00:00,FORM_144,ARHS,"Arhaus, Inc.",proposed sale $1.30M,1301098,,https://www.sec.gov/Archives/edgar/data/1888118/000195824426000771/0001958244-26-000771-index.htm,LOW
+2026-12-02T23:16:39+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $441K,440615,,https://www.sec.gov/Archives/edgar/data/2126751/000212675126000016/0002126751-26-000016-index.htm,LOW
