@@ -1,24 +1,46 @@
 [
 {
-"key": "4|0001839882-26-059068",
+"key": "4|0000022356-26-000255",
 "form": "4",
-"accession": "0001839882-26-059068",
-"company": "UBS AG",
-"cik": "0001114446",
-"link": "https://www.sec.gov/Archives/edgar/data/1114446/000183988226059068/0001839882-26-059068-index.htm",
+"accession": "0000022356-26-000255",
+"company": "Schnuck Todd R",
+"cik": "0001490102",
+"link": "https://www.sec.gov/Archives/edgar/data/1490102/000002235626000255/0000022356-26-000255-index.htm",
+"filed": "2026-12-02",
+"actual_form": "4",
+"tries": 1
+},
+{
+"key": "4|0001683168-26-009232",
+"form": "4",
+"accession": "0001683168-26-009232",
+"company": "CHAN Sze Yu",
+"cik": "0002035515",
+"link": "https://www.sec.gov/Archives/edgar/data/2035515/000168316826009232/0001683168-26-009232-index.htm",
+"filed": "2026-12-02",
+"actual_form": "4",
+"tries": 1
+},
+{
+"key": "4|0000950103-26-018648",
+"form": "4",
+"accession": "0000950103-26-018648",
+"company": "BARCLAYS BANK PLC",
+"cik": "0000312070",
+"link": "https://www.sec.gov/Archives/edgar/data/312070/000095010326018648/0000950103-26-018648-index.htm",
 "filed": "2026-12-02",
 "actual_form": "424B2",
 "tries": 1
 },
 {
-"key": "144|0001959173-26-008496",
-"form": "144",
-"accession": "0001959173-26-008496",
-"company": "Pfann Oliver",
-"cik": "0001989532",
-"link": "https://www.sec.gov/Archives/edgar/data/1989532/000195917326008496/0001959173-26-008496-index.htm",
+"key": "4|0001839882-26-059082",
+"form": "4",
+"accession": "0001839882-26-059082",
+"company": "Morgan Stanley Finance LLC",
+"cik": "0001666268",
+"link": "https://www.sec.gov/Archives/edgar/data/1666268/000183988226059082/0001839882-26-059082-index.htm",
 "filed": "2026-12-02",
-"actual_form": "144",
+"actual_form": "424B2",
 "tries": 1
 }
 ]
