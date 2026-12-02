@@ -9439,3 +9439,14 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T21:07:24+00:00,STAKE_13G,,Eden Douglas Todd,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1830807/000149315226054991/0001493152-26-054991-index.htm,LOW
 2026-12-02T21:07:24+00:00,STAKE_13G,,"JANE STREET GROUP, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1595888/000159588826000173/0001595888-26-000173-index.htm,LOW
 2026-12-02T21:07:24+00:00,STAKE_13G,,AMR Resources Sponsor LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2114297/000121390026125992/0001213900-26-125992-index.htm,LOW
+2026-12-02T21:12:03+00:00,FORM_144,APH,AMPHENOL CORPORATION,proposed sale $21.26M,21256499,,https://www.sec.gov/Archives/edgar/data/2006947/000195004726011770/0001950047-26-011770-index.htm,LOW
+2026-12-02T21:12:03+00:00,FORM_144,CRL,"CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",proposed sale $1.45M,1452960,,https://www.sec.gov/Archives/edgar/data/1632780/000196922326001240/0001969223-26-001240-index.htm,LOW
+2026-12-02T21:12:04+00:00,FORM_144,Q,"Qnity Electronics, Inc.",proposed sale $269K,269366,,https://www.sec.gov/Archives/edgar/data/2058873/000196430626000531/0001964306-26-000531-index.htm,LOW
+2026-12-02T21:12:04+00:00,FORM_144,ROST,"ROSS STORES, INC.",proposed sale $734K,733710,,https://www.sec.gov/Archives/edgar/data/2045675/000195004726011769/0001950047-26-011769-index.htm,LOW
+2026-12-02T21:12:05+00:00,FORM_144,DOCU,"DOCUSIGN, INC.",proposed sale $86K,85992,,https://www.sec.gov/Archives/edgar/data/1261333/000195004726011768/0001950047-26-011768-index.htm,LOW
+2026-12-02T21:12:05+00:00,FORM_144,IRDM,IRIDIUM COMMUNICATIONS INC.,proposed sale $231K,231168,,https://www.sec.gov/Archives/edgar/data/1767205/000195004726011767/0001950047-26-011767-index.htm,LOW
+2026-12-02T21:12:06+00:00,FORM_144,DOCU,"DOCUSIGN, INC.",proposed sale $43K,42996,,https://www.sec.gov/Archives/edgar/data/1753557/000195004726011766/0001950047-26-011766-index.htm,LOW
+2026-12-02T21:12:06+00:00,FORM_144,WKC,WORLD KINECT CORP,proposed sale $366K,365557,,https://www.sec.gov/Archives/edgar/data/1242793/000196430626000530/0001964306-26-000530-index.htm,LOW
+2026-12-02T21:12:06+00:00,FORM_144,ATRC,"ATRICURE, INC.",proposed sale $329K,328710,,https://www.sec.gov/Archives/edgar/data/1862458/000195004726011765/0001950047-26-011765-index.htm,LOW
+2026-12-02T21:12:07+00:00,FORM_144,TDOC,"Teladoc Health, Inc.",proposed sale $42K,42156,,https://www.sec.gov/Archives/edgar/data/2037547/000195917326008518/0001959173-26-008518-index.htm,LOW
+2026-12-02T21:12:07+00:00,STAKE_13G,,"JANE STREET GROUP, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1595888/000159588826000174/0001595888-26-000174-index.htm,LOW
