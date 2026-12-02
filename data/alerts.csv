@@ -9409,3 +9409,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T19:42:04+00:00,INSIDER_BUY,,Fidelity Private Credit Fund,Icuss Therese $250K,250050,2,https://www.sec.gov/Archives/edgar/data/1940934/000119312526485002/0001193125-26-485002-index.htm,LOW
 2026-12-02T19:42:04+00:00,FORM_144,RJF,RAYMOND JAMES FINANCIAL INC,proposed sale $818K,818047,,https://www.sec.gov/Archives/edgar/data/2054725/000197407826000433/0001974078-26-000433-index.htm,LOW
 2026-12-02T20:21:58+00:00,STAKE_13G,,Helena Global Investment Opportunities 1 Ltd.,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2120967/000121390026125938/0001213900-26-125938-index.htm,LOW
+2026-12-02T20:26:37+00:00,FORM_144,FLD,"Fold Holdings, Inc.",proposed sale $2K,1833,,https://www.sec.gov/Archives/edgar/data/2057455/000195917326008503/0001959173-26-008503-index.htm,LOW
