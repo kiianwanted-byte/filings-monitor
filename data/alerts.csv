@@ -9501,3 +9501,20 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T21:42:13+00:00,FORM_144,STOK,STOKE THERAPEUTICS INC,proposed sale $8K,7562,,https://www.sec.gov/Archives/edgar/data/1762572/000195004726011796/0001950047-26-011796-index.htm,LOW
 2026-12-02T21:42:13+00:00,FORM_144,BKKT,"BAKKT, INC.",proposed sale $4K,3643,,https://www.sec.gov/Archives/edgar/data/2043681/000195004726011795/0001950047-26-011795-index.htm,LOW
 2026-12-02T21:42:14+00:00,FORM_144,ERAS,"ERASCA, INC.",proposed sale $6.55M,6554745,,https://www.sec.gov/Archives/edgar/data/1871801/000195004726011794/0001950047-26-011794-index.htm,LOW
+2026-12-02T21:46:49+00:00,FORM_144,CBLL,"Ceribell, Inc.",proposed sale $157K,157470,,https://www.sec.gov/Archives/edgar/data/2036112/000195917326008525/0001959173-26-008525-index.htm,LOW
+2026-12-02T21:46:49+00:00,FORM_144,AMPL,"Amplitude, Inc.",proposed sale $2.42M,2420420,,https://www.sec.gov/Archives/edgar/data/1882913/000195917326008524/0001959173-26-008524-index.htm,LOW
+2026-12-02T21:46:50+00:00,FORM_144,ATOM,ATOMERA INCORPORATED,proposed sale $16K,15810,,https://www.sec.gov/Archives/edgar/data/1680617/000195004726011810/0001950047-26-011810-index.htm,LOW
+2026-12-02T21:46:50+00:00,FORM_144,ANET,"Arista Networks, Inc.",proposed sale $59.90M,59897243,,https://www.sec.gov/Archives/edgar/data/1605809/000195917326008523/0001959173-26-008523-index.htm,MEDIUM
+2026-12-02T21:46:52+00:00,FORM_144,DDOG,"Datadog, Inc.",proposed sale $2.20M,2199557,,https://www.sec.gov/Archives/edgar/data/1903980/000156155026000344/0001561550-26-000344-index.htm,LOW
+2026-12-02T21:46:53+00:00,FORM_144,DDOG,"Datadog, Inc.",proposed sale $1.19M,1190042,,https://www.sec.gov/Archives/edgar/data/1903975/000156155026000343/0001561550-26-000343-index.htm,LOW
+2026-12-02T21:46:53+00:00,FORM_144,DDOG,"Datadog, Inc.",proposed sale $773K,772542,,https://www.sec.gov/Archives/edgar/data/1757760/000156155026000342/0001561550-26-000342-index.htm,LOW
+2026-12-02T21:46:54+00:00,FORM_144,DDOG,"Datadog, Inc.",proposed sale $2.24M,2237800,,https://www.sec.gov/Archives/edgar/data/1861590/000156155026000341/0001561550-26-000341-index.htm,LOW
+2026-12-02T21:46:54+00:00,FORM_144,DDOG,"Datadog, Inc.",proposed sale $3.53M,3527541,,https://www.sec.gov/Archives/edgar/data/1783984/000156155026000340/0001561550-26-000340-index.htm,LOW
+2026-12-02T21:46:55+00:00,FORM_144,DDOG,"Datadog, Inc.",proposed sale $1.82M,1815791,,https://www.sec.gov/Archives/edgar/data/1783061/000156155026000339/0001561550-26-000339-index.htm,LOW
+2026-12-02T21:46:56+00:00,FORM_144,DDOG,"Datadog, Inc.",proposed sale $4.27M,4266516,,https://www.sec.gov/Archives/edgar/data/1783990/000156155026000338/0001561550-26-000338-index.htm,LOW
+2026-12-02T21:46:56+00:00,FORM_144,DDOG,"Datadog, Inc.",proposed sale $2.68M,2677511,,https://www.sec.gov/Archives/edgar/data/1561550/000156155026000337/0001561550-26-000337-index.htm,LOW
+2026-12-02T21:46:57+00:00,FORM_144,ARLO,"ARLO TECHNOLOGIES, INC.",proposed sale $2.15M,2154343,,https://www.sec.gov/Archives/edgar/data/1746751/000195004726011809/0001950047-26-011809-index.htm,LOW
+2026-12-02T21:46:58+00:00,FORM_144,TVTX,"TRAVERE THERAPEUTICS, INC.",proposed sale $33K,32717,,https://www.sec.gov/Archives/edgar/data/1698262/000195004726011808/0001950047-26-011808-index.htm,LOW
+2026-12-02T21:46:58+00:00,FORM_144,SYM,SYMBOTIC INC.,proposed sale $76K,76203,,https://www.sec.gov/Archives/edgar/data/1933434/000195004726011807/0001950047-26-011807-index.htm,LOW
+2026-12-02T21:46:59+00:00,FORM_144,MASS,908 DEVICES INC.,proposed sale $304K,303900,,https://www.sec.gov/Archives/edgar/data/1836988/000195004726011806/0001950047-26-011806-index.htm,LOW
+2026-12-02T21:46:59+00:00,STAKE_13D,,Paulson Advisers LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2168007/000101359426001244/0001013594-26-001244-index.htm,LOW
