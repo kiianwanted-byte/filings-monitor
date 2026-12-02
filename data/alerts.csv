@@ -9560,3 +9560,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T22:51:40+00:00,FORM_144,LTH,"Life Time Group Holdings, Inc.",proposed sale $14.55M,14553000,,https://www.sec.gov/Archives/edgar/data/1869198/000195824426000767/0001958244-26-000767-index.htm,LOW
 2026-12-02T22:51:41+00:00,FORM_144,CBLL,"Ceribell, Inc.",proposed sale $215K,215476,,https://www.sec.gov/Archives/edgar/data/2035786/000195917326008540/0001959173-26-008540-index.htm,LOW
 2026-12-02T22:51:41+00:00,STAKE_13G,,"Remix Therapeutics, Inc.","Remix Therapeutics, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/1787297/000170826926000009/0001708269-26-000009-index.htm,LOW
+2026-12-02T22:56:42+00:00,INSIDER_CLUSTER,LOOP,"Loop Industries, Inc.",Sellyn Laurence G. $42K,41720,2,https://www.sec.gov/Archives/edgar/data/1737294/000143774926038712/0001437749-26-038712-index.htm,HIGH
