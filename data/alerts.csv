@@ -9420,3 +9420,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T20:51:54+00:00,FORM_144,SPT,"Sprout Social, Inc.",proposed sale $120K,120418,,https://www.sec.gov/Archives/edgar/data/1791816/000195917326008511/0001959173-26-008511-index.htm,LOW
 2026-12-02T20:51:55+00:00,FORM_144,ALAB,"Astera Labs, Inc.",proposed sale $2.56M,2564544,,https://www.sec.gov/Archives/edgar/data/1736297/000197325126000045/0001973251-26-000045-index.htm,LOW
 2026-12-02T20:51:55+00:00,FORM_144,AMCR,Amcor plc,proposed sale $12K,11503,,https://www.sec.gov/Archives/edgar/data/1748790/000195917326008510/0001959173-26-008510-index.htm,LOW
+2026-12-02T20:56:45+00:00,FORM_144,BFLY,"Butterfly Network, Inc.",proposed sale $11K,10679,,https://www.sec.gov/Archives/edgar/data/2080056/000195917326008513/0001959173-26-008513-index.htm,LOW
