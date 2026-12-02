@@ -9471,3 +9471,9 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T21:27:16+00:00,FORM_144,EVRG,"EVERGY KANSAS CENTRAL, INC.",proposed sale $204K,204357,,https://www.sec.gov/Archives/edgar/data/1711269/000195004726011784/0001950047-26-011784-index.htm,LOW
 2026-12-02T21:27:16+00:00,FORM_144,RGS,REGIS CORP,proposed sale $76K,75683,,https://www.sec.gov/Archives/edgar/data/1211005/000195917326008521/0001959173-26-008521-index.htm,LOW
 2026-12-02T21:27:20+00:00,FORM_144,FOXA,FOX CORPORATION,proposed sale $351K,350611,,https://www.sec.gov/Archives/edgar/data/1769066/000195004726011782/0001950047-26-011782-index.htm,LOW
+2026-12-02T21:31:34+00:00,FORM_144,CNXN,"PC CONNECTION, INC.",proposed sale $950K,950000,,https://www.sec.gov/Archives/edgar/data/1317600/000195004726011783/0001950047-26-011783-index.htm,LOW
+2026-12-02T21:31:56+00:00,FORM_144,BETA,"BETA TECHNOLOGIES, INC.",proposed sale $4.11M,4107347,,https://www.sec.gov/Archives/edgar/data/1819831/000195004726011786/0001950047-26-011786-index.htm,LOW
+2026-12-02T21:31:56+00:00,FORM_144,SKY,"Champion Homes, Inc.",proposed sale $295K,294881,,https://www.sec.gov/Archives/edgar/data/1576879/000195004726011785/0001950047-26-011785-index.htm,LOW
+2026-12-02T21:31:57+00:00,FORM_144,KYMR,"KYMERA THERAPEUTICS, INC.",proposed sale $1.48M,1477393,,https://www.sec.gov/Archives/edgar/data/1821189/000119312526485283/0001193125-26-485283-index.htm,LOW
+2026-12-02T21:31:57+00:00,FORM_144,PAYC,"Paycom Software, Inc.",proposed sale $21.37M,21367800,,https://www.sec.gov/Archives/edgar/data/1607049/000196858226001215/0001968582-26-001215-index.htm,LOW
+2026-12-02T21:31:57+00:00,STAKE_13G,,"Soleus Capital Master Fund, L.P.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1812275/000121390026126016/0001213900-26-126016-index.htm,LOW
