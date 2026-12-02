@@ -1,11 +1,44 @@
 [
 {
-"key": "4|0001918704-26-038048",
+"key": "4|0001081400-26-000614",
 "form": "4",
-"accession": "0001918704-26-038048",
+"accession": "0001081400-26-000614",
+"company": "ALLSPRING FUNDS TRUST",
+"cik": "0001081400",
+"link": "https://www.sec.gov/Archives/edgar/data/1081400/000108140026000614/0001081400-26-000614-index.htm",
+"filed": "2026-12-02",
+"actual_form": "497",
+"tries": 1
+},
+{
+"key": "4|0001918704-26-038055",
+"form": "4",
+"accession": "0001918704-26-038055",
 "company": "BofA Finance LLC",
 "cik": "0001682472",
-"link": "https://www.sec.gov/Archives/edgar/data/1682472/000191870426038048/0001918704-26-038048-index.htm",
+"link": "https://www.sec.gov/Archives/edgar/data/1682472/000191870426038055/0001918704-26-038055-index.htm",
+"filed": "2026-12-02",
+"actual_form": "424B2",
+"tries": 1
+},
+{
+"key": "4|0001839882-26-059097",
+"form": "4",
+"accession": "0001839882-26-059097",
+"company": "Morgan Stanley Finance LLC",
+"cik": "0001666268",
+"link": "https://www.sec.gov/Archives/edgar/data/1666268/000183988226059097/0001839882-26-059097-index.htm",
+"filed": "2026-12-02",
+"actual_form": "424B2",
+"tries": 1
+},
+{
+"key": "4|0001918704-26-038051",
+"form": "4",
+"accession": "0001918704-26-038051",
+"company": "BofA Finance LLC",
+"cik": "0001682472",
+"link": "https://www.sec.gov/Archives/edgar/data/1682472/000191870426038051/0001918704-26-038051-index.htm",
 "filed": "2026-12-02",
 "actual_form": "424B2",
 "tries": 1
