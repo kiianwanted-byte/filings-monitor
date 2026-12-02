@@ -9412,3 +9412,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T20:26:37+00:00,FORM_144,FLD,"Fold Holdings, Inc.",proposed sale $2K,1833,,https://www.sec.gov/Archives/edgar/data/2057455/000195917326008503/0001959173-26-008503-index.htm,LOW
 2026-12-02T20:31:45+00:00,FORM_144,FLD,"Fold Holdings, Inc.",proposed sale $464,464,,https://www.sec.gov/Archives/edgar/data/2057456/000195917326008505/0001959173-26-008505-index.htm,LOW
 2026-12-02T20:31:46+00:00,FORM_144,PTCT,"PTC THERAPEUTICS, INC.",proposed sale $192K,191679,,https://www.sec.gov/Archives/edgar/data/1808968/000195917326008504/0001959173-26-008504-index.htm,LOW
+2026-12-02T20:42:09+00:00,FORM_144,AMCR,Amcor plc,proposed sale $90K,90098,,https://www.sec.gov/Archives/edgar/data/2040293/000195917326008507/0001959173-26-008507-index.htm,LOW
+2026-12-02T20:42:09+00:00,FORM_144,SGHT,"Sight Sciences, Inc.",proposed sale $30K,29536,,https://www.sec.gov/Archives/edgar/data/1961970/000195917326008506/0001959173-26-008506-index.htm,LOW
