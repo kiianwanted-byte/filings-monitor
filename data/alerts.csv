@@ -9396,3 +9396,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T17:51:42+00:00,FORM_144,PTEN,Patterson-UTI Energy Inc.,proposed sale $334K,333520,,https://www.sec.gov/Archives/edgar/data/1468952/000196922326001237/0001969223-26-001237-index.htm,LOW
 2026-12-02T18:06:50+00:00,FORM_144,LFST,"LifeStance Health Group, Inc.",proposed sale $3.08M,3076139,,https://www.sec.gov/Archives/edgar/data/1845257/000195917326008498/0001959173-26-008498-index.htm,LOW
 2026-12-02T18:14:37+00:00,FORM_144,MAR,MARRIOTT INTERNATIONAL INC /MD/,proposed sale $655K,654726,,https://www.sec.gov/Archives/edgar/data/2126236/000195917326008499/0001959173-26-008499-index.htm,LOW
+2026-12-02T18:16:45+00:00,FORM_144,LIF,"Life360, Inc.",proposed sale $6.02M,6017325,,https://www.sec.gov/Archives/edgar/data/1932626/000194984626000696/0001949846-26-000696-index.htm,LOW
