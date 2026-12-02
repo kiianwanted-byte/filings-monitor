@@ -1,24 +1,24 @@
 [
 {
-"key": "4|0001839882-26-059065",
+"key": "4|0001839882-26-059068",
 "form": "4",
-"accession": "0001839882-26-059065",
+"accession": "0001839882-26-059068",
 "company": "UBS AG",
 "cik": "0001114446",
-"link": "https://www.sec.gov/Archives/edgar/data/1114446/000183988226059065/0001839882-26-059065-index.htm",
+"link": "https://www.sec.gov/Archives/edgar/data/1114446/000183988226059068/0001839882-26-059068-index.htm",
 "filed": "2026-12-02",
 "actual_form": "424B2",
 "tries": 1
 },
 {
-"key": "4|0000950103-26-018645",
-"form": "4",
-"accession": "0000950103-26-018645",
-"company": "DEUTSCHE BANK AKTIENGESELLSCHAFT",
-"cik": "0001159508",
-"link": "https://www.sec.gov/Archives/edgar/data/1159508/000095010326018645/0000950103-26-018645-index.htm",
+"key": "144|0001959173-26-008496",
+"form": "144",
+"accession": "0001959173-26-008496",
+"company": "Pfann Oliver",
+"cik": "0001989532",
+"link": "https://www.sec.gov/Archives/edgar/data/1989532/000195917326008496/0001959173-26-008496-index.htm",
 "filed": "2026-12-02",
-"actual_form": "424B2",
+"actual_form": "144",
 "tries": 1
 }
 ]
