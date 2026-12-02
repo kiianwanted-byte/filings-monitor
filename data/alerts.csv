@@ -9356,3 +9356,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T02:56:48+00:00,FORM_144,CTEV,Claritev Corporation,proposed sale $1.02M,1020803,,https://www.sec.gov/Archives/edgar/data/1834598/000119312526484105/0001193125-26-484105-index.htm,LOW
 2026-12-02T02:56:48+00:00,FORM_144,CTEV,Claritev Corporation,proposed sale $4.16M,4156673,,https://www.sec.gov/Archives/edgar/data/1793229/000119312526484104/0001193125-26-484104-index.htm,LOW
 2026-12-02T02:56:49+00:00,FORM_144,CTEV,Claritev Corporation,proposed sale $53K,52660,,https://www.sec.gov/Archives/edgar/data/1793229/000119312526484103/0001193125-26-484103-index.htm,LOW
+2026-12-02T11:06:49+00:00,STAKE_13G,,Lion Group Holding Ltd,Lion Group Holding Ltd (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1806524/000110465926133531/0001104659-26-133531-index.htm,LOW
