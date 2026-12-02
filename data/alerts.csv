@@ -9383,3 +9383,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T15:56:38+00:00,FORM_144,CHWY,"Chewy, Inc.",proposed sale $1.17M,1165651,,https://www.sec.gov/Archives/edgar/data/1777164/000195917326008491/0001959173-26-008491-index.htm,LOW
 2026-12-02T16:01:57+00:00,STAKE_13G,,"Coherus Oncology, Inc.","Coherus Oncology, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/1512762/000110465926133672/0001104659-26-133672-index.htm,LOW
 2026-12-02T16:06:38+00:00,FORM_144,CHWY,"Chewy, Inc.",proposed sale $18K,18193,,https://www.sec.gov/Archives/edgar/data/1777164/000195917326008492/0001959173-26-008492-index.htm,LOW
+2026-12-02T16:11:59+00:00,FORM_144,THC,TENET HEALTHCARE CORP,proposed sale $85K,85121,,https://www.sec.gov/Archives/edgar/data/1787802/000195917326008493/0001959173-26-008493-index.htm,LOW
+2026-12-02T16:11:59+00:00,FORM_144,PRI,"Primerica, Inc.",proposed sale $103K,102550,,https://www.sec.gov/Archives/edgar/data/1527144/000197337926000394/0001973379-26-000394-index.htm,LOW
