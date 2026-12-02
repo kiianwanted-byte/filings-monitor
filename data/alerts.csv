@@ -9333,3 +9333,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T00:56:35+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $15K,14656,,https://www.sec.gov/Archives/edgar/data/2126744/000212674426000017/0002126744-26-000017-index.htm,LOW
 2026-12-02T00:56:36+00:00,FORM_144,HCAT,"Health Catalyst, Inc.",proposed sale $20K,19563,,https://www.sec.gov/Archives/edgar/data/1975281/000162828026076583/0001628280-26-076583-index.htm,LOW
 2026-12-02T00:56:36+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $119K,119058,,https://www.sec.gov/Archives/edgar/data/2126744/000212674426000016/0002126744-26-000016-index.htm,LOW
+2026-12-02T01:01:43+00:00,FORM_144,HCAT,"Health Catalyst, Inc.",proposed sale $27K,26699,,https://www.sec.gov/Archives/edgar/data/1839111/000162828026076585/0001628280-26-076585-index.htm,LOW
