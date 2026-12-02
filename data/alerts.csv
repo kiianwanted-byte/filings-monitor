@@ -9394,3 +9394,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T16:57:12+00:00,STAKE_13G,,Eden Douglas Todd,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1830807/000149315226054922/0001493152-26-054922-index.htm,LOW
 2026-12-02T17:01:39+00:00,FORM_144,IBTA,"Ibotta, Inc.",proposed sale $136K,136200,,https://www.sec.gov/Archives/edgar/data/2017890/000195917326008497/0001959173-26-008497-index.htm,LOW
 2026-12-02T17:51:42+00:00,FORM_144,PTEN,Patterson-UTI Energy Inc.,proposed sale $334K,333520,,https://www.sec.gov/Archives/edgar/data/1468952/000196922326001237/0001969223-26-001237-index.htm,LOW
+2026-12-02T18:06:50+00:00,FORM_144,LFST,"LifeStance Health Group, Inc.",proposed sale $3.08M,3076139,,https://www.sec.gov/Archives/edgar/data/1845257/000195917326008498/0001959173-26-008498-index.htm,LOW
