@@ -9405,3 +9405,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T19:07:00+00:00,FORM_144,NXST,"NEXSTAR MEDIA GROUP, INC.",proposed sale $221K,220848,,https://www.sec.gov/Archives/edgar/data/1418459/000195917326008500/0001959173-26-008500-index.htm,LOW
 2026-12-02T19:31:40+00:00,FORM_144,LSCC,Lattice Semiconductor Corporation,proposed sale $511K,511000,,https://www.sec.gov/Archives/edgar/data/1560798/000162828026076679/0001628280-26-076679-index.htm,LOW
 2026-12-02T19:31:40+00:00,FORM_144,TOST,"Toast, Inc.",proposed sale $505K,504512,,https://www.sec.gov/Archives/edgar/data/2004790/000195917326008501/0001959173-26-008501-index.htm,LOW
+2026-12-02T19:36:48+00:00,FORM_144,AVY,Avery Dennison Corp,proposed sale $50K,50136,,https://www.sec.gov/Archives/edgar/data/1823327/000195917326008502/0001959173-26-008502-index.htm,LOW
