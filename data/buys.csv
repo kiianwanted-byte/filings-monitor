@@ -3479,3 +3479,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-02T15:46:46+00:00,2026-11-30,,John Hancock GA Senior Loan Trust,Manufacturers Life Reinsurance Ltd,10% owner,2343602,16.21,37999170,5.5,0001765496-26-000022
 2026-12-02T15:56:35+00:00,2026-11-30,,John Hancock GA Mortgage Trust,Manufacturers Life Insurance Co (Bermuda Branch),10% owner,55694,17.95,999995,0.3,0001833683-26-000023
 2026-12-02T16:01:56+00:00,2026-11-30,,John Hancock GA Mortgage Trust,Manufacturers Life Reinsurance Ltd,10% owner,111389,17.95,1999990,0.2,0001765496-26-000023
+2026-12-02T16:06:36+00:00,2026-11-30,,John Hancock GA Mortgage Trust,Manulife (Singapore) Pte. Ltd.,10% owner,111389,17.95,1999990,0.7,0001837478-26-000020
