@@ -9337,3 +9337,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T01:06:42+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $2K,1661,,https://www.sec.gov/Archives/edgar/data/2152878/000215287826000008/0002152878-26-000008-index.htm,LOW
 2026-12-02T01:06:43+00:00,FORM_144,LBRX,LB PHARMACEUTICALS INC,proposed sale $775K,775071,,https://www.sec.gov/Archives/edgar/data/1691082/000197248126000312/0001972481-26-000312-index.htm,LOW
 2026-12-02T01:06:43+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $14K,13613,,https://www.sec.gov/Archives/edgar/data/2152878/000215287826000007/0002152878-26-000007-index.htm,LOW
+2026-12-02T01:11:30+00:00,FORM_144,WHWK,"Whitehawk Therapeutics, Inc.",proposed sale $71K,71169,,https://www.sec.gov/Archives/edgar/data/1909734/000190973426000014/0001909734-26-000014-index.htm,LOW
+2026-12-02T01:11:30+00:00,FORM_144,GOOD,Gladstone Commercial Corporation,proposed sale $102K,101860,,https://www.sec.gov/Archives/edgar/data/1238286/000196858226001206/0001968582-26-001206-index.htm,LOW
+2026-12-02T01:11:31+00:00,FORM_144,PYPL,"PayPal Holdings, Inc.",proposed sale $51K,51051,,https://www.sec.gov/Archives/edgar/data/2166875/000119312526484042/0001193125-26-484042-index.htm,LOW
