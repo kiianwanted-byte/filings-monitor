@@ -9358,3 +9358,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T02:56:49+00:00,FORM_144,CTEV,Claritev Corporation,proposed sale $53K,52660,,https://www.sec.gov/Archives/edgar/data/1793229/000119312526484103/0001193125-26-484103-index.htm,LOW
 2026-12-02T11:06:49+00:00,STAKE_13G,,Lion Group Holding Ltd,Lion Group Holding Ltd (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1806524/000110465926133531/0001104659-26-133531-index.htm,LOW
 2026-12-02T11:51:41+00:00,STAKE_13D,,EXXARO RESOURCES LTD,EXXARO RESOURCES LTD (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1161863/000092878526000010/0000928785-26-000010-index.htm,LOW
+2026-12-02T12:31:41+00:00,STAKE_13G,,Cizzle Brands Corp,Cizzle Brands Corp (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2105038/000146179026000046/0001461790-26-000046-index.htm,LOW
