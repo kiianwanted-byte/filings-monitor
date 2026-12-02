@@ -9347,3 +9347,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T02:11:41+00:00,STAKE_13D,,"Saba Capital Management, L.P.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1510281/000106299326006364/0001062993-26-006364-index.htm,LOW
 2026-12-02T02:31:45+00:00,FORM_144,HGV,Hilton Grand Vacations Inc.,proposed sale $65.18M,65183467,,https://www.sec.gov/Archives/edgar/data/1682821/000095014226003183/0000950142-26-003183-index.htm,MEDIUM
 2026-12-02T02:31:47+00:00,FORM_144,HGV,Hilton Grand Vacations Inc.,proposed sale $190.57M,190566532,,https://www.sec.gov/Archives/edgar/data/1878274/000095014226003182/0000950142-26-003182-index.htm,MEDIUM
+2026-12-02T02:46:36+00:00,FORM_144,ASPI,ASP Isotopes Inc.,proposed sale $134K,134014,,https://www.sec.gov/Archives/edgar/data/1921865/000147793226007359/0001477932-26-007359-index.htm,LOW
+2026-12-02T02:46:36+00:00,FORM_144,CTEV,Claritev Corporation,proposed sale $11.94M,11936996,,https://www.sec.gov/Archives/edgar/data/1793229/000119312526484095/0001193125-26-484095-index.htm,LOW
+2026-12-02T02:46:36+00:00,STAKE_13G,,"Quantum Space, Inc.","Quantum Space, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/2145371/000121390026125659/0001213900-26-125659-index.htm,LOW
