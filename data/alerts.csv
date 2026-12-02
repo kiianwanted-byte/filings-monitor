@@ -9402,3 +9402,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T18:36:45+00:00,STAKE_13G,,"Trillium Trading, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2114899/000211489926000005/0002114899-26-000005-index.htm,LOW
 2026-12-02T18:51:55+00:00,FORM_144,RNG,Ringcentral Inc.,proposed sale $885K,884905,,https://www.sec.gov/Archives/edgar/data/1586648/000162828026076660/0001628280-26-076660-index.htm,LOW
 2026-12-02T18:51:55+00:00,STAKE_13D,,LOO SEE YUEN,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2159016/000149315226054951/0001493152-26-054951-index.htm,LOW
+2026-12-02T19:07:00+00:00,FORM_144,NXST,"NEXSTAR MEDIA GROUP, INC.",proposed sale $221K,220848,,https://www.sec.gov/Archives/edgar/data/1418459/000195917326008500/0001959173-26-008500-index.htm,LOW
