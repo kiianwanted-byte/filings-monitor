@@ -9487,3 +9487,17 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T21:37:07+00:00,FORM_144,RNG,"RingCentral, Inc.",proposed sale $496K,496108,,https://www.sec.gov/Archives/edgar/data/1772661/000195004726011787/0001950047-26-011787-index.htm,LOW
 2026-12-02T21:37:08+00:00,FORM_144,GH,"Guardant Health, Inc.",proposed sale $5.68M,5681900,,https://www.sec.gov/Archives/edgar/data/1737840/000192109426001279/0001921094-26-001279-index.htm,LOW
 2026-12-02T21:37:08+00:00,STAKE_13G,,"Decheng Capital Global Life Sciences Fund V, L.P.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2015545/000201554526000002/0002015545-26-000002-index.htm,LOW
+2026-12-02T21:42:07+00:00,FORM_144,PFGC,Performance Food Group Company,proposed sale $546K,546450,,https://www.sec.gov/Archives/edgar/data/1956546/000195004726011805/0001950047-26-011805-index.htm,LOW
+2026-12-02T21:42:07+00:00,FORM_144,FSLY,"FASTLY, INC.",proposed sale $169K,168730,,https://www.sec.gov/Archives/edgar/data/2074428/000195004726011804/0001950047-26-011804-index.htm,LOW
+2026-12-02T21:42:07+00:00,FORM_144,FSLY,FASTLY INC,proposed sale $141K,140721,,https://www.sec.gov/Archives/edgar/data/1769490/000195004726011803/0001950047-26-011803-index.htm,LOW
+2026-12-02T21:42:08+00:00,FORM_144,DASH,DOORDASH INC,proposed sale $2.92M,2919024,,https://www.sec.gov/Archives/edgar/data/1849709/000195004726011802/0001950047-26-011802-index.htm,LOW
+2026-12-02T21:42:08+00:00,FORM_144,WEX,WEX Inc.,proposed sale $454K,453518,,https://www.sec.gov/Archives/edgar/data/1834871/000162828026076819/0001628280-26-076819-index.htm,LOW
+2026-12-02T21:42:09+00:00,FORM_144,EXPE,"EXPEDIA GROUP, INC.",proposed sale $377K,376753,,https://www.sec.gov/Archives/edgar/data/1530267/000195004726011801/0001950047-26-011801-index.htm,LOW
+2026-12-02T21:42:09+00:00,FORM_144,CHYM,"Chime Financial, Inc.",proposed sale $275K,274640,,https://www.sec.gov/Archives/edgar/data/1795586/000195004726011800/0001950047-26-011800-index.htm,LOW
+2026-12-02T21:42:09+00:00,FORM_144,INSM,INSMED INC,proposed sale $58.32M,58315944,,https://www.sec.gov/Archives/edgar/data/1604019/000162828026076818/0001628280-26-076818-index.htm,MEDIUM
+2026-12-02T21:42:11+00:00,FORM_144,CHYM,CHIME FINANCIAL INC,proposed sale $12.28M,12275687,,https://www.sec.gov/Archives/edgar/data/2061219/000195004726011799/0001950047-26-011799-index.htm,LOW
+2026-12-02T21:42:11+00:00,FORM_144,STX,SEAGATE TECHNOLOGY HOLDINGS PUBLIC LIMITED COMPANY,proposed sale $267K,267142,,https://www.sec.gov/Archives/edgar/data/1773423/000195004726011798/0001950047-26-011798-index.htm,LOW
+2026-12-02T21:42:12+00:00,FORM_144,ROIV,ROIVANT SCIENCES LTD.,proposed sale $29.42M,29424338,,https://www.sec.gov/Archives/edgar/data/1647805/000195004726011797/0001950047-26-011797-index.htm,MEDIUM
+2026-12-02T21:42:13+00:00,FORM_144,STOK,STOKE THERAPEUTICS INC,proposed sale $8K,7562,,https://www.sec.gov/Archives/edgar/data/1762572/000195004726011796/0001950047-26-011796-index.htm,LOW
+2026-12-02T21:42:13+00:00,FORM_144,BKKT,"BAKKT, INC.",proposed sale $4K,3643,,https://www.sec.gov/Archives/edgar/data/2043681/000195004726011795/0001950047-26-011795-index.htm,LOW
+2026-12-02T21:42:14+00:00,FORM_144,ERAS,"ERASCA, INC.",proposed sale $6.55M,6554745,,https://www.sec.gov/Archives/edgar/data/1871801/000195004726011794/0001950047-26-011794-index.htm,LOW
