@@ -9568,3 +9568,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T23:16:37+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $33K,32621,,https://www.sec.gov/Archives/edgar/data/2126748/000212674826000016/0002126748-26-000016-index.htm,LOW
 2026-12-02T23:16:39+00:00,FORM_144,ARHS,"Arhaus, Inc.",proposed sale $1.30M,1301098,,https://www.sec.gov/Archives/edgar/data/1888118/000195824426000771/0001958244-26-000771-index.htm,LOW
 2026-12-02T23:16:39+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $441K,440615,,https://www.sec.gov/Archives/edgar/data/2126751/000212675126000016/0002126751-26-000016-index.htm,LOW
+2026-12-02T23:22:01+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $4K,4081,,https://www.sec.gov/Archives/edgar/data/2126748/000212674826000017/0002126748-26-000017-index.htm,LOW
