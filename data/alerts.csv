@@ -9365,3 +9365,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T13:41:48+00:00,FORM_144,RDWR,RADWARE LTD,proposed sale $15K,15442,,https://www.sec.gov/Archives/edgar/data/2029762/000197640826000999/0001976408-26-000999-index.htm,LOW
 2026-12-02T13:41:49+00:00,FORM_144,RDCM,Radcom Ltd.,proposed sale $30K,30255,,https://www.sec.gov/Archives/edgar/data/1980382/000197640826000998/0001976408-26-000998-index.htm,LOW
 2026-12-02T15:11:50+00:00,FORM_144,CRCL,"Circle Internet Group, Inc.",proposed sale $119K,119165,,https://www.sec.gov/Archives/edgar/data/1876042/000195917326008481/0001959173-26-008481-index.htm,LOW
+2026-12-02T15:17:02+00:00,FORM_144,MMS,"MAXIMUS, INC.",proposed sale $171K,170702,,https://www.sec.gov/Archives/edgar/data/1808982/000195917326008482/0001959173-26-008482-index.htm,LOW
+2026-12-02T15:17:02+00:00,STAKE_13D,,Young Chi Kin Eric,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2166880/000168316826009229/0001683168-26-009229-index.htm,LOW
+2026-12-02T15:17:02+00:00,STAKE_13D,,Fong Hiu Ching,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2167463/000168316826009228/0001683168-26-009228-index.htm,LOW
+2026-12-02T15:17:02+00:00,STAKE_13G,,HF Fund LP,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2166565/000110465926133643/0001104659-26-133643-index.htm,LOW
