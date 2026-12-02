@@ -9533,3 +9533,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T22:12:01+00:00,FORM_144,TDOC,"Teladoc Health, Inc.",proposed sale $136K,135721,,https://www.sec.gov/Archives/edgar/data/1477449/000195917326008530/0001959173-26-008530-index.htm,LOW
 2026-12-02T22:12:02+00:00,FORM_144,TDOC,"Teladoc Health, Inc.",proposed sale $57K,57023,,https://www.sec.gov/Archives/edgar/data/2036989/000195917326008529/0001959173-26-008529-index.htm,LOW
 2026-12-02T22:12:02+00:00,STAKE_13G,,Citadel Securities GP LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1721695/000110465926133869/0001104659-26-133869-index.htm,LOW
+2026-12-02T22:16:47+00:00,FORM_144,OSCR,"Oscar Health, Inc.",proposed sale $237K,237084,,https://www.sec.gov/Archives/edgar/data/1842979/000195917326008531/0001959173-26-008531-index.htm,LOW
