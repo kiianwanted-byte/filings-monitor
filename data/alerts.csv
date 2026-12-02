@@ -9534,3 +9534,15 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T22:12:02+00:00,FORM_144,TDOC,"Teladoc Health, Inc.",proposed sale $57K,57023,,https://www.sec.gov/Archives/edgar/data/2036989/000195917326008529/0001959173-26-008529-index.htm,LOW
 2026-12-02T22:12:02+00:00,STAKE_13G,,Citadel Securities GP LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1721695/000110465926133869/0001104659-26-133869-index.htm,LOW
 2026-12-02T22:16:47+00:00,FORM_144,OSCR,"Oscar Health, Inc.",proposed sale $237K,237084,,https://www.sec.gov/Archives/edgar/data/1842979/000195917326008531/0001959173-26-008531-index.htm,LOW
+2026-12-02T22:21:47+00:00,FORM_144,OSCR,"Oscar Health, Inc.",proposed sale $820K,820492,,https://www.sec.gov/Archives/edgar/data/1844320/000195917326008534/0001959173-26-008534-index.htm,LOW
+2026-12-02T22:21:47+00:00,FORM_144,DRK,DarkHorse Technologies Inc.,proposed sale $7K,6545,,https://www.sec.gov/Archives/edgar/data/2102312/000121390026126088/0001213900-26-126088-index.htm,LOW
+2026-12-02T22:21:48+00:00,FORM_144,TTGT,"TECHTARGET, INC.",proposed sale $16K,16161,,https://www.sec.gov/Archives/edgar/data/2046786/000195004726011815/0001950047-26-011815-index.htm,LOW
+2026-12-02T22:21:48+00:00,FORM_144,BCPC,BALCHEM CORP,proposed sale $908K,907741,,https://www.sec.gov/Archives/edgar/data/1906287/000192109426001280/0001921094-26-001280-index.htm,LOW
+2026-12-02T22:21:49+00:00,FORM_144,IRON,"Disc Medicine, Inc.",proposed sale $10K,9929,,https://www.sec.gov/Archives/edgar/data/1816736/000162828026076854/0001628280-26-076854-index.htm,LOW
+2026-12-02T22:21:50+00:00,FORM_144,IRON,"Disc Medicine, Inc.",proposed sale $1.25M,1247091,,https://www.sec.gov/Archives/edgar/data/1816736/000162828026076853/0001628280-26-076853-index.htm,LOW
+2026-12-02T22:21:50+00:00,FORM_144,IRON,"Disc Medicine, Inc.",proposed sale $428K,427518,,https://www.sec.gov/Archives/edgar/data/1885327/000162828026076852/0001628280-26-076852-index.htm,LOW
+2026-12-02T22:21:51+00:00,FORM_144,OSCR,"Oscar Health, Inc.",proposed sale $272K,271785,,https://www.sec.gov/Archives/edgar/data/1888381/000195917326008533/0001959173-26-008533-index.htm,LOW
+2026-12-02T22:21:51+00:00,FORM_144,IRON,"Disc Medicine, Inc.",proposed sale $514K,513696,,https://www.sec.gov/Archives/edgar/data/1816736/000162828026076851/0001628280-26-076851-index.htm,LOW
+2026-12-02T22:21:52+00:00,FORM_144,NWL,NEWELL BRANDS INC.,proposed sale $351K,350739,,https://www.sec.gov/Archives/edgar/data/1633076/000195917326008532/0001959173-26-008532-index.htm,LOW
+2026-12-02T22:21:53+00:00,STAKE_13G,,"BlackRock, Inc.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2012383/000201238326004000/0002012383-26-004000-index.htm,LOW
+2026-12-02T22:21:53+00:00,STAKE_13G,,"BlackRock, Inc.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2012383/000201238326003998/0002012383-26-003998-index.htm,LOW
