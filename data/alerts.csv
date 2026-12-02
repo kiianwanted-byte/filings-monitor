@@ -9328,3 +9328,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T00:46:50+00:00,FORM_144,TPC,Tutor Perini Corporation,proposed sale $6.73M,6731937,,https://www.sec.gov/Archives/edgar/data/906134/000162828026076577/0001628280-26-076577-index.htm,LOW
 2026-12-02T00:46:50+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $3K,3216,,https://www.sec.gov/Archives/edgar/data/2126748/000212674826000014/0002126748-26-000014-index.htm,LOW
 2026-12-02T00:46:51+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $23,22,,https://www.sec.gov/Archives/edgar/data/2126752/000212675226000031/0002126752-26-000031-index.htm,LOW
+2026-12-02T00:51:46+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $369,369,,https://www.sec.gov/Archives/edgar/data/2126748/000212674826000015/0002126748-26-000015-index.htm,LOW
