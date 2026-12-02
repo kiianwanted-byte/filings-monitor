@@ -9390,3 +9390,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T16:31:37+00:00,FORM_144,VMRK,VIVMARK RESIDENTIAL,proposed sale $1.02M,1021426,,https://www.sec.gov/Archives/edgar/data/1722913/000195917326008495/0001959173-26-008495-index.htm,LOW
 2026-12-02T16:36:45+00:00,STAKE_13G,,Five Narrow Lane LP,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1927401/000121390026125821/0001213900-26-125821-index.htm,LOW
 2026-12-02T16:51:45+00:00,FORM_144,LIN,LINDE PLC,proposed sale $523K,522960,,https://www.sec.gov/Archives/edgar/data/1989532/000195917326008496/0001959173-26-008496-index.htm,LOW
+2026-12-02T16:57:12+00:00,FORM_144,CVCO,"CAVCO INDUSTRIES, INC.",proposed sale $141K,141098,,https://www.sec.gov/Archives/edgar/data/1492803/000194984626000695/0001949846-26-000695-index.htm,LOW
+2026-12-02T16:57:12+00:00,STAKE_13G,,Eden Douglas Todd,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1830807/000149315226054922/0001493152-26-054922-index.htm,LOW
