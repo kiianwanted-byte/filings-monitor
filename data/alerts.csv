@@ -9371,3 +9371,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T15:17:02+00:00,STAKE_13G,,HF Fund LP,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2166565/000110465926133643/0001104659-26-133643-index.htm,LOW
 2026-12-02T15:22:04+00:00,FORM_144,LH,LABCORP HOLDINGS INC.,proposed sale $93K,92608,,https://www.sec.gov/Archives/edgar/data/2103999/000195917326008483/0001959173-26-008483-index.htm,LOW
 2026-12-02T15:31:45+00:00,FORM_144,VRDN,"Viridian Therapeutics, Inc.\DE",proposed sale $24K,23999,,https://www.sec.gov/Archives/edgar/data/2010978/000195917326008484/0001959173-26-008484-index.htm,LOW
+2026-12-02T15:36:46+00:00,FORM_144,TDOC,"Teladoc Health, Inc.",proposed sale $37K,37179,,https://www.sec.gov/Archives/edgar/data/2037711/000195917326008488/0001959173-26-008488-index.htm,LOW
+2026-12-02T15:36:47+00:00,FORM_144,SNOW,Snowflake Inc.,proposed sale $14.90M,14900000,,https://www.sec.gov/Archives/edgar/data/1821737/000195917326008487/0001959173-26-008487-index.htm,LOW
+2026-12-02T15:36:47+00:00,FORM_144,MARA,"MARA Holdings, Inc.",proposed sale $165K,165030,,https://www.sec.gov/Archives/edgar/data/1567383/000195917326008486/0001959173-26-008486-index.htm,LOW
+2026-12-02T15:36:48+00:00,FORM_144,ZD,"ZIFF DAVIS, INC.",proposed sale $133K,133083,,https://www.sec.gov/Archives/edgar/data/1491021/000195917326008485/0001959173-26-008485-index.htm,LOW
