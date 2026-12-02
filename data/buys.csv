@@ -3464,3 +3464,5 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-02T11:11:30+00:00,2026-11-30,ELTK,ELTEK LTD,Nissan Yitzhak,Director,1622,5.48,8888,0.0,0001178913-26-005452
 2026-12-02T11:11:31+00:00,2026-11-30,BZUN,Baozun Inc.,Qiu Wenbin,"Director, Chief Executive Officer",13500,2.95,39890,0.8,0001104659-26-133568
 2026-12-02T11:16:33+00:00,2026-11-30,STXS,"Stereotaxis, Inc.",SHAMIR NACHUM,Director,47750,0.10,4579,26.6,0001493152-26-054896
+2026-12-02T12:11:38+00:00,2026-11-27,EONR,EON Resources Inc.,Trotter Mitchell,"Director, Chief Financial Officer",36616,0.23,8586,7.1,0001437749-26-038614
+2026-12-02T12:11:38+00:00,2026-11-30,EONR,EON Resources Inc.,Bulpitt Kyle,Director,22680,0.22,5000,226.8,0001437749-26-038613
