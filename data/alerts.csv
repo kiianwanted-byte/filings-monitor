@@ -9450,3 +9450,12 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T21:12:06+00:00,FORM_144,ATRC,"ATRICURE, INC.",proposed sale $329K,328710,,https://www.sec.gov/Archives/edgar/data/1862458/000195004726011765/0001950047-26-011765-index.htm,LOW
 2026-12-02T21:12:07+00:00,FORM_144,TDOC,"Teladoc Health, Inc.",proposed sale $42K,42156,,https://www.sec.gov/Archives/edgar/data/2037547/000195917326008518/0001959173-26-008518-index.htm,LOW
 2026-12-02T21:12:07+00:00,STAKE_13G,,"JANE STREET GROUP, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1595888/000159588826000174/0001595888-26-000174-index.htm,LOW
+2026-12-02T21:16:57+00:00,INSIDER_CLUSTER,UVV,UNIVERSAL CORP /VA/,Diel Steven S. $331K,330621,2,https://www.sec.gov/Archives/edgar/data/2016145/000119312526485222/0001193125-26-485222-index.htm,HIGH
+2026-12-02T21:17:16+00:00,FORM_144,ARES,ARES MANAGEMENT CORPORATION,proposed sale $5.52M,5519296,,https://www.sec.gov/Archives/edgar/data/1779014/000195004726011775/0001950047-26-011775-index.htm,LOW
+2026-12-02T21:17:16+00:00,FORM_144,PAYC,"Paycom Software, Inc.",proposed sale $248K,247857,,https://www.sec.gov/Archives/edgar/data/2167231/000194984626000698/0001949846-26-000698-index.htm,LOW
+2026-12-02T21:17:17+00:00,FORM_144,SPIR,"SPIRE GLOBAL, INC.",proposed sale $92K,91835,,https://www.sec.gov/Archives/edgar/data/1856304/000195004726011774/0001950047-26-011774-index.htm,LOW
+2026-12-02T21:17:17+00:00,FORM_144,APH,AMPHENOL CORPORATION,proposed sale $19.97M,19966008,,https://www.sec.gov/Archives/edgar/data/1609767/000195004726011773/0001950047-26-011773-index.htm,LOW
+2026-12-02T21:17:18+00:00,FORM_144,WEC,"WEC ENERGY GROUP, INC.",proposed sale $382K,381530,,https://www.sec.gov/Archives/edgar/data/1789300/000195004726011772/0001950047-26-011772-index.htm,LOW
+2026-12-02T21:17:19+00:00,FORM_144,ON,ON SEMICONDUCTOR CORPORATION,proposed sale $248K,248500,,https://www.sec.gov/Archives/edgar/data/1201627/000195004726011771/0001950047-26-011771-index.htm,LOW
+2026-12-02T21:17:19+00:00,FORM_144,TDOC,"Teladoc Health, Inc.",proposed sale $4K,3870,,https://www.sec.gov/Archives/edgar/data/2157579/000195917326008519/0001959173-26-008519-index.htm,LOW
+2026-12-02T21:17:20+00:00,FORM_144,ANTX,"AN2 Therapeutics, Inc.",proposed sale $7.36M,7362850,,https://www.sec.gov/Archives/edgar/data/1914883/000197248126000313/0001972481-26-000313-index.htm,LOW
