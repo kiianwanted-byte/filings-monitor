@@ -1,1 +1,24 @@
-[]
+[
+{
+"key": "4|0001213900-26-125716",
+"form": "4",
+"accession": "0001213900-26-125716",
+"company": "Inflection Point Acquisition Corp. VII",
+"cik": "0002088805",
+"link": "https://www.sec.gov/Archives/edgar/data/2088805/000121390026125716/0001213900-26-125716-index.htm",
+"filed": "2026-12-02",
+"actual_form": "425",
+"tries": 1
+},
+{
+"key": "4|0000020430-26-000059",
+"form": "4",
+"accession": "0000020430-26-000059",
+"company": "Invesco Real Estate Income Trust Inc.",
+"cik": "0001756761",
+"link": "https://www.sec.gov/Archives/edgar/data/1756761/000002043026000059/0000020430-26-000059-index.htm",
+"filed": "2026-12-02",
+"actual_form": "4",
+"tries": 1
+}
+]
