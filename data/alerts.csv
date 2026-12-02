@@ -9477,3 +9477,13 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T21:31:57+00:00,FORM_144,KYMR,"KYMERA THERAPEUTICS, INC.",proposed sale $1.48M,1477393,,https://www.sec.gov/Archives/edgar/data/1821189/000119312526485283/0001193125-26-485283-index.htm,LOW
 2026-12-02T21:31:57+00:00,FORM_144,PAYC,"Paycom Software, Inc.",proposed sale $21.37M,21367800,,https://www.sec.gov/Archives/edgar/data/1607049/000196858226001215/0001968582-26-001215-index.htm,LOW
 2026-12-02T21:31:57+00:00,STAKE_13G,,"Soleus Capital Master Fund, L.P.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1812275/000121390026126016/0001213900-26-126016-index.htm,LOW
+2026-12-02T21:37:03+00:00,FORM_144,SI,"Shoulder Innovations, Inc.",proposed sale $250K,250448,,https://www.sec.gov/Archives/edgar/data/2071751/000195004726011793/0001950047-26-011793-index.htm,LOW
+2026-12-02T21:37:04+00:00,FORM_144,ERAS,ERASCA INC,proposed sale $106K,105780,,https://www.sec.gov/Archives/edgar/data/1761918/000195004726011792/0001950047-26-011792-index.htm,LOW
+2026-12-02T21:37:04+00:00,FORM_144,SPSC,"SPS COMMERCE, INC.",proposed sale $1.18M,1184138,,https://www.sec.gov/Archives/edgar/data/2097750/000195004726011791/0001950047-26-011791-index.htm,LOW
+2026-12-02T21:37:05+00:00,FORM_144,INDI,"INDIE SEMICONDUCTOR, INC.",proposed sale $86K,85781,,https://www.sec.gov/Archives/edgar/data/2009989/000195004726011790/0001950047-26-011790-index.htm,LOW
+2026-12-02T21:37:06+00:00,FORM_144,DASH,DOORDASH INC,proposed sale $11.74M,11735475,,https://www.sec.gov/Archives/edgar/data/1832614/000195004726011789/0001950047-26-011789-index.htm,LOW
+2026-12-02T21:37:06+00:00,FORM_144,KYMR,"KYMERA THERAPEUTICS, INC.",proposed sale $1.09M,1091276,,https://www.sec.gov/Archives/edgar/data/1821074/000119312526485314/0001193125-26-485314-index.htm,LOW
+2026-12-02T21:37:07+00:00,FORM_144,INTA,INTAPP INC,proposed sale $687K,686700,,https://www.sec.gov/Archives/edgar/data/1869575/000195004726011788/0001950047-26-011788-index.htm,LOW
+2026-12-02T21:37:07+00:00,FORM_144,RNG,"RingCentral, Inc.",proposed sale $496K,496108,,https://www.sec.gov/Archives/edgar/data/1772661/000195004726011787/0001950047-26-011787-index.htm,LOW
+2026-12-02T21:37:08+00:00,FORM_144,GH,"Guardant Health, Inc.",proposed sale $5.68M,5681900,,https://www.sec.gov/Archives/edgar/data/1737840/000192109426001279/0001921094-26-001279-index.htm,LOW
+2026-12-02T21:37:08+00:00,STAKE_13G,,"Decheng Capital Global Life Sciences Fund V, L.P.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2015545/000201554526000002/0002015545-26-000002-index.htm,LOW
