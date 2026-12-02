@@ -9552,3 +9552,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T22:32:06+00:00,FORM_144,IT,"GARTNER, INC.",proposed sale $143K,142949,,https://www.sec.gov/Archives/edgar/data/1843710/000195004726011816/0001950047-26-011816-index.htm,LOW
 2026-12-02T22:32:07+00:00,FORM_144,CVLT,COMMVAULT SYSTEMS INC,proposed sale $2.50M,2500319,,https://www.sec.gov/Archives/edgar/data/1560814/000195917326008536/0001959173-26-008536-index.htm,LOW
 2026-12-02T22:32:07+00:00,FORM_144,OSCR,"Oscar Health, Inc.",proposed sale $766K,766074,,https://www.sec.gov/Archives/edgar/data/1568651/000195917326008535/0001959173-26-008535-index.htm,LOW
+2026-12-02T22:41:44+00:00,FORM_144,CBLL,"Ceribell, Inc.",proposed sale $353K,352780,,https://www.sec.gov/Archives/edgar/data/2035784/000195917326008539/0001959173-26-008539-index.htm,LOW
+2026-12-02T22:41:45+00:00,FORM_144,IBTA,"Ibotta, Inc.",proposed sale $544K,544410,,https://www.sec.gov/Archives/edgar/data/1538379/000195917326008538/0001959173-26-008538-index.htm,LOW
+2026-12-02T22:41:45+00:00,FORM_144,VTEX,VTEX,proposed sale $323K,322760,,https://www.sec.gov/Archives/edgar/data/2023451/000195004726011817/0001950047-26-011817-index.htm,LOW
+2026-12-02T22:41:46+00:00,STAKE_13D,,Clearlake Private Markets Fund,Clearlake Private Markets Fund (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2130102/000119312526485507/0001193125-26-485507-index.htm,LOW
