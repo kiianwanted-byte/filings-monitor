@@ -9377,3 +9377,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T15:36:48+00:00,FORM_144,ZD,"ZIFF DAVIS, INC.",proposed sale $133K,133083,,https://www.sec.gov/Archives/edgar/data/1491021/000195917326008485/0001959173-26-008485-index.htm,LOW
 2026-12-02T15:42:02+00:00,INSIDER_BUY,,John Hancock GA Senior Loan Trust,Manufacturers Life Insurance Co (Bermuda Branch) $22.00M,21999519,2,https://www.sec.gov/Archives/edgar/data/1833683/000183368326000022/0001833683-26-000022-index.htm,LOW
 2026-12-02T15:42:03+00:00,FORM_144,NXT,Nextpower Inc.,proposed sale $350K,349965,,https://www.sec.gov/Archives/edgar/data/1852131/000195917326008489/0001959173-26-008489-index.htm,LOW
+2026-12-02T15:46:46+00:00,INSIDER_BUY,,John Hancock GA Senior Loan Trust,Manufacturers Life Reinsurance Ltd $38.00M,37999170,2,https://www.sec.gov/Archives/edgar/data/1765496/000176549626000022/0001765496-26-000022-index.htm,LOW
+2026-12-02T15:46:47+00:00,STAKE_13D,,CHAN Sze Yu,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2035515/000168316826009230/0001683168-26-009230-index.htm,LOW
