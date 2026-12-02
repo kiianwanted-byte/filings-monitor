@@ -9364,3 +9364,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T12:51:46+00:00,FORM_144,RSKD,RISKIFIED LTD.,proposed sale $6.77M,6773000,,https://www.sec.gov/Archives/edgar/data/1899771/000197640826000997/0001976408-26-000997-index.htm,LOW
 2026-12-02T13:41:48+00:00,FORM_144,RDWR,RADWARE LTD,proposed sale $15K,15442,,https://www.sec.gov/Archives/edgar/data/2029762/000197640826000999/0001976408-26-000999-index.htm,LOW
 2026-12-02T13:41:49+00:00,FORM_144,RDCM,Radcom Ltd.,proposed sale $30K,30255,,https://www.sec.gov/Archives/edgar/data/1980382/000197640826000998/0001976408-26-000998-index.htm,LOW
+2026-12-02T15:11:50+00:00,FORM_144,CRCL,"Circle Internet Group, Inc.",proposed sale $119K,119165,,https://www.sec.gov/Archives/edgar/data/1876042/000195917326008481/0001959173-26-008481-index.htm,LOW
