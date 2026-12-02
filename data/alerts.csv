@@ -9424,3 +9424,18 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T21:02:09+00:00,FORM_144,TDY,TELEDYNE TECHNOLOGIES INC,proposed sale $2.01M,2010480,,https://www.sec.gov/Archives/edgar/data/1186676/000194984626000697/0001949846-26-000697-index.htm,LOW
 2026-12-02T21:02:10+00:00,FORM_144,VVX,"V2X, Inc.",proposed sale $512K,511756,,https://www.sec.gov/Archives/edgar/data/1617890/000195917326008515/0001959173-26-008515-index.htm,LOW
 2026-12-02T21:02:10+00:00,FORM_144,USAR,"USA Rare Earth, Inc.",proposed sale $10K,10341,,https://www.sec.gov/Archives/edgar/data/2163509/000195917326008514/0001959173-26-008514-index.htm,LOW
+2026-12-02T21:07:17+00:00,FORM_144,REGN,"REGENERON PHARMACEUTICALS, INC.",proposed sale $396K,395872,,https://www.sec.gov/Archives/edgar/data/1992352/000196922326001239/0001969223-26-001239-index.htm,LOW
+2026-12-02T21:07:18+00:00,FORM_144,CRL,"CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",proposed sale $754K,754476,,https://www.sec.gov/Archives/edgar/data/1732091/000196922326001238/0001969223-26-001238-index.htm,LOW
+2026-12-02T21:07:18+00:00,FORM_144,FICO,FAIR ISAAC CORPORATION,proposed sale $5.95M,5950391,,https://www.sec.gov/Archives/edgar/data/1402460/000195004726011764/0001950047-26-011764-index.htm,LOW
+2026-12-02T21:07:19+00:00,FORM_144,PTGX,"PROTAGONIST THERAPEUTICS, INC.",proposed sale $1.11M,1107760,,https://www.sec.gov/Archives/edgar/data/1475714/000195004726011763/0001950047-26-011763-index.htm,LOW
+2026-12-02T21:07:20+00:00,FORM_144,MANE,VERADERMICS INC,proposed sale $2.71M,2709000,,https://www.sec.gov/Archives/edgar/data/1827635/000196858226001212/0001968582-26-001212-index.htm,LOW
+2026-12-02T21:07:20+00:00,FORM_144,AI,"C3.ai, Inc.",proposed sale $1.93M,1931410,,https://www.sec.gov/Archives/edgar/data/1577526/000196858226001211/0001968582-26-001211-index.htm,LOW
+2026-12-02T21:07:21+00:00,FORM_144,PINS,"PINTEREST, INC.",proposed sale $1.02M,1015396,,https://www.sec.gov/Archives/edgar/data/1773914/000192109426001278/0001921094-26-001278-index.htm,LOW
+2026-12-02T21:07:21+00:00,FORM_144,TTWO,TAKE TWO INTERACTIVE SOFTWARE INC,proposed sale $222K,221753,,https://www.sec.gov/Archives/edgar/data/1623654/000195917326008517/0001959173-26-008517-index.htm,LOW
+2026-12-02T21:07:22+00:00,FORM_144,BETA,"BETA Technologies, Inc.",proposed sale $276K,275984,,https://www.sec.gov/Archives/edgar/data/2090083/000195917326008516/0001959173-26-008516-index.htm,LOW
+2026-12-02T21:07:23+00:00,FORM_144,MGNI,"MAGNITE, INC.",proposed sale $395K,395097,,https://www.sec.gov/Archives/edgar/data/1595974/000195004726011762/0001950047-26-011762-index.htm,LOW
+2026-12-02T21:07:23+00:00,FORM_144,BWA,BORGWARNER INC,proposed sale $202K,202254,,https://www.sec.gov/Archives/edgar/data/1483815/000192109426001277/0001921094-26-001277-index.htm,LOW
+2026-12-02T21:07:23+00:00,STAKE_13G,,Eden Douglas Todd,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1830807/000149315226054993/0001493152-26-054993-index.htm,LOW
+2026-12-02T21:07:24+00:00,STAKE_13G,,Eden Douglas Todd,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1830807/000149315226054991/0001493152-26-054991-index.htm,LOW
+2026-12-02T21:07:24+00:00,STAKE_13G,,"JANE STREET GROUP, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1595888/000159588826000173/0001595888-26-000173-index.htm,LOW
+2026-12-02T21:07:24+00:00,STAKE_13G,,AMR Resources Sponsor LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2114297/000121390026125992/0001213900-26-125992-index.htm,LOW
