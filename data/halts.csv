@@ -380,3 +380,4 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-02T14:51:41+00:00,XVTS,FT Vest TSLA & Target Income ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:47:53.160 12/02/2026,,Non NASDAQ,no
 2026-12-02T15:01:44+00:00,DMXU,Xtrackers Bloomberg Developed Markets ex US Equity ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",10:00:03.523 12/02/2026,,NYSE Arca,no
 2026-12-02T15:31:35+00:00,OPTT,"Ocean Power Technologies, Inc.",H11,Regulatory concern,10:09:00.218 12/02/2026,,AMEX,no
+2026-12-02T15:46:35+00:00,QSPC,"Quantum Space, Inc. Class A-1 Common Stock",M,"Volatility pause, single stock (NYSE or other exchange listed)",10:45:05.563 12/02/2026,,NYSE,no
