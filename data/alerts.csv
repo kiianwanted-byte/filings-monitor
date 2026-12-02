@@ -9399,3 +9399,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T18:16:45+00:00,FORM_144,LIF,"Life360, Inc.",proposed sale $6.02M,6017325,,https://www.sec.gov/Archives/edgar/data/1932626/000194984626000696/0001949846-26-000696-index.htm,LOW
 2026-12-02T18:31:37+00:00,FORM_144,PFS,PROVIDENT FINANCIAL SERVICES INC,proposed sale $100K,99787,,https://www.sec.gov/Archives/edgar/data/1256421/000125642126000009/0001256421-26-000009-index.htm,LOW
 2026-12-02T18:31:37+00:00,STAKE_13G,,Bass Michael Alan,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2167403/000216740326000002/0002167403-26-000002-index.htm,LOW
+2026-12-02T18:36:45+00:00,STAKE_13G,,"Trillium Trading, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2114899/000211489926000005/0002114899-26-000005-index.htm,LOW
