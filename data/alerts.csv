@@ -9521,3 +9521,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T21:52:05+00:00,FORM_144,EVTC,"EVERTEC, INC.",proposed sale $1.02M,1020286,,https://www.sec.gov/Archives/edgar/data/1684794/000195004726011812/0001950047-26-011812-index.htm,LOW
 2026-12-02T21:52:06+00:00,FORM_144,IRDM,IRIDIUM COMMUNICATIONS INC.,proposed sale $126K,125711,,https://www.sec.gov/Archives/edgar/data/1897799/000195004726011811/0001950047-26-011811-index.htm,LOW
 2026-12-02T21:52:06+00:00,STAKE_13G,,Smart Logistics Global Ltd,Smart Logistics Global Ltd (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1987189/000169967326000014/0001699673-26-000014-index.htm,LOW
+2026-12-02T21:57:06+00:00,FORM_144,BAND,"Bandwidth, Inc.",proposed sale $164K,163520,,https://www.sec.gov/Archives/edgar/data/1807759/000196858226001216/0001968582-26-001216-index.htm,LOW
+2026-12-02T21:57:06+00:00,FORM_144,TMO,THERMO FISHER SCIENTIFIC INC.,proposed sale $7.01M,7012376,,https://www.sec.gov/Archives/edgar/data/1216055/000195917326008526/0001959173-26-008526-index.htm,LOW
