@@ -9369,3 +9369,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T15:17:02+00:00,STAKE_13D,,Young Chi Kin Eric,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2166880/000168316826009229/0001683168-26-009229-index.htm,LOW
 2026-12-02T15:17:02+00:00,STAKE_13D,,Fong Hiu Ching,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2167463/000168316826009228/0001683168-26-009228-index.htm,LOW
 2026-12-02T15:17:02+00:00,STAKE_13G,,HF Fund LP,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2166565/000110465926133643/0001104659-26-133643-index.htm,LOW
+2026-12-02T15:22:04+00:00,FORM_144,LH,LABCORP HOLDINGS INC.,proposed sale $93K,92608,,https://www.sec.gov/Archives/edgar/data/2103999/000195917326008483/0001959173-26-008483-index.htm,LOW
