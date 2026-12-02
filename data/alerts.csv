@@ -9556,3 +9556,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T22:41:45+00:00,FORM_144,IBTA,"Ibotta, Inc.",proposed sale $544K,544410,,https://www.sec.gov/Archives/edgar/data/1538379/000195917326008538/0001959173-26-008538-index.htm,LOW
 2026-12-02T22:41:45+00:00,FORM_144,VTEX,VTEX,proposed sale $323K,322760,,https://www.sec.gov/Archives/edgar/data/2023451/000195004726011817/0001950047-26-011817-index.htm,LOW
 2026-12-02T22:41:46+00:00,STAKE_13D,,Clearlake Private Markets Fund,Clearlake Private Markets Fund (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2130102/000119312526485507/0001193125-26-485507-index.htm,LOW
+2026-12-02T22:51:40+00:00,FORM_144,MATW,Matthews International Corporation,proposed sale $263K,263028,,https://www.sec.gov/Archives/edgar/data/1534081/000195824426000768/0001958244-26-000768-index.htm,LOW
+2026-12-02T22:51:40+00:00,FORM_144,LTH,"Life Time Group Holdings, Inc.",proposed sale $14.55M,14553000,,https://www.sec.gov/Archives/edgar/data/1869198/000195824426000767/0001958244-26-000767-index.htm,LOW
+2026-12-02T22:51:41+00:00,FORM_144,CBLL,"Ceribell, Inc.",proposed sale $215K,215476,,https://www.sec.gov/Archives/edgar/data/2035786/000195917326008540/0001959173-26-008540-index.htm,LOW
+2026-12-02T22:51:41+00:00,STAKE_13G,,"Remix Therapeutics, Inc.","Remix Therapeutics, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/1787297/000170826926000009/0001708269-26-000009-index.htm,LOW
