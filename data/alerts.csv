@@ -9350,3 +9350,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T02:46:36+00:00,FORM_144,ASPI,ASP Isotopes Inc.,proposed sale $134K,134014,,https://www.sec.gov/Archives/edgar/data/1921865/000147793226007359/0001477932-26-007359-index.htm,LOW
 2026-12-02T02:46:36+00:00,FORM_144,CTEV,Claritev Corporation,proposed sale $11.94M,11936996,,https://www.sec.gov/Archives/edgar/data/1793229/000119312526484095/0001193125-26-484095-index.htm,LOW
 2026-12-02T02:46:36+00:00,STAKE_13G,,"Quantum Space, Inc.","Quantum Space, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/2145371/000121390026125659/0001213900-26-125659-index.htm,LOW
+2026-12-02T02:51:33+00:00,FORM_144,CTEV,Claritev Corporation,proposed sale $313K,313126,,https://www.sec.gov/Archives/edgar/data/1793229/000119312526484100/0001193125-26-484100-index.htm,LOW
+2026-12-02T02:51:33+00:00,FORM_144,CTEV,Claritev Corporation,proposed sale $1.01M,1012408,,https://www.sec.gov/Archives/edgar/data/1793229/000119312526484099/0001193125-26-484099-index.htm,LOW
+2026-12-02T02:51:34+00:00,FORM_144,CTEV,Claritev Corporation,proposed sale $5.36M,5357330,,https://www.sec.gov/Archives/edgar/data/1793229/000119312526484097/0001193125-26-484097-index.htm,LOW
