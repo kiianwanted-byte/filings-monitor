@@ -9583,3 +9583,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T01:21:39+00:00,FORM_144,RKLB,Rocket Lab Corp,proposed sale $37K,37408,,https://www.sec.gov/Archives/edgar/data/1819994/000200101126000162/0002001011-26-000162-index.htm,LOW
 2026-12-03T01:31:39+00:00,FORM_144,FLGT,"FULGENT GENETICS, INC.",proposed sale $41K,40849,,https://www.sec.gov/Archives/edgar/data/1684532/000119312526485688/0001193125-26-485688-index.htm,LOW
 2026-12-03T01:31:40+00:00,FORM_144,FLGT,"FULGENT GENETICS, INC.",proposed sale $52K,51909,,https://www.sec.gov/Archives/edgar/data/1819718/000119312526485687/0001193125-26-485687-index.htm,LOW
+2026-12-03T01:46:45+00:00,FORM_144,TPC,Tutor Perini Corporation,proposed sale $7.79M,7786887,,https://www.sec.gov/Archives/edgar/data/906134/000162828026076883/0001628280-26-076883-index.htm,LOW
