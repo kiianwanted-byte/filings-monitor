@@ -9792,3 +9792,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T23:26:57+00:00,STAKE_13G,,Hess Michael Bernard,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2077938/000090883426000597/0000908834-26-000597-index.htm,LOW
 2026-12-03T23:31:36+00:00,INSIDER_BUY,DBHL,"Deep Isolation Nuclear, Inc.",Goldman Tepper Leslie $0,,2,https://www.sec.gov/Archives/edgar/data/2062355/000121390026126559/0001213900-26-126559-index.htm,HIGH
 2026-12-03T23:31:38+00:00,INSIDER_CLUSTER,ABTC,American Bitcoin Corp.,Busch Richard $269K,269082,1,https://www.sec.gov/Archives/edgar/data/2083259/000119312526487358/0001193125-26-487358-index.htm,HIGH
+2026-12-03T23:51:34+00:00,FORM_144,BAND,Bandwidth Inc.,proposed sale $1.54M,1544242,,https://www.sec.gov/Archives/edgar/data/1804735/000180473526000033/0001804735-26-000033-index.htm,LOW
