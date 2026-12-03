@@ -9719,3 +9719,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T21:32:20+00:00,FORM_144,AME,AMETEK INC/,proposed sale $14.83M,14832852,,https://www.sec.gov/Archives/edgar/data/1262305/000192109426001286/0001921094-26-001286-index.htm,LOW
 2026-12-03T21:32:21+00:00,FORM_144,EYPT,"EyePoint, Inc.",proposed sale $9K,9149,,https://www.sec.gov/Archives/edgar/data/1630864/000195004726011847/0001950047-26-011847-index.htm,LOW
 2026-12-03T21:32:21+00:00,STAKE_13G,,Chechin-Laurans Ludovic,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2168296/000216829626000001/0002168296-26-000001-index.htm,LOW
+2026-12-03T21:36:49+00:00,FORM_144,SYPR,SYPRIS SOLUTIONS INC,proposed sale $2K,2449,,https://www.sec.gov/Archives/edgar/data/1192422/000195004726011859/0001950047-26-011859-index.htm,LOW
+2026-12-03T21:36:50+00:00,FORM_144,WH,"Wyndham Hotels & Resorts, Inc.",proposed sale $2.01M,2012250,,https://www.sec.gov/Archives/edgar/data/1722684/000162828026077134/0001628280-26-077134-index.htm,LOW
+2026-12-03T21:36:50+00:00,FORM_144,PYPL,"PayPal Holdings, Inc.",proposed sale $199K,199268,,https://www.sec.gov/Archives/edgar/data/1896086/000195004726011858/0001950047-26-011858-index.htm,LOW
