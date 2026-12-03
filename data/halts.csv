@@ -390,3 +390,7 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-03T14:36:31+00:00,HOID,Tuttle - Rareview Humanoid Robotics ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:47.060 12/03/2026,09:35 ET 3 Dec (22:35 SGT),Non NASDAQ,no
 2026-12-03T14:36:31+00:00,FHIL,Federated Hermes International Leaders ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:43.036 12/03/2026,09:35 ET 3 Dec (22:35 SGT),Non NASDAQ,no
 2026-12-03T14:41:31+00:00,GCO,Genesco Inc. Common Stock,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:37:44.996 12/03/2026,,NYSE,no
+2026-12-03T14:46:44+00:00,HBIT,Hedgeye Hedged Bitcoin ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:45:56.446 12/03/2026,,NYSE Arca,no
+2026-12-03T14:46:44+00:00,KCA=,,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:45:42.473 12/03/2026,,NYSE,no
+2026-12-03T14:46:44+00:00,BPI,Grayscale Bitcoin Premium Income ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:45:22.623 12/03/2026,,NYSE Arca,no
+2026-12-03T14:46:44+00:00,MHX,Corgi MARA 2x Daily ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:43:57.066 12/03/2026,,Non NASDAQ,no
