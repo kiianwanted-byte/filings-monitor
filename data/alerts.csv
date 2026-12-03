@@ -9633,3 +9633,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T20:16:35+00:00,FORM_144,CARL,"CARLSMED, INC.",proposed sale $17K,16695,,https://www.sec.gov/Archives/edgar/data/2147819/000195917326008561/0001959173-26-008561-index.htm,LOW
 2026-12-03T20:16:35+00:00,FORM_144,RBC,"RBC Bearings, Inc.",proposed sale $79K,79000,,https://www.sec.gov/Archives/edgar/data/1828128/000162828026077030/0001628280-26-077030-index.htm,LOW
 2026-12-03T20:16:36+00:00,FORM_144,LASR,"NLIGHT, INC.",proposed sale $173K,173341,,https://www.sec.gov/Archives/edgar/data/1914846/000195917326008560/0001959173-26-008560-index.htm,LOW
+2026-12-03T20:21:39+00:00,FORM_144,RGS,REGIS CORP,proposed sale $46K,45783,,https://www.sec.gov/Archives/edgar/data/1910507/000195917326008563/0001959173-26-008563-index.htm,LOW
+2026-12-03T20:21:39+00:00,FORM_144,CYCU,Cycurion,proposed sale $45K,45000,,https://www.sec.gov/Archives/edgar/data/2117202/000165495426010346/0001654954-26-010346-index.htm,LOW
+2026-12-03T20:21:40+00:00,FORM_144,LMND,"Lemonade, Inc.",proposed sale $46K,45674,,https://www.sec.gov/Archives/edgar/data/1816299/000195917326008562/0001959173-26-008562-index.htm,LOW
