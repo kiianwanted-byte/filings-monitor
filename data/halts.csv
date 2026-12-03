@@ -401,3 +401,5 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-03T19:36:45+00:00,LAWR,Robot Consulting ADS,T12,Additional information requested,19:50 ET 22 Oct (07:50 SGT 23 Oct),,NASDAQ,no
 2026-12-03T19:36:45+00:00,PC,Premium Catering Hold Ltd OS,T12,Additional information requested,19:50 ET 16 Oct (07:50 SGT 17 Oct),,NASDAQ,no
 2026-12-03T19:41:32+00:00,EFTY,Etoiles Capital Group Cl A OS,T12,Additional information requested,19:50 ET 3 Oct (07:50 SGT 4 Oct),,NASDAQ,no
+2026-12-03T19:51:46+00:00,OST,Ostin Tech Grp Co Ord Cl A Ord,T12,Additional information requested,12:24 ET 12 Sep (00:24 SGT 13 Sep),,NASDAQ,no
+2026-12-03T19:51:46+00:00,SVA,"Sinovac Biotech, Ltd Ord Shrs",T12,Additional information requested,16:02 ET 22 Feb (05:02 SGT 23 Feb),,NASDAQ,no
