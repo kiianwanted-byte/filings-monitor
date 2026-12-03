@@ -9617,3 +9617,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T17:37:00+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $6K,5936,,https://www.sec.gov/Archives/edgar/data/2126756/000212675626000009/0002126756-26-000009-index.htm,LOW
 2026-12-03T17:41:58+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $199K,199169,,https://www.sec.gov/Archives/edgar/data/2126754/000212675426000010/0002126754-26-000010-index.htm,LOW
 2026-12-03T17:41:58+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $883K,883467,,https://www.sec.gov/Archives/edgar/data/2126755/000212675526000018/0002126755-26-000018-index.htm,LOW
+2026-12-03T17:46:44+00:00,FORM_144,LIN,LINDE PLC,proposed sale $317K,316752,,https://www.sec.gov/Archives/edgar/data/2043501/000195917326008553/0001959173-26-008553-index.htm,LOW
+2026-12-03T17:46:45+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $549K,549187,,https://www.sec.gov/Archives/edgar/data/2137613/000213761326000007/0002137613-26-000007-index.htm,LOW
+2026-12-03T17:46:45+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.31M,1305413,,https://www.sec.gov/Archives/edgar/data/2126753/000212675326000016/0002126753-26-000016-index.htm,LOW
+2026-12-03T17:46:46+00:00,FORM_144,PGNY,"Progyny, Inc.",proposed sale $33K,33314,,https://www.sec.gov/Archives/edgar/data/1956339/000195917326008552/0001959173-26-008552-index.htm,LOW
