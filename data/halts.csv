@@ -387,3 +387,5 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-03T14:06:31+00:00,FCHL,Fitness Champs Hld Ltd Cmn Stk,T3,News and resumption times,19:50:00.000 12/02/2026,09:00 ET 3 Dec (22:00 SGT),NASDAQ,no
 2026-12-03T14:06:31+00:00,CHSN,Chanson Intl Hldg Cl A Ord Sh,T3,News and resumption times,19:50:00.000 12/02/2026,09:00 ET 3 Dec (22:00 SGT),NASDAQ,no
 2026-12-03T14:06:31+00:00,TECH,Bio-Techne Corp Cmn Stk,D,Security deletion or delisting,19:50:00.000 12/01/2026,00:00 ET 3 Dec (13:00 SGT),NASDAQ,no
+2026-12-03T14:36:31+00:00,HOID,Tuttle - Rareview Humanoid Robotics ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:47.060 12/03/2026,09:35 ET 3 Dec (22:35 SGT),Non NASDAQ,no
+2026-12-03T14:36:31+00:00,FHIL,Federated Hermes International Leaders ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:43.036 12/03/2026,09:35 ET 3 Dec (22:35 SGT),Non NASDAQ,no
