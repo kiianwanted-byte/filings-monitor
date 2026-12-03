@@ -396,3 +396,4 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-03T14:46:44+00:00,MHX,Corgi MARA 2x Daily ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:43:57.066 12/03/2026,,Non NASDAQ,no
 2026-12-03T15:21:35+00:00,HRB,"H&R Block, Inc.",T1,News pending,09:59:16.869 12/03/2026,,NYSE,yes
 2026-12-03T15:26:31+00:00,HRB,"H&R Block, Inc.",T3,News and resumption times,09:59:16.869 12/03/2026,10:23 ET 3 Dec (23:23 SGT),NYSE,no
+2026-12-03T19:27:35+00:00,HCHL,Happy City Holdings Limited,T12,Additional information requested,19:50:00.000 06/11/2026,,NASDAQ,no
