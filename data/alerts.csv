@@ -9790,3 +9790,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T23:21:47+00:00,FORM_144,BBNX,"BETA BIONICS, INC.",proposed sale $69K,68828,,https://www.sec.gov/Archives/edgar/data/2051384/000205138426000010/0002051384-26-000010-index.htm,LOW
 2026-12-03T23:21:47+00:00,FORM_144,BBNX,"BETA BIONICS, INC.",proposed sale $71K,71372,,https://www.sec.gov/Archives/edgar/data/2048500/000204850026000016/0002048500-26-000016-index.htm,LOW
 2026-12-03T23:26:57+00:00,STAKE_13G,,Hess Michael Bernard,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2077938/000090883426000597/0000908834-26-000597-index.htm,LOW
+2026-12-03T23:31:36+00:00,INSIDER_BUY,DBHL,"Deep Isolation Nuclear, Inc.",Goldman Tepper Leslie $0,,2,https://www.sec.gov/Archives/edgar/data/2062355/000121390026126559/0001213900-26-126559-index.htm,HIGH
+2026-12-03T23:31:38+00:00,INSIDER_CLUSTER,ABTC,American Bitcoin Corp.,Busch Richard $269K,269082,1,https://www.sec.gov/Archives/edgar/data/2083259/000119312526487358/0001193125-26-487358-index.htm,HIGH
