@@ -9733,3 +9733,12 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T21:46:57+00:00,FORM_144,SLGL,Sol-Gel Technologies Ltd.,proposed sale $36K,36312,,https://www.sec.gov/Archives/edgar/data/1684693/000117891326005506/0001178913-26-005506-index.htm,LOW
 2026-12-03T21:46:57+00:00,FORM_144,SLGL,Sol-Gel Technologies Ltd.,proposed sale $673K,673200,,https://www.sec.gov/Archives/edgar/data/1684693/000117891326005503/0001178913-26-005503-index.htm,LOW
 2026-12-03T21:46:57+00:00,FORM_144,VMRK,VIVMARK RESIDENTIAL,proposed sale $16K,16304,,https://www.sec.gov/Archives/edgar/data/2048274/000162828026077139/0001628280-26-077139-index.htm,LOW
+2026-12-03T21:51:53+00:00,FORM_144,ANIP,ANI PHARMACEUTICALS INC,proposed sale $143K,143340,,https://www.sec.gov/Archives/edgar/data/1773152/000195004726011868/0001950047-26-011868-index.htm,LOW
+2026-12-03T21:51:53+00:00,FORM_144,RCUS,"ARCUS BIOSCIENCES, INC.",proposed sale $3K,2982,,https://www.sec.gov/Archives/edgar/data/1771961/000195004726011867/0001950047-26-011867-index.htm,LOW
+2026-12-03T21:51:54+00:00,FORM_144,DNLI,Denali Therapeutics Inc.,proposed sale $725K,725442,,https://www.sec.gov/Archives/edgar/data/1724310/000195004726011866/0001950047-26-011866-index.htm,LOW
+2026-12-03T21:51:55+00:00,FORM_144,NABL,N-ABLE INC,proposed sale $33K,32921,,https://www.sec.gov/Archives/edgar/data/1857444/000195004726011865/0001950047-26-011865-index.htm,LOW
+2026-12-03T21:51:55+00:00,FORM_144,SI,"Shoulder Innovations, Inc.",proposed sale $285K,285173,,https://www.sec.gov/Archives/edgar/data/2071751/000195004726011864/0001950047-26-011864-index.htm,LOW
+2026-12-03T21:51:56+00:00,FORM_144,SPSC,"SPS COMMERCE, INC.",proposed sale $1.19M,1186911,,https://www.sec.gov/Archives/edgar/data/2097750/000195004726011863/0001950047-26-011863-index.htm,LOW
+2026-12-03T21:51:56+00:00,FORM_144,PCTY,PAYLOCITY HOLDING CORPORATION,proposed sale $13K,12859,,https://www.sec.gov/Archives/edgar/data/1742758/000195004726011862/0001950047-26-011862-index.htm,LOW
+2026-12-03T21:51:57+00:00,FORM_144,VIK,VIKING HOLDINGS LTD,proposed sale $3.94M,3940634,,https://www.sec.gov/Archives/edgar/data/2028238/000195004726011861/0001950047-26-011861-index.htm,LOW
+2026-12-03T21:51:57+00:00,FORM_144,SLGL,Sol-Gel Technologies Ltd.,proposed sale $150K,150000,,https://www.sec.gov/Archives/edgar/data/2114582/000117891326005508/0001178913-26-005508-index.htm,LOW

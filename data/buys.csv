@@ -3581,3 +3581,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-03T21:21:47+00:00,2026-12-01,PETS,PETMED EXPRESS INC,NINA CAPITAL HOLDINGS INC.,10% owner,50000,0.82,41165,1.9,0001213900-26-126474
 2026-12-03T21:41:42+00:00,2026-12-01,BSTT,"Blackstone Real Estate Income Trust, Inc.",Kolodziej Paul,CFO and Treasurer,1905,14.60,27813,79.7,0001770754-26-000006
 2026-12-03T21:41:47+00:00,2026-12-01,BSTT,"Blackstone Real Estate Income Trust, Inc.",Harper Robert G IV,Head of Asset Management,2979,14.60,43500,0.5,0001662972-26-000178
+2026-12-03T21:51:47+00:00,2026-12-03,IBCP,INDEPENDENT BANK CORP /MI/,Mohr Gavin A.,Executive Vice President,1000,33.93,33928,3.7,0001824011-26-000005
