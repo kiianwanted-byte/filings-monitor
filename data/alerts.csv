@@ -9607,3 +9607,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T15:52:03+00:00,FORM_144,RSI,"Rush Street Interactive, Inc.",proposed sale $276K,276000,,https://www.sec.gov/Archives/edgar/data/1793659/000195917326008548/0001959173-26-008548-index.htm,LOW
 2026-12-03T15:56:53+00:00,FORM_144,ANF,ABERCROMBIE & FITCH CO /DE/,proposed sale $1.23M,1232428,,https://www.sec.gov/Archives/edgar/data/1294722/000195917326008550/0001959173-26-008550-index.htm,LOW
 2026-12-03T15:56:54+00:00,FORM_144,TDOC,"Teladoc Health, Inc.",proposed sale $55K,54629,,https://www.sec.gov/Archives/edgar/data/2037711/000195917326008549/0001959173-26-008549-index.htm,LOW
+2026-12-03T16:12:11+00:00,FORM_144,RGS,REGIS CORP,proposed sale $7K,6800,,https://www.sec.gov/Archives/edgar/data/1211005/000195917326008551/0001959173-26-008551-index.htm,LOW
