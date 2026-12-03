@@ -9644,3 +9644,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T20:26:49+00:00,FORM_144,LMND,"Lemonade, Inc.",proposed sale $46K,46028,,https://www.sec.gov/Archives/edgar/data/2011118/000195917326008565/0001959173-26-008565-index.htm,LOW
 2026-12-03T20:26:49+00:00,FORM_144,LASR,"NLIGHT, INC.",proposed sale $403K,403308,,https://www.sec.gov/Archives/edgar/data/1738235/000195917326008564/0001959173-26-008564-index.htm,LOW
 2026-12-03T20:31:45+00:00,FORM_144,LMND,"Lemonade, Inc.",proposed sale $86K,86269,,https://www.sec.gov/Archives/edgar/data/1691421/000195917326008567/0001959173-26-008567-index.htm,LOW
+2026-12-03T20:46:56+00:00,INSIDER_BUY,,Hamilton Lane Credit Income Fund,HAMILTON LANE ADVISORS LLC $37.20M,37199999,226,https://www.sec.gov/Archives/edgar/data/2027232/000121390026126407/0001213900-26-126407-index.htm,LOW
+2026-12-03T20:46:56+00:00,INSIDER_BUY,,Hamilton Lane Private Secondary Fund,HAMILTON LANE ADVISORS LLC $14.50M,14503081,640,https://www.sec.gov/Archives/edgar/data/2041398/000121390026126405/0001213900-26-126405-index.htm,LOW
