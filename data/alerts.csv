@@ -9722,3 +9722,11 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T21:36:49+00:00,FORM_144,SYPR,SYPRIS SOLUTIONS INC,proposed sale $2K,2449,,https://www.sec.gov/Archives/edgar/data/1192422/000195004726011859/0001950047-26-011859-index.htm,LOW
 2026-12-03T21:36:50+00:00,FORM_144,WH,"Wyndham Hotels & Resorts, Inc.",proposed sale $2.01M,2012250,,https://www.sec.gov/Archives/edgar/data/1722684/000162828026077134/0001628280-26-077134-index.htm,LOW
 2026-12-03T21:36:50+00:00,FORM_144,PYPL,"PayPal Holdings, Inc.",proposed sale $199K,199268,,https://www.sec.gov/Archives/edgar/data/1896086/000195004726011858/0001950047-26-011858-index.htm,LOW
+2026-12-03T21:42:03+00:00,FORM_144,SLGL,Sol-Gel Technologies Ltd.,proposed sale $144K,143750,,https://www.sec.gov/Archives/edgar/data/1983274/000117891326005499/0001178913-26-005499-index.htm,LOW
+2026-12-03T21:42:04+00:00,FORM_144,KLAR,Klarna Group plc,proposed sale $1.80M,1800680,,https://www.sec.gov/Archives/edgar/data/2099428/000196858226001222/0001968582-26-001222-index.htm,LOW
+2026-12-03T21:42:04+00:00,FORM_144,PYPL,"PayPal Holdings, Inc.",proposed sale $272K,272061,,https://www.sec.gov/Archives/edgar/data/2006416/000195004726011860/0001950047-26-011860-index.htm,LOW
+2026-12-03T21:42:05+00:00,FORM_144,SLGL,Sol-Gel Technologies Ltd.,proposed sale $1.34M,1344720,,https://www.sec.gov/Archives/edgar/data/1983745/000117891326005495/0001178913-26-005495-index.htm,LOW
+2026-12-03T21:42:05+00:00,FORM_144,TMO,THERMO FISHER SCIENTIFIC INC.,proposed sale $6.98M,6981130,,https://www.sec.gov/Archives/edgar/data/1216055/000195917326008575/0001959173-26-008575-index.htm,LOW
+2026-12-03T21:42:06+00:00,FORM_144,MRNA,"Moderna, Inc.",proposed sale $220.16M,220161360,,https://www.sec.gov/Archives/edgar/data/1760669/000195917326008574/0001959173-26-008574-index.htm,MEDIUM
+2026-12-03T21:42:08+00:00,FORM_144,SLGL,Sol-Gel Technologies Ltd.,proposed sale $2.56M,2557250,,https://www.sec.gov/Archives/edgar/data/1983525/000117891326005490/0001178913-26-005490-index.htm,LOW
+2026-12-03T21:42:08+00:00,FORM_144,TNL,Travel & Leisure Co.,proposed sale $2.06M,2063250,,https://www.sec.gov/Archives/edgar/data/1361658/000162828026077136/0001628280-26-077136-index.htm,LOW
