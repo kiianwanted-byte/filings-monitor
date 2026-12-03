@@ -3553,3 +3553,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-03T15:06:53+00:00,2026-12-02,FLNT,"Fluent, Inc.",Schulke Ryan,"Director, Chief Strategy Officer, 10% owner",4000,3.25,12992,0.1,0001437749-26-038748
 2026-12-03T16:46:40+00:00,2026-12-02,GRNT,"Granite Ridge Resources, Inc.",MCCARTNEY JOHN,Director,2000,5.87,11740,1.3,0001628280-26-076958
 2026-12-03T17:16:45+00:00,2026-12-01,,Calamos Aksia Hedged Strategies Fund,"Calamos Aksia Hedged Strategies Fund (Offshore), Ltd.",10% owner,109581,10.19,1116639,4.1,0002125773-26-000021
+2026-12-03T18:46:42+00:00,2026-12-01,NMCO,Nuveen Municipal Credit Opportunities Fund,BANK OF AMERICA CORP /DE/,10% owner,4591,8.65,39712,NEW,0000070858-26-000612
