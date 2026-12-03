@@ -9592,3 +9592,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T12:36:40+00:00,FORM_144,RDCM,Radcom Ltd.,proposed sale $19K,18539,,https://www.sec.gov/Archives/edgar/data/2046196/000197640826001003/0001976408-26-001003-index.htm,LOW
 2026-12-03T13:21:55+00:00,FORM_144,AFG,"American Financial Group, Inc.",proposed sale $14.19M,14191200,,https://www.sec.gov/Archives/edgar/data/1042046/000119312526486015/0001193125-26-486015-index.htm,LOW
 2026-12-03T13:31:45+00:00,FORM_144,DCO,DUCOMMUN INC /DE/,proposed sale $255K,255374,,https://www.sec.gov/Archives/edgar/data/1695904/000194984626000699/0001949846-26-000699-index.htm,LOW
+2026-12-03T13:36:48+00:00,INSIDER_CLUSTER,GPRE,Green Plains Inc.,Havasi Imre $105K,105460,1,https://www.sec.gov/Archives/edgar/data/2061681/000162828026076933/0001628280-26-076933-index.htm,HIGH
+2026-12-03T13:36:50+00:00,INSIDER_CLUSTER,GPRE,Green Plains Inc.,Osowski Chris $50K,49986,1,https://www.sec.gov/Archives/edgar/data/1906415/000162828026076931/0001628280-26-076931-index.htm,HIGH
