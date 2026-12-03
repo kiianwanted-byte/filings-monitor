@@ -9578,3 +9578,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-02T23:41:44+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $91K,91394,,https://www.sec.gov/Archives/edgar/data/2152878/000215287826000009/0002152878-26-000009-index.htm,LOW
 2026-12-02T23:41:48+00:00,FORM_144,BFLY,"Butterfly Network, Inc.",proposed sale $1.54M,1542000,,https://www.sec.gov/Archives/edgar/data/1804176/000197415826000117/0001974158-26-000117-index.htm,LOW
 2026-12-02T23:46:37+00:00,FORM_144,EQIX,EQUINIX INC,proposed sale $159K,158538,,https://www.sec.gov/Archives/edgar/data/1396719/000164563526000026/0001645635-26-000026-index.htm,LOW
+2026-12-03T00:01:44+00:00,FORM_144,JOBY,"Joby Aviation, Inc.",proposed sale $153K,152804,,https://www.sec.gov/Archives/edgar/data/1895244/000181984826000541/0001819848-26-000541-index.htm,LOW
