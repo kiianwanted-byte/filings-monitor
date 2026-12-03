@@ -9742,3 +9742,10 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T21:51:56+00:00,FORM_144,PCTY,PAYLOCITY HOLDING CORPORATION,proposed sale $13K,12859,,https://www.sec.gov/Archives/edgar/data/1742758/000195004726011862/0001950047-26-011862-index.htm,LOW
 2026-12-03T21:51:57+00:00,FORM_144,VIK,VIKING HOLDINGS LTD,proposed sale $3.94M,3940634,,https://www.sec.gov/Archives/edgar/data/2028238/000195004726011861/0001950047-26-011861-index.htm,LOW
 2026-12-03T21:51:57+00:00,FORM_144,SLGL,Sol-Gel Technologies Ltd.,proposed sale $150K,150000,,https://www.sec.gov/Archives/edgar/data/2114582/000117891326005508/0001178913-26-005508-index.htm,LOW
+2026-12-03T21:56:38+00:00,INSIDER_CLUSTER,PED,PEDEVCO CORP,DUKES REAGAN TUCK $19K,18900,1,https://www.sec.gov/Archives/edgar/data/2093485/000165495426010351/0001654954-26-010351-index.htm,HIGH
+2026-12-03T21:56:41+00:00,FORM_144,SAIL,"SailPoint, Inc.",proposed sale $5.60M,5601600,,https://www.sec.gov/Archives/edgar/data/2030781/000195004726011873/0001950047-26-011873-index.htm,LOW
+2026-12-03T21:56:42+00:00,FORM_144,MIAX,"Miami International Holdings, Inc.",proposed sale $2.95M,2949326,,https://www.sec.gov/Archives/edgar/data/2079445/000195004726011872/0001950047-26-011872-index.htm,LOW
+2026-12-03T21:56:42+00:00,FORM_144,HOOD,"Robinhood Markets, Inc.",proposed sale $908K,908132,,https://www.sec.gov/Archives/edgar/data/2108589/000195004726011871/0001950047-26-011871-index.htm,LOW
+2026-12-03T21:56:42+00:00,FORM_144,DAR,"Darling Ingredients, Inc.",proposed sale $1.02M,1019000,,https://www.sec.gov/Archives/edgar/data/1256109/000196858226001223/0001968582-26-001223-index.htm,LOW
+2026-12-03T21:56:43+00:00,FORM_144,PGNY,"Progyny, Inc.",proposed sale $5.13M,5134692,,https://www.sec.gov/Archives/edgar/data/1576147/000195004726011870/0001950047-26-011870-index.htm,LOW
+2026-12-03T21:56:43+00:00,FORM_144,SAIL,"SailPoint, Inc.",proposed sale $196K,196289,,https://www.sec.gov/Archives/edgar/data/2030781/000195004726011869/0001950047-26-011869-index.htm,LOW
