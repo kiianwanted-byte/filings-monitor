@@ -9763,3 +9763,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T22:11:50+00:00,FORM_144,CNXN,"PC CONNECTION, INC.",proposed sale $320K,320000,,https://www.sec.gov/Archives/edgar/data/1317600/000195004726011884/0001950047-26-011884-index.htm,LOW
 2026-12-03T22:11:50+00:00,FORM_144,FIVN,"Five9, Inc.",proposed sale $26,25,,https://www.sec.gov/Archives/edgar/data/2063775/000206377526000017/0002063775-26-000017-index.htm,LOW
 2026-12-03T22:11:51+00:00,FORM_144,WMS,"ADVANCED DRAINAGE SYSTEMS, INC.",proposed sale $998K,998422,,https://www.sec.gov/Archives/edgar/data/1716232/000195004726011883/0001950047-26-011883-index.htm,LOW
+2026-12-03T22:16:49+00:00,STAKE_13G,,"Kairos Venture Investments, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2111572/000101143826000744/0001011438-26-000744-index.htm,LOW
