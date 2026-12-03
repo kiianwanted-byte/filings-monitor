@@ -9749,3 +9749,9 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T21:56:42+00:00,FORM_144,DAR,"Darling Ingredients, Inc.",proposed sale $1.02M,1019000,,https://www.sec.gov/Archives/edgar/data/1256109/000196858226001223/0001968582-26-001223-index.htm,LOW
 2026-12-03T21:56:43+00:00,FORM_144,PGNY,"Progyny, Inc.",proposed sale $5.13M,5134692,,https://www.sec.gov/Archives/edgar/data/1576147/000195004726011870/0001950047-26-011870-index.htm,LOW
 2026-12-03T21:56:43+00:00,FORM_144,SAIL,"SailPoint, Inc.",proposed sale $196K,196289,,https://www.sec.gov/Archives/edgar/data/2030781/000195004726011869/0001950047-26-011869-index.htm,LOW
+2026-12-03T22:02:18+00:00,FORM_144,TEAM,Atlassian Corporation,proposed sale $91.85M,91847878,,https://www.sec.gov/Archives/edgar/data/1666121/000195004726011879/0001950047-26-011879-index.htm,MEDIUM
+2026-12-03T22:02:20+00:00,FORM_144,PI,"IMPINJ, INC.",proposed sale $3.87M,3868200,,https://www.sec.gov/Archives/edgar/data/1677721/000195004726011878/0001950047-26-011878-index.htm,LOW
+2026-12-03T22:02:20+00:00,FORM_144,VIK,VIKING HOLDINGS LTD,proposed sale $3.12M,3124156,,https://www.sec.gov/Archives/edgar/data/2029920/000195004726011877/0001950047-26-011877-index.htm,LOW
+2026-12-03T22:02:21+00:00,FORM_144,HMN,HORACE MANN EDUCATORS CORPORATION,proposed sale $80K,80213,,https://www.sec.gov/Archives/edgar/data/1577358/000195004726011876/0001950047-26-011876-index.htm,LOW
+2026-12-03T22:02:21+00:00,FORM_144,SAIL,"SailPoint, Inc.",proposed sale $1.40M,1400400,,https://www.sec.gov/Archives/edgar/data/2030781/000195004726011875/0001950047-26-011875-index.htm,LOW
+2026-12-03T22:02:22+00:00,FORM_144,RBRK,RUBRIK INC,proposed sale $220K,220341,,https://www.sec.gov/Archives/edgar/data/1943896/000195004726011874/0001950047-26-011874-index.htm,LOW
