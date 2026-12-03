@@ -3592,3 +3592,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-03T23:02:17+00:00,2026-12-01,FRST,Primis Financial Corp.,Saunders Jason Brock,Director,1500,13.88,20815,300.0,0001193125-26-487327
 2026-12-03T23:11:46+00:00,2026-12-02,MXF,MEXICO FUND INC,"Saba Capital Management, L.P.",10% owner,3768,20.58,77545,0.1,0001510281-26-000503
 2026-12-03T23:16:50+00:00,2026-12-02,GF,NEW GERMANY FUND INC,"Saba Capital Management, L.P.",10% owner,5532,9.85,54490,0.1,0001510281-26-000504
+2026-12-03T23:21:46+00:00,2026-12-02,DXYZ,Destiny Tech100 Inc.,"Saba Capital Management, L.P.",10% owner,112286,25.91,2909330,2.1,0001510281-26-000505
