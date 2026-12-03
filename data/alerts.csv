@@ -9589,3 +9589,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T02:56:33+00:00,FORM_144,PLGO,Pelagos Insurance Capital Ltd,proposed sale $21.28M,21276084,,https://www.sec.gov/Archives/edgar/data/1818687/000095014226003197/0000950142-26-003197-index.htm,LOW
 2026-12-03T02:56:33+00:00,FORM_144,PLGO,Pelagos Insurance Capital Ltd,proposed sale $45.93M,45928913,,https://www.sec.gov/Archives/edgar/data/1703027/000095014226003196/0000950142-26-003196-index.htm,MEDIUM
 2026-12-03T11:31:33+00:00,INSIDER_BUY,ABTC,American Bitcoin Corp.,Mateen Justin $4.04M,4038592,1,https://www.sec.gov/Archives/edgar/data/1755953/000119312526485881/0001193125-26-485881-index.htm,MEDIUM
+2026-12-03T12:36:40+00:00,FORM_144,RDCM,Radcom Ltd.,proposed sale $19K,18539,,https://www.sec.gov/Archives/edgar/data/2046196/000197640826001003/0001976408-26-001003-index.htm,LOW
