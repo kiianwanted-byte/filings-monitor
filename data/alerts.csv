@@ -9602,3 +9602,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T15:21:44+00:00,FORM_144,NEM,NEWMONT Corp /DE/,proposed sale $653K,652621,,https://www.sec.gov/Archives/edgar/data/1600664/000195917326008544/0001959173-26-008544-index.htm,LOW
 2026-12-03T15:26:53+00:00,FORM_144,ZGN,Ermenegildo Zegna N.V.,proposed sale $1.70M,1696392,,https://www.sec.gov/Archives/edgar/data/2022341/000197337926000395/0001973379-26-000395-index.htm,LOW
 2026-12-03T15:26:53+00:00,FORM_144,NCNO,"nCino, Inc.",proposed sale $800K,800220,,https://www.sec.gov/Archives/edgar/data/1902733/000195917326008545/0001959173-26-008545-index.htm,LOW
+2026-12-03T15:41:41+00:00,FORM_144,TTWO,TAKE TWO INTERACTIVE SOFTWARE INC,proposed sale $175K,174653,,https://www.sec.gov/Archives/edgar/data/1623654/000195917326008546/0001959173-26-008546-index.htm,LOW
