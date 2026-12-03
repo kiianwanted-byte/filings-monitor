@@ -9789,3 +9789,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T23:21:46+00:00,FORM_144,BBNX,"BETA BIONICS, INC.",proposed sale $87K,86883,,https://www.sec.gov/Archives/edgar/data/2048497/000204849726000030/0002048497-26-000030-index.htm,LOW
 2026-12-03T23:21:47+00:00,FORM_144,BBNX,"BETA BIONICS, INC.",proposed sale $69K,68828,,https://www.sec.gov/Archives/edgar/data/2051384/000205138426000010/0002051384-26-000010-index.htm,LOW
 2026-12-03T23:21:47+00:00,FORM_144,BBNX,"BETA BIONICS, INC.",proposed sale $71K,71372,,https://www.sec.gov/Archives/edgar/data/2048500/000204850026000016/0002048500-26-000016-index.htm,LOW
+2026-12-03T23:26:57+00:00,STAKE_13G,,Hess Michael Bernard,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2077938/000090883426000597/0000908834-26-000597-index.htm,LOW
