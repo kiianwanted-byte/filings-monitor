@@ -9624,3 +9624,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T17:51:56+00:00,FORM_144,ES,EVERSOURCE ENERGY,proposed sale $217K,217042,,https://www.sec.gov/Archives/edgar/data/1192333/000195917326008554/0001959173-26-008554-index.htm,LOW
 2026-12-03T18:11:56+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $539K,539155,,https://www.sec.gov/Archives/edgar/data/2135154/000213515426000008/0002135154-26-000008-index.htm,LOW
 2026-12-03T18:36:41+00:00,FORM_144,TWST,Twist Bioscience Corp,proposed sale $298K,298107,,https://www.sec.gov/Archives/edgar/data/1590947/000195917326008555/0001959173-26-008555-index.htm,LOW
+2026-12-03T18:41:40+00:00,FORM_144,ARQQ,Arqit Quantum Inc.,proposed sale $30K,30000,,https://www.sec.gov/Archives/edgar/data/2101275/000195917326008556/0001959173-26-008556-index.htm,LOW
