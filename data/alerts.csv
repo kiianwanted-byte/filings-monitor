@@ -9628,3 +9628,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T19:06:56+00:00,FORM_144,AU,AngloGold Ashanti PLC,proposed sale $408K,407900,,https://www.sec.gov/Archives/edgar/data/2043715/000195917326008557/0001959173-26-008557-index.htm,LOW
 2026-12-03T20:06:41+00:00,FORM_144,PKOH,PARK OHIO HOLDINGS CORP,proposed sale $93K,93135,,https://www.sec.gov/Archives/edgar/data/1206684/000195917326008558/0001959173-26-008558-index.htm,LOW
 2026-12-03T20:06:41+00:00,FORM_144,CYCU,"Cycurion, Inc",proposed sale $85K,85419,,https://www.sec.gov/Archives/edgar/data/2151724/000165495426010340/0001654954-26-010340-index.htm,LOW
+2026-12-03T20:11:59+00:00,INSIDER_BUY,NTZ,NATUZZI S P A,NATUZZI PASQUALE $20.20M,20196462,2,https://www.sec.gov/Archives/edgar/data/942985/000119312526486834/0001193125-26-486834-index.htm,HIGH
+2026-12-03T20:12:02+00:00,FORM_144,LASR,"NLIGHT, INC.",proposed sale $42K,42397,,https://www.sec.gov/Archives/edgar/data/1914730/000195917326008559/0001959173-26-008559-index.htm,LOW
