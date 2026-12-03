@@ -9622,3 +9622,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T17:46:45+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.31M,1305413,,https://www.sec.gov/Archives/edgar/data/2126753/000212675326000016/0002126753-26-000016-index.htm,LOW
 2026-12-03T17:46:46+00:00,FORM_144,PGNY,"Progyny, Inc.",proposed sale $33K,33314,,https://www.sec.gov/Archives/edgar/data/1956339/000195917326008552/0001959173-26-008552-index.htm,LOW
 2026-12-03T17:51:56+00:00,FORM_144,ES,EVERSOURCE ENERGY,proposed sale $217K,217042,,https://www.sec.gov/Archives/edgar/data/1192333/000195917326008554/0001959173-26-008554-index.htm,LOW
+2026-12-03T18:11:56+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $539K,539155,,https://www.sec.gov/Archives/edgar/data/2135154/000213515426000008/0002135154-26-000008-index.htm,LOW
