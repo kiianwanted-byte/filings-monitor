@@ -9689,3 +9689,16 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T21:12:33+00:00,FORM_144,JAZZ,JAZZ PHARMACEUTICALS PUBLIC LIMITED COMPANY,proposed sale $264K,263639,,https://www.sec.gov/Archives/edgar/data/1784606/000195004726011833/0001950047-26-011833-index.htm,LOW
 2026-12-03T21:12:33+00:00,FORM_144,AIZ,"ASSURANT, INC.",proposed sale $88K,88196,,https://www.sec.gov/Archives/edgar/data/1821296/000195004726011832/0001950047-26-011832-index.htm,LOW
 2026-12-03T21:12:34+00:00,STAKE_13G,,Paradigm Biocapital Advisors LP,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1855655/000110465926134323/0001104659-26-134323-index.htm,LOW
+2026-12-03T21:21:39+00:00,FORM_144,Q,"Qnity Electronics, Inc.",proposed sale $462K,462480,,https://www.sec.gov/Archives/edgar/data/2093258/000196430626000536/0001964306-26-000536-index.htm,LOW
+2026-12-03T21:21:59+00:00,FORM_144,DCI,"DONALDSON COMPANY, INC.",proposed sale $12.09M,12086651,,https://www.sec.gov/Archives/edgar/data/1441791/000195004726011844/0001950047-26-011844-index.htm,LOW
+2026-12-03T21:21:59+00:00,FORM_144,FSTR,FOSTER L B CO,proposed sale $197K,196855,,https://www.sec.gov/Archives/edgar/data/1228393/000195917326008573/0001959173-26-008573-index.htm,LOW
+2026-12-03T21:22:00+00:00,FORM_144,EOSE,"Eos Energy Enterprises, Inc.",proposed sale $68K,68075,,https://www.sec.gov/Archives/edgar/data/2096705/000196922326001249/0001969223-26-001249-index.htm,LOW
+2026-12-03T21:22:00+00:00,FORM_144,SLDB,Solid Biosciences Inc.,proposed sale $98K,97783,,https://www.sec.gov/Archives/edgar/data/1707502/000119312526486995/0001193125-26-486995-index.htm,LOW
+2026-12-03T21:22:00+00:00,FORM_144,PLUS,EPLUS INC,proposed sale $623K,623184,,https://www.sec.gov/Archives/edgar/data/1736723/000196530126000195/0001965301-26-000195-index.htm,LOW
+2026-12-03T21:22:01+00:00,FORM_144,SLDB,Solid Biosciences Inc.,proposed sale $45K,45320,,https://www.sec.gov/Archives/edgar/data/1707502/000119312526486986/0001193125-26-486986-index.htm,LOW
+2026-12-03T21:22:01+00:00,FORM_144,NNE,Nano Nuclear Energy Inc.,proposed sale $63K,63320,,https://www.sec.gov/Archives/edgar/data/2021811/000196922326001248/0001969223-26-001248-index.htm,LOW
+2026-12-03T21:22:02+00:00,FORM_144,AVBP,"ARRIVENT BIOPHARMA, INC.",proposed sale $36K,35651,,https://www.sec.gov/Archives/edgar/data/2009257/000195004726011843/0001950047-26-011843-index.htm,LOW
+2026-12-03T21:22:02+00:00,FORM_144,PCVX,"Vaxcyte, Inc.",proposed sale $1.64M,1643000,,https://www.sec.gov/Archives/edgar/data/1649094/000196922326001247/0001969223-26-001247-index.htm,LOW
+2026-12-03T21:22:03+00:00,FORM_144,VLN,Valens Semiconductor Ltd.,proposed sale $13K,13320,,https://www.sec.gov/Archives/edgar/data/1971553/000197640826001005/0001976408-26-001005-index.htm,LOW
+2026-12-03T21:22:03+00:00,FORM_144,YB,YUANBAO INC.,proposed sale $2.65M,2653949,,https://www.sec.gov/Archives/edgar/data/2096587/000195004726011842/0001950047-26-011842-index.htm,LOW
+2026-12-03T21:22:03+00:00,FORM_144,GDYN,"GRID DYNAMICS HOLDINGS, INC.",proposed sale $958K,958110,,https://www.sec.gov/Archives/edgar/data/1743725/000195004726011841/0001950047-26-011841-index.htm,LOW
