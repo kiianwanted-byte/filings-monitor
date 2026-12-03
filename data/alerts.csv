@@ -9704,3 +9704,18 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T21:22:03+00:00,FORM_144,GDYN,"GRID DYNAMICS HOLDINGS, INC.",proposed sale $958K,958110,,https://www.sec.gov/Archives/edgar/data/1743725/000195004726011841/0001950047-26-011841-index.htm,LOW
 2026-12-03T21:27:04+00:00,FORM_144,TRUP,"TRUPANION, INC.",proposed sale $152K,151679,,https://www.sec.gov/Archives/edgar/data/1995789/000195004726011846/0001950047-26-011846-index.htm,LOW
 2026-12-03T21:27:09+00:00,FORM_144,QBTS,"D-Wave Quantum, Inc.",proposed sale $162K,162040,,https://www.sec.gov/Archives/edgar/data/2129321/000196858226001221/0001968582-26-001221-index.htm,LOW
+2026-12-03T21:31:50+00:00,FORM_144,SLDB,Solid Biosciences Inc.,proposed sale $41K,41192,,https://www.sec.gov/Archives/edgar/data/1954826/000119312526487004/0001193125-26-487004-index.htm,LOW
+2026-12-03T21:31:51+00:00,FORM_144,DTE,DTE ENERGY COMPANY,proposed sale $277K,277159,,https://www.sec.gov/Archives/edgar/data/1771626/000195004726011845/0001950047-26-011845-index.htm,LOW
+2026-12-03T21:32:16+00:00,FORM_144,PYPL,"PayPal Holdings, Inc.",proposed sale $25K,25011,,https://www.sec.gov/Archives/edgar/data/1905272/000195004726011857/0001950047-26-011857-index.htm,LOW
+2026-12-03T21:32:16+00:00,FORM_144,JOBY,"Joby Aviation, Inc.",proposed sale $34K,34054,,https://www.sec.gov/Archives/edgar/data/1895244/000195004726011856/0001950047-26-011856-index.htm,LOW
+2026-12-03T21:32:17+00:00,FORM_144,FIG,"FIGMA, INC.",proposed sale $163K,162559,,https://www.sec.gov/Archives/edgar/data/2073801/000195004726011855/0001950047-26-011855-index.htm,LOW
+2026-12-03T21:32:17+00:00,FORM_144,PYPL,"PayPal Holdings, Inc.",proposed sale $569K,569194,,https://www.sec.gov/Archives/edgar/data/1862209/000195004726011854/0001950047-26-011854-index.htm,LOW
+2026-12-03T21:32:18+00:00,FORM_144,GTLB,GITLAB INC,proposed sale $40K,39691,,https://www.sec.gov/Archives/edgar/data/2106785/000195004726011853/0001950047-26-011853-index.htm,LOW
+2026-12-03T21:32:18+00:00,FORM_144,VSAT,VIASAT INC,proposed sale $78K,77664,,https://www.sec.gov/Archives/edgar/data/2104965/000195004726011852/0001950047-26-011852-index.htm,LOW
+2026-12-03T21:32:19+00:00,FORM_144,FIG,"FIGMA, INC.",proposed sale $2.03M,2027456,,https://www.sec.gov/Archives/edgar/data/2073590/000195004726011851/0001950047-26-011851-index.htm,LOW
+2026-12-03T21:32:19+00:00,FORM_144,FIG,"FIGMA, INC.",proposed sale $357K,357000,,https://www.sec.gov/Archives/edgar/data/2073590/000195004726011850/0001950047-26-011850-index.htm,LOW
+2026-12-03T21:32:19+00:00,FORM_144,DDOG,"Datadog, Inc.",proposed sale $2.36M,2358084,,https://www.sec.gov/Archives/edgar/data/1861590/000195004726011849/0001950047-26-011849-index.htm,LOW
+2026-12-03T21:32:20+00:00,FORM_144,FIG,"FIGMA, INC.",proposed sale $2.36M,2360805,,https://www.sec.gov/Archives/edgar/data/2073591/000195004726011848/0001950047-26-011848-index.htm,LOW
+2026-12-03T21:32:20+00:00,FORM_144,AME,AMETEK INC/,proposed sale $14.83M,14832852,,https://www.sec.gov/Archives/edgar/data/1262305/000192109426001286/0001921094-26-001286-index.htm,LOW
+2026-12-03T21:32:21+00:00,FORM_144,EYPT,"EyePoint, Inc.",proposed sale $9K,9149,,https://www.sec.gov/Archives/edgar/data/1630864/000195004726011847/0001950047-26-011847-index.htm,LOW
+2026-12-03T21:32:21+00:00,STAKE_13G,,Chechin-Laurans Ludovic,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2168296/000216829626000001/0002168296-26-000001-index.htm,LOW
