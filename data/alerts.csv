@@ -9604,3 +9604,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T15:26:53+00:00,FORM_144,NCNO,"nCino, Inc.",proposed sale $800K,800220,,https://www.sec.gov/Archives/edgar/data/1902733/000195917326008545/0001959173-26-008545-index.htm,LOW
 2026-12-03T15:41:41+00:00,FORM_144,TTWO,TAKE TWO INTERACTIVE SOFTWARE INC,proposed sale $175K,174653,,https://www.sec.gov/Archives/edgar/data/1623654/000195917326008546/0001959173-26-008546-index.htm,LOW
 2026-12-03T15:46:49+00:00,FORM_144,ETR,ENTERGY CORP /DE/,proposed sale $164K,163905,,https://www.sec.gov/Archives/edgar/data/1057598/000195917326008547/0001959173-26-008547-index.htm,LOW
+2026-12-03T15:52:03+00:00,FORM_144,RSI,"Rush Street Interactive, Inc.",proposed sale $276K,276000,,https://www.sec.gov/Archives/edgar/data/1793659/000195917326008548/0001959173-26-008548-index.htm,LOW
