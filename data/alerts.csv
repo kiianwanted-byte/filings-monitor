@@ -9626,3 +9626,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T18:36:41+00:00,FORM_144,TWST,Twist Bioscience Corp,proposed sale $298K,298107,,https://www.sec.gov/Archives/edgar/data/1590947/000195917326008555/0001959173-26-008555-index.htm,LOW
 2026-12-03T18:41:40+00:00,FORM_144,ARQQ,Arqit Quantum Inc.,proposed sale $30K,30000,,https://www.sec.gov/Archives/edgar/data/2101275/000195917326008556/0001959173-26-008556-index.htm,LOW
 2026-12-03T19:06:56+00:00,FORM_144,AU,AngloGold Ashanti PLC,proposed sale $408K,407900,,https://www.sec.gov/Archives/edgar/data/2043715/000195917326008557/0001959173-26-008557-index.htm,LOW
+2026-12-03T20:06:41+00:00,FORM_144,PKOH,PARK OHIO HOLDINGS CORP,proposed sale $93K,93135,,https://www.sec.gov/Archives/edgar/data/1206684/000195917326008558/0001959173-26-008558-index.htm,LOW
+2026-12-03T20:06:41+00:00,FORM_144,CYCU,"Cycurion, Inc",proposed sale $85K,85419,,https://www.sec.gov/Archives/edgar/data/2151724/000165495426010340/0001654954-26-010340-index.htm,LOW
