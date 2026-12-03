@@ -9636,3 +9636,10 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T20:21:39+00:00,FORM_144,RGS,REGIS CORP,proposed sale $46K,45783,,https://www.sec.gov/Archives/edgar/data/1910507/000195917326008563/0001959173-26-008563-index.htm,LOW
 2026-12-03T20:21:39+00:00,FORM_144,CYCU,Cycurion,proposed sale $45K,45000,,https://www.sec.gov/Archives/edgar/data/2117202/000165495426010346/0001654954-26-010346-index.htm,LOW
 2026-12-03T20:21:40+00:00,FORM_144,LMND,"Lemonade, Inc.",proposed sale $46K,45674,,https://www.sec.gov/Archives/edgar/data/1816299/000195917326008562/0001959173-26-008562-index.htm,LOW
+2026-12-03T20:26:47+00:00,FORM_144,CON,"Concentra Group Holdings Parent, Inc.",proposed sale $395K,394718,,https://www.sec.gov/Archives/edgar/data/2029837/000195917326008566/0001959173-26-008566-index.htm,LOW
+2026-12-03T20:26:47+00:00,FORM_144,BETR,Better Home & Finance,proposed sale $5K,5254,,https://www.sec.gov/Archives/edgar/data/2111354/000196922326001244/0001969223-26-001244-index.htm,LOW
+2026-12-03T20:26:48+00:00,FORM_144,BETR,Better Home & Finance,proposed sale $25K,24609,,https://www.sec.gov/Archives/edgar/data/1989210/000196922326001242/0001969223-26-001242-index.htm,LOW
+2026-12-03T20:26:48+00:00,FORM_144,BETR,Better Home & Finance,proposed sale $29K,28589,,https://www.sec.gov/Archives/edgar/data/1835856/000196922326001243/0001969223-26-001243-index.htm,LOW
+2026-12-03T20:26:49+00:00,FORM_144,BETR,Better Home & Finance,proposed sale $25K,25190,,https://www.sec.gov/Archives/edgar/data/1835856/000196922326001241/0001969223-26-001241-index.htm,LOW
+2026-12-03T20:26:49+00:00,FORM_144,LMND,"Lemonade, Inc.",proposed sale $46K,46028,,https://www.sec.gov/Archives/edgar/data/2011118/000195917326008565/0001959173-26-008565-index.htm,LOW
+2026-12-03T20:26:49+00:00,FORM_144,LASR,"NLIGHT, INC.",proposed sale $403K,403308,,https://www.sec.gov/Archives/edgar/data/1738235/000195917326008564/0001959173-26-008564-index.htm,LOW
