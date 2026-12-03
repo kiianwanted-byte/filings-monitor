@@ -3582,3 +3582,4 @@ timestamp,chamber,member,ticker,asset,action,amount_low,amount_high,trade_date,f
 2026-12-02T17:41:36+00:00,House,William R. Keating,VRTX,Vertex Pharmaceuticals Incorporated,SELL,1001,15000,2026-11-06,2026-12-01,25,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf,ST
 2026-12-02T17:41:36+00:00,House,William R. Keating,,VMWARE LLC NOTE 4.7000% MAT,SELL,1001,15000,2026-11-06,2026-12-01,25,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf,CS
 2026-12-02T17:41:36+00:00,House,William R. Keating,,Wells Fargo & Co Ser W 5.24400%,SELL,15001,50000,2026-11-06,2026-12-01,25,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035340.pdf,CS
+2026-12-03T15:51:40+00:00,House,Debbie Dingell,KO,Coca-Cola Company,SELL,15001,50000,2026-11-23,2026-12-02,9,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035601.pdf,ST
