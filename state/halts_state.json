@@ -1,5 +1,7 @@
 {
 "last_ok": "2026-12-03T21:21:35+00:00",
 "items_in_feed": 165,
-"fail_count": 0
+"fail_count": 1,
+"last_error": "feed not parseable as XML",
+"error_at": "2026-12-03T21:26:46+00:00"
 }
