@@ -9647,3 +9647,9 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T20:46:56+00:00,INSIDER_BUY,,Hamilton Lane Credit Income Fund,HAMILTON LANE ADVISORS LLC $37.20M,37199999,226,https://www.sec.gov/Archives/edgar/data/2027232/000121390026126407/0001213900-26-126407-index.htm,LOW
 2026-12-03T20:46:56+00:00,INSIDER_BUY,,Hamilton Lane Private Secondary Fund,HAMILTON LANE ADVISORS LLC $14.50M,14503081,640,https://www.sec.gov/Archives/edgar/data/2041398/000121390026126405/0001213900-26-126405-index.htm,LOW
 2026-12-03T20:56:55+00:00,FORM_144,TLN,Talen Energy Corp,proposed sale $621K,621438,,https://www.sec.gov/Archives/edgar/data/2028528/000195917326008568/0001959173-26-008568-index.htm,LOW
+2026-12-03T21:01:50+00:00,INSIDER_BUY,NTRP,"NextTrip, Inc.",KERBY WILLIAM $1.03M,1029999,3,https://www.sec.gov/Archives/edgar/data/1447019/000149315226055246/0001493152-26-055246-index.htm,MEDIUM
+2026-12-03T21:01:54+00:00,INSIDER_BUY,,Fidelity Core Real Estate Fund,Korn Karen R. $250K,250036,2,https://www.sec.gov/Archives/edgar/data/2132751/000119312526486916/0001193125-26-486916-index.htm,LOW
+2026-12-03T21:01:54+00:00,INSIDER_CLUSTER,URSB,"URSB Bancorp, Inc.",Totten Kenneth R. $321K,321068,1,https://www.sec.gov/Archives/edgar/data/2114055/000143774926038812/0001437749-26-038812-index.htm,HIGH
+2026-12-03T21:01:57+00:00,FORM_144,HST,"HOST HOTELS & RESORTS, INC.",proposed sale $393K,393272,,https://www.sec.gov/Archives/edgar/data/1839944/000195004726011819/0001950047-26-011819-index.htm,LOW
+2026-12-03T21:01:57+00:00,FORM_144,ANET,"Arista Networks, Inc.",proposed sale $265.60M,265598576,,https://www.sec.gov/Archives/edgar/data/1605809/000195917326008569/0001959173-26-008569-index.htm,MEDIUM
+2026-12-03T21:01:58+00:00,FORM_144,AAON,AAON INC,proposed sale $533K,533000,,https://www.sec.gov/Archives/edgar/data/1999560/000196922326001245/0001969223-26-001245-index.htm,LOW
