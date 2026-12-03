@@ -9612,3 +9612,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T16:51:43+00:00,FORM_144,MDB,"MongoDB, Inc.",proposed sale $1.67M,1668233,,https://www.sec.gov/Archives/edgar/data/1441816/000195779926000216/0001957799-26-000216-index.htm,LOW
 2026-12-03T17:21:53+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $3.97M,3973764,,https://www.sec.gov/Archives/edgar/data/2126752/000212675226000033/0002126752-26-000033-index.htm,LOW
 2026-12-03T17:26:40+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $509K,509128,,https://www.sec.gov/Archives/edgar/data/2126751/000212675126000017/0002126751-26-000017-index.htm,LOW
+2026-12-03T17:31:35+00:00,FORM_144,COSO,"CoastalSouth Bancshares, Inc.",proposed sale $167K,166894,,https://www.sec.gov/Archives/edgar/data/2064783/000194984626000700/0001949846-26-000700-index.htm,LOW
+2026-12-03T17:31:36+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $3.99M,3990446,,https://www.sec.gov/Archives/edgar/data/2126744/000212674426000022/0002126744-26-000022-index.htm,LOW
