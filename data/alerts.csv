@@ -9770,3 +9770,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T22:21:47+00:00,FORM_144,IRON,"Disc Medicine, Inc.",proposed sale $4K,3939,,https://www.sec.gov/Archives/edgar/data/1816736/000162828026077162/0001628280-26-077162-index.htm,LOW
 2026-12-03T22:21:48+00:00,FORM_144,MSI,"MOTOROLA SOLUTIONS, INC.",proposed sale $16.91M,16914129,,https://www.sec.gov/Archives/edgar/data/1201232/000195004726011886/0001950047-26-011886-index.htm,LOW
 2026-12-03T22:21:48+00:00,FORM_144,BBNX,"BETA BIONICS, INC.",proposed sale $57K,56717,,https://www.sec.gov/Archives/edgar/data/2048497/000195004726011885/0001950047-26-011885-index.htm,LOW
+2026-12-03T22:26:47+00:00,FORM_144,IRON,"Disc Medicine, Inc.",proposed sale $90,89,,https://www.sec.gov/Archives/edgar/data/1816736/000162828026077167/0001628280-26-077167-index.htm,LOW
