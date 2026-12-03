@@ -9630,3 +9630,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T20:06:41+00:00,FORM_144,CYCU,"Cycurion, Inc",proposed sale $85K,85419,,https://www.sec.gov/Archives/edgar/data/2151724/000165495426010340/0001654954-26-010340-index.htm,LOW
 2026-12-03T20:11:59+00:00,INSIDER_BUY,NTZ,NATUZZI S P A,NATUZZI PASQUALE $20.20M,20196462,2,https://www.sec.gov/Archives/edgar/data/942985/000119312526486834/0001193125-26-486834-index.htm,HIGH
 2026-12-03T20:12:02+00:00,FORM_144,LASR,"NLIGHT, INC.",proposed sale $42K,42397,,https://www.sec.gov/Archives/edgar/data/1914730/000195917326008559/0001959173-26-008559-index.htm,LOW
+2026-12-03T20:16:35+00:00,FORM_144,CARL,"CARLSMED, INC.",proposed sale $17K,16695,,https://www.sec.gov/Archives/edgar/data/2147819/000195917326008561/0001959173-26-008561-index.htm,LOW
+2026-12-03T20:16:35+00:00,FORM_144,RBC,"RBC Bearings, Inc.",proposed sale $79K,79000,,https://www.sec.gov/Archives/edgar/data/1828128/000162828026077030/0001628280-26-077030-index.htm,LOW
+2026-12-03T20:16:36+00:00,FORM_144,LASR,"NLIGHT, INC.",proposed sale $173K,173341,,https://www.sec.gov/Archives/edgar/data/1914846/000195917326008560/0001959173-26-008560-index.htm,LOW
