@@ -1,1 +1,35 @@
-[]
+[
+{
+"key": "4|0001834202-26-000024",
+"form": "4",
+"accession": "0001834202-26-000024",
+"company": "HSKB Funds II, LLC",
+"cik": "0001834202",
+"link": "https://www.sec.gov/Archives/edgar/data/1834202/000183420226000024/0001834202-26-000024-index.htm",
+"filed": "2026-12-03",
+"actual_form": "4",
+"tries": 1
+},
+{
+"key": "144|0001193125-26-487004",
+"form": "144",
+"accession": "0001193125-26-487004",
+"company": "Hanrahan Jessie",
+"cik": "0001954826",
+"link": "https://www.sec.gov/Archives/edgar/data/1954826/000119312526487004/0001193125-26-487004-index.htm",
+"filed": "2026-12-03",
+"actual_form": "144",
+"tries": 1
+},
+{
+"key": "144|0001950047-26-011845",
+"form": "144",
+"accession": "0001950047-26-011845",
+"company": "Paul Matthew T.",
+"cik": "0001771626",
+"link": "https://www.sec.gov/Archives/edgar/data/1771626/000195004726011845/0001950047-26-011845-index.htm",
+"filed": "2026-12-03",
+"actual_form": "144",
+"tries": 1
+}
+]
