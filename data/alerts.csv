@@ -9772,3 +9772,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T22:21:48+00:00,FORM_144,BBNX,"BETA BIONICS, INC.",proposed sale $57K,56717,,https://www.sec.gov/Archives/edgar/data/2048497/000195004726011885/0001950047-26-011885-index.htm,LOW
 2026-12-03T22:26:47+00:00,FORM_144,IRON,"Disc Medicine, Inc.",proposed sale $90,89,,https://www.sec.gov/Archives/edgar/data/1816736/000162828026077167/0001628280-26-077167-index.htm,LOW
 2026-12-03T22:31:44+00:00,STAKE_13G,,Mink Brook Asset Management LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2052205/000143774926038856/0001437749-26-038856-index.htm,LOW
+2026-12-03T22:42:41+00:00,FORM_144,BFLY,"Butterfly Network, Inc.",proposed sale $1.56M,1556000,,https://www.sec.gov/Archives/edgar/data/1804176/000197415826000118/0001974158-26-000118-index.htm,LOW
