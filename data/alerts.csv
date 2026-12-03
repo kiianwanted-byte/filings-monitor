@@ -9778,3 +9778,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T22:56:49+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $12K,12074,,https://www.sec.gov/Archives/edgar/data/2126752/000212675226000034/0002126752-26-000034-index.htm,LOW
 2026-12-03T22:56:49+00:00,FORM_144,FRMI,Fermi Inc.,proposed sale $5.36M,5360000,,https://www.sec.gov/Archives/edgar/data/2071778/000195824426000773/0001958244-26-000773-index.htm,LOW
 2026-12-03T22:56:49+00:00,FORM_144,ANET,"Arista Networks, Inc.",proposed sale $60.34M,60345000,,https://www.sec.gov/Archives/edgar/data/1596532/000195824426000772/0001958244-26-000772-index.htm,MEDIUM
+2026-12-03T23:02:22+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $15K,15123,,https://www.sec.gov/Archives/edgar/data/2126751/000212675126000018/0002126751-26-000018-index.htm,LOW
+2026-12-03T23:02:22+00:00,FORM_144,GROY,Gold Royalty Corp.,proposed sale $42K,42442,,https://www.sec.gov/Archives/edgar/data/2103303/000149315226055296/0001493152-26-055296-index.htm,LOW
