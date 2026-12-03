@@ -9581,3 +9581,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-03T00:01:44+00:00,FORM_144,JOBY,"Joby Aviation, Inc.",proposed sale $153K,152804,,https://www.sec.gov/Archives/edgar/data/1895244/000181984826000541/0001819848-26-000541-index.htm,LOW
 2026-12-03T00:26:42+00:00,STAKE_13G,,Bath Joel Frederick,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2167963/000149315226055082/0001493152-26-055082-index.htm,LOW
 2026-12-03T01:21:39+00:00,FORM_144,RKLB,Rocket Lab Corp,proposed sale $37K,37408,,https://www.sec.gov/Archives/edgar/data/1819994/000200101126000162/0002001011-26-000162-index.htm,LOW
+2026-12-03T01:31:39+00:00,FORM_144,FLGT,"FULGENT GENETICS, INC.",proposed sale $41K,40849,,https://www.sec.gov/Archives/edgar/data/1684532/000119312526485688/0001193125-26-485688-index.htm,LOW
+2026-12-03T01:31:40+00:00,FORM_144,FLGT,"FULGENT GENETICS, INC.",proposed sale $52K,51909,,https://www.sec.gov/Archives/edgar/data/1819718/000119312526485687/0001193125-26-485687-index.htm,LOW
