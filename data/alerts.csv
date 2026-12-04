@@ -9826,3 +9826,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T14:51:50+00:00,STAKE_13G,,"Seven Knots, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2165694/000121390026126702/0001213900-26-126702-index.htm,LOW
 2026-12-04T15:01:43+00:00,FORM_144,CHKP,CHECK POINT SOFTWARE TECHNOLOGIES LTD,proposed sale $2.64M,2644200,,https://www.sec.gov/Archives/edgar/data/1978618/000197640826001015/0001976408-26-001015-index.htm,LOW
 2026-12-04T15:06:43+00:00,FORM_144,DCOM,"DIME COMMUNITY BANCSHARES, INC.",proposed sale $57K,56802,,https://www.sec.gov/Archives/edgar/data/1194348/000195004726011887/0001950047-26-011887-index.htm,LOW
+2026-12-04T15:11:40+00:00,FORM_144,NECB,"NorthEast Community Bancorp, Inc./MD/",proposed sale $152K,151830,,https://www.sec.gov/Archives/edgar/data/1847398/000195917326008578/0001959173-26-008578-index.htm,LOW
