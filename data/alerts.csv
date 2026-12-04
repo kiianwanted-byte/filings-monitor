@@ -9801,3 +9801,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T01:07:02+00:00,INSIDER_BUY,FBDT,"First Breach, Inc.",BASOLIS ELBERT G JR $2.00M,2000000,3,https://www.sec.gov/Archives/edgar/data/1892704/000121390026126592/0001213900-26-126592-index.htm,MEDIUM
 2026-12-04T01:16:35+00:00,FORM_144,RXT,"Rackspace Technology, Inc.",proposed sale $17K,17359,,https://www.sec.gov/Archives/edgar/data/1810019/000181001926000119/0001810019-26-000119-index.htm,LOW
 2026-12-04T01:23:30+00:00,FORM_144,RXT,"Rackspace Technology, Inc.",proposed sale $108K,107973,,https://www.sec.gov/Archives/edgar/data/1892103/000181001926000120/0001810019-26-000120-index.htm,LOW
+2026-12-04T01:26:53+00:00,FORM_144,RXT,"Rackspace Technology, Inc.",proposed sale $157K,157388,,https://www.sec.gov/Archives/edgar/data/1977413/000181001926000121/0001810019-26-000121-index.htm,LOW
