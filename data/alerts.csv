@@ -9824,3 +9824,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T14:51:50+00:00,FORM_144,SBUX,STARBUCKS CORP,proposed sale $245K,244788,,https://www.sec.gov/Archives/edgar/data/2018223/000195917326008577/0001959173-26-008577-index.htm,LOW
 2026-12-04T14:51:50+00:00,FORM_144,LASR,"NLIGHT, INC.",proposed sale $143K,142808,,https://www.sec.gov/Archives/edgar/data/1914846/000195917326008576/0001959173-26-008576-index.htm,LOW
 2026-12-04T14:51:50+00:00,STAKE_13G,,"Seven Knots, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2165694/000121390026126702/0001213900-26-126702-index.htm,LOW
+2026-12-04T15:01:43+00:00,FORM_144,CHKP,CHECK POINT SOFTWARE TECHNOLOGIES LTD,proposed sale $2.64M,2644200,,https://www.sec.gov/Archives/edgar/data/1978618/000197640826001015/0001976408-26-001015-index.htm,LOW
