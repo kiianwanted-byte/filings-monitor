@@ -9812,3 +9812,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T11:11:37+00:00,FORM_144,NYAX,Nayax Ltd.,proposed sale $99K,99333,,https://www.sec.gov/Archives/edgar/data/2081587/000197640826001009/0001976408-26-001009-index.htm,LOW
 2026-12-04T11:11:42+00:00,FORM_144,RDWR,RADWARE LTD,proposed sale $174K,174027,,https://www.sec.gov/Archives/edgar/data/2045516/000197640826001007/0001976408-26-001007-index.htm,LOW
 2026-12-04T11:11:42+00:00,FORM_144,ZIM,ZIM Integrated Shipping Services Ltd.,proposed sale $332K,332215,,https://www.sec.gov/Archives/edgar/data/2110975/000197640826001006/0001976408-26-001006-index.htm,LOW
+2026-12-04T11:16:36+00:00,FORM_144,RDWR,RADWARE LTD,proposed sale $288K,287919,,https://www.sec.gov/Archives/edgar/data/2029762/000197640826001008/0001976408-26-001008-index.htm,LOW
