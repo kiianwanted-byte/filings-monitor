@@ -3608,3 +3608,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-04T11:26:37+00:00,2026-12-02,BZUN,Baozun Inc.,Qiu Wenbin,"Director, Chief Executive Officer",13300,3.00,39834,0.8,0001104659-26-134546
 2026-12-04T13:36:32+00:00,2026-12-02,MOB,Mobilicom Ltd,Elkayam Oren,"Director, Chief Executive Officer",5000,1.38,6899,4.3,0001213900-26-126671
 2026-12-04T14:01:40+00:00,2026-12-03,UXIN,Uxin Ltd,Dai Kun,"Director, Chief Executive Officer",3100,0.85,2647,1.2,0001493152-26-055343
+2026-12-04T14:11:36+00:00,2026-12-02,AMCI,AMC Robotics Corp,Da Shengwei (Sean),"Director, CEO, 10% owner",10253,1.07,10980,5.6,0001094891-26-000330
