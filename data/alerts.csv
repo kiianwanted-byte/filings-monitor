@@ -9837,3 +9837,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T17:06:50+00:00,FORM_144,BAH,Booz Allen Hamilton Holding Corp,proposed sale $19K,19082,,https://www.sec.gov/Archives/edgar/data/2049705/000195917326008582/0001959173-26-008582-index.htm,LOW
 2026-12-04T17:11:53+00:00,FORM_144,PEBO,PEOPLES BANCORP INC,proposed sale $79K,78958,,https://www.sec.gov/Archives/edgar/data/1200250/000194984626000703/0001949846-26-000703-index.htm,LOW
 2026-12-04T17:21:42+00:00,FORM_144,MAT,MATTEL INC /DE/,proposed sale $634K,634486,,https://www.sec.gov/Archives/edgar/data/2148131/000195917326008583/0001959173-26-008583-index.htm,LOW
+2026-12-04T17:26:41+00:00,FORM_144,TENB,"Tenable Holdings, Inc.",proposed sale $100K,99999,,https://www.sec.gov/Archives/edgar/data/1660280/000195917326008584/0001959173-26-008584-index.htm,LOW
+2026-12-04T17:26:41+00:00,STAKE_13G,,"Quantum Space, Inc.","Quantum Space, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/2145371/000119312526488051/0001193125-26-488051-index.htm,LOW
