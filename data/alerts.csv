@@ -9802,3 +9802,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T01:16:35+00:00,FORM_144,RXT,"Rackspace Technology, Inc.",proposed sale $17K,17359,,https://www.sec.gov/Archives/edgar/data/1810019/000181001926000119/0001810019-26-000119-index.htm,LOW
 2026-12-04T01:23:30+00:00,FORM_144,RXT,"Rackspace Technology, Inc.",proposed sale $108K,107973,,https://www.sec.gov/Archives/edgar/data/1892103/000181001926000120/0001810019-26-000120-index.htm,LOW
 2026-12-04T01:26:53+00:00,FORM_144,RXT,"Rackspace Technology, Inc.",proposed sale $157K,157388,,https://www.sec.gov/Archives/edgar/data/1977413/000181001926000121/0001810019-26-000121-index.htm,LOW
+2026-12-04T01:31:37+00:00,STAKE_13D,,Dowd Kevin Francis,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2095401/000149315226055311/0001493152-26-055311-index.htm,LOW
+2026-12-04T01:31:37+00:00,STAKE_13D,,Taylor Richard David,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2100446/000149315226055310/0001493152-26-055310-index.htm,LOW
