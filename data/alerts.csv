@@ -9944,3 +9944,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T22:01:57+00:00,FORM_144,INFU,"INFUSYSTEM HOLDINGS, INC",proposed sale $166K,166356,,https://www.sec.gov/Archives/edgar/data/1998115/000162828026077500/0001628280-26-077500-index.htm,LOW
 2026-12-04T22:01:58+00:00,FORM_144,AJG,Arthur J. Gallagher & Co.,proposed sale $1.45M,1453850,,https://www.sec.gov/Archives/edgar/data/1222374/000195824426000774/0001958244-26-000774-index.htm,LOW
 2026-12-04T22:01:58+00:00,FORM_144,TMO,THERMO FISHER SCIENTIFIC INC.,proposed sale $7.02M,7016115,,https://www.sec.gov/Archives/edgar/data/1216055/000195917326008612/0001959173-26-008612-index.htm,LOW
+2026-12-04T22:06:35+00:00,FORM_144,PCOR,"Procore Technologies, Inc.",proposed sale $6.54M,6538169,,https://www.sec.gov/Archives/edgar/data/1611052/000195824426000775/0001958244-26-000775-index.htm,LOW
