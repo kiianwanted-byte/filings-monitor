@@ -9849,3 +9849,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T18:46:44+00:00,FORM_144,PBF,PBF Energy Inc.,proposed sale $881K,881218,,https://www.sec.gov/Archives/edgar/data/2014155/000195917326008590/0001959173-26-008590-index.htm,LOW
 2026-12-04T18:46:44+00:00,FORM_144,AVA,AVISTA CORP,proposed sale $674K,674198,,https://www.sec.gov/Archives/edgar/data/1174957/000195779926000218/0001957799-26-000218-index.htm,LOW
 2026-12-04T18:51:34+00:00,FORM_144,SSTK,"Shutterstock, Inc.",proposed sale $174K,174354,,https://www.sec.gov/Archives/edgar/data/2043233/000195917326008591/0001959173-26-008591-index.htm,LOW
+2026-12-04T18:57:00+00:00,FORM_144,ATI,ATI INC,proposed sale $1.92M,1923885,,https://www.sec.gov/Archives/edgar/data/1732898/000195917326008592/0001959173-26-008592-index.htm,LOW
