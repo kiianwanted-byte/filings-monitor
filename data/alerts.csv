@@ -9928,3 +9928,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T21:36:56+00:00,FORM_144,DFTX,"DEFINIUM THERAPEUTICS, INC.",proposed sale $180K,180233,,https://www.sec.gov/Archives/edgar/data/1813814/000195004726011927/0001950047-26-011927-index.htm,LOW
 2026-12-04T21:36:56+00:00,FORM_144,WDC,WESTERN DIGITAL CORPORATION,proposed sale $135K,135146,,https://www.sec.gov/Archives/edgar/data/2057088/000195004726011926/0001950047-26-011926-index.htm,LOW
 2026-12-04T21:36:57+00:00,FORM_144,OSW,ONESPAWORLD HOLDINGS Ltd,proposed sale $2.29M,2292969,,https://www.sec.gov/Archives/edgar/data/1758488/000197248126000314/0001972481-26-000314-index.htm,LOW
+2026-12-04T21:40:02+00:00,FORM_144,CBLL,"Ceribell, Inc.",proposed sale $156K,156474,,https://www.sec.gov/Archives/edgar/data/2036112/000195917326008609/0001959173-26-008609-index.htm,LOW
+2026-12-04T21:40:02+00:00,FORM_144,BFLY,"Butterfly Network, Inc.",proposed sale $1.16M,1160000,,https://www.sec.gov/Archives/edgar/data/1804176/000197415826000119/0001974158-26-000119-index.htm,LOW
+2026-12-04T21:40:03+00:00,FORM_144,OSW,ONESPAWORLD HOLDINGS Ltd,proposed sale $2.03M,2030915,,https://www.sec.gov/Archives/edgar/data/1758488/000197248126000315/0001972481-26-000315-index.htm,LOW
