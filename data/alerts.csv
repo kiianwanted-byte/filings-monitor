@@ -9955,3 +9955,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T22:26:43+00:00,FORM_144,FWRG,"FIRST WATCH RESTAURANT GROUP, INC.",proposed sale $340K,340000,,https://www.sec.gov/Archives/edgar/data/1789940/000195004726011936/0001950047-26-011936-index.htm,LOW
 2026-12-04T23:11:39+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $56K,56347,,https://www.sec.gov/Archives/edgar/data/2137243/000213724326000004/0002137243-26-000004-index.htm,LOW
 2026-12-04T23:16:31+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $3.69M,3691979,,https://www.sec.gov/Archives/edgar/data/2135135/000213513526000019/0002135135-26-000019-index.htm,LOW
+2026-12-04T23:21:50+00:00,INSIDER_BUY,SFUNY,Fang Holdings Ltd,Mo Tianquan $2.83M,2834102,2,https://www.sec.gov/Archives/edgar/data/1513214/000110465926134888/0001104659-26-134888-index.htm,MEDIUM
+2026-12-04T23:21:52+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $2K,1942,,https://www.sec.gov/Archives/edgar/data/2126751/000212675126000019/0002126751-26-000019-index.htm,LOW
+2026-12-04T23:21:53+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $13K,13117,,https://www.sec.gov/Archives/edgar/data/2126752/000212675226000035/0002126752-26-000035-index.htm,LOW
