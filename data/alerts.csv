@@ -9933,3 +9933,8 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T21:40:03+00:00,FORM_144,OSW,ONESPAWORLD HOLDINGS Ltd,proposed sale $2.03M,2030915,,https://www.sec.gov/Archives/edgar/data/1758488/000197248126000315/0001972481-26-000315-index.htm,LOW
 2026-12-04T21:41:47+00:00,INSIDER_CLUSTER,XRN,Chiron Real Estate Inc.,Fitzgerald Charles $1.30M,1304440,2,https://www.sec.gov/Archives/edgar/data/1533615/000162828026077486/0001628280-26-077486-index.htm,HIGH
 2026-12-04T21:41:50+00:00,FORM_144,PEGA,PEGASYSTEMS INC.,proposed sale $205K,204571,,https://www.sec.gov/Archives/edgar/data/1480560/000195004726011929/0001950047-26-011929-index.htm,LOW
+2026-12-04T21:46:53+00:00,FORM_144,CBLL,"Ceribell, Inc.",proposed sale $501K,500599,,https://www.sec.gov/Archives/edgar/data/2035784/000195917326008610/0001959173-26-008610-index.htm,LOW
+2026-12-04T21:46:53+00:00,FORM_144,ATR,"APTARGROUP, INC.",proposed sale $153K,152773,,https://www.sec.gov/Archives/edgar/data/1758130/000195004726011932/0001950047-26-011932-index.htm,LOW
+2026-12-04T21:46:54+00:00,FORM_144,PI,"IMPINJ, INC.",proposed sale $3.63M,3625578,,https://www.sec.gov/Archives/edgar/data/1677721/000195004726011931/0001950047-26-011931-index.htm,LOW
+2026-12-04T21:46:54+00:00,FORM_144,FIX,COMFORT SYSTEMS USA INC,proposed sale $1.19M,1185881,,https://www.sec.gov/Archives/edgar/data/1527678/000100027526000139/0001000275-26-000139-index.htm,LOW
+2026-12-04T21:46:55+00:00,FORM_144,LNSR,"LENSAR, INC.",proposed sale $39K,38988,,https://www.sec.gov/Archives/edgar/data/1744662/000195004726011930/0001950047-26-011930-index.htm,LOW
