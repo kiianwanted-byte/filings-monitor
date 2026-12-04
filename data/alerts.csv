@@ -9851,3 +9851,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T18:51:34+00:00,FORM_144,SSTK,"Shutterstock, Inc.",proposed sale $174K,174354,,https://www.sec.gov/Archives/edgar/data/2043233/000195917326008591/0001959173-26-008591-index.htm,LOW
 2026-12-04T18:57:00+00:00,FORM_144,ATI,ATI INC,proposed sale $1.92M,1923885,,https://www.sec.gov/Archives/edgar/data/1732898/000195917326008592/0001959173-26-008592-index.htm,LOW
 2026-12-04T19:01:45+00:00,FORM_144,FLYW,Flywire Corp,proposed sale $272K,272492,,https://www.sec.gov/Archives/edgar/data/2116833/000195917326008593/0001959173-26-008593-index.htm,LOW
+2026-12-04T19:06:44+00:00,FORM_144,LASR,"NLIGHT, INC.",proposed sale $619K,618784,,https://www.sec.gov/Archives/edgar/data/1738235/000195917326008594/0001959173-26-008594-index.htm,LOW
