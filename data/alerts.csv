@@ -9828,3 +9828,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T15:06:43+00:00,FORM_144,DCOM,"DIME COMMUNITY BANCSHARES, INC.",proposed sale $57K,56802,,https://www.sec.gov/Archives/edgar/data/1194348/000195004726011887/0001950047-26-011887-index.htm,LOW
 2026-12-04T15:11:40+00:00,FORM_144,NECB,"NorthEast Community Bancorp, Inc./MD/",proposed sale $152K,151830,,https://www.sec.gov/Archives/edgar/data/1847398/000195917326008578/0001959173-26-008578-index.htm,LOW
 2026-12-04T15:16:41+00:00,FORM_144,FIVE,"FIVE BELOW, INC",proposed sale $1.28M,1283820,,https://www.sec.gov/Archives/edgar/data/1238533/000194984626000701/0001949846-26-000701-index.htm,LOW
+2026-12-04T15:26:46+00:00,FORM_144,PRVA,"Privia Health Group, Inc.",proposed sale $583K,583416,,https://www.sec.gov/Archives/edgar/data/1858396/000195917326008579/0001959173-26-008579-index.htm,LOW
