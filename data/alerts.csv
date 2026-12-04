@@ -9858,3 +9858,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T19:26:34+00:00,FORM_144,SJM,J M SMUCKER Co,proposed sale $8.29M,8293568,,https://www.sec.gov/Archives/edgar/data/1251544/000195917326008596/0001959173-26-008596-index.htm,LOW
 2026-12-04T20:01:40+00:00,FORM_144,JBLU,JETBLUE AIRWAYS CORP,proposed sale $222K,222119,,https://www.sec.gov/Archives/edgar/data/2010502/000195917326008597/0001959173-26-008597-index.htm,LOW
 2026-12-04T20:16:46+00:00,FORM_144,GFL,GFL Environmental Inc.,proposed sale $2.00M,1999100,,https://www.sec.gov/Archives/edgar/data/2055573/000205557326000001/0002055573-26-000001-index.htm,LOW
+2026-12-04T20:21:35+00:00,FORM_144,OKLO,Oklo Inc.,proposed sale $12K,12241,,https://www.sec.gov/Archives/edgar/data/2146790/000195917326008598/0001959173-26-008598-index.htm,LOW
