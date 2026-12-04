@@ -9938,3 +9938,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T21:46:54+00:00,FORM_144,PI,"IMPINJ, INC.",proposed sale $3.63M,3625578,,https://www.sec.gov/Archives/edgar/data/1677721/000195004726011931/0001950047-26-011931-index.htm,LOW
 2026-12-04T21:46:54+00:00,FORM_144,FIX,COMFORT SYSTEMS USA INC,proposed sale $1.19M,1185881,,https://www.sec.gov/Archives/edgar/data/1527678/000100027526000139/0001000275-26-000139-index.htm,LOW
 2026-12-04T21:46:55+00:00,FORM_144,LNSR,"LENSAR, INC.",proposed sale $39K,38988,,https://www.sec.gov/Archives/edgar/data/1744662/000195004726011930/0001950047-26-011930-index.htm,LOW
+2026-12-04T21:56:43+00:00,FORM_144,GEN,GEN DIGITAL INC.,proposed sale $7.95M,7950095,,https://www.sec.gov/Archives/edgar/data/1911039/000195004726011933/0001950047-26-011933-index.htm,LOW
+2026-12-04T21:56:43+00:00,FORM_144,TOST,"Toast, Inc.",proposed sale $2.42M,2422649,,https://www.sec.gov/Archives/edgar/data/2004790/000195917326008611/0001959173-26-008611-index.htm,LOW
