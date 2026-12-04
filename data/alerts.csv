@@ -9843,3 +9843,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T17:51:44+00:00,FORM_144,SJM,J M SMUCKER Co,proposed sale $5.20M,5201441,,https://www.sec.gov/Archives/edgar/data/1463366/000195917326008586/0001959173-26-008586-index.htm,LOW
 2026-12-04T18:01:37+00:00,FORM_144,PHIN,PHINIA INC.,proposed sale $509K,508557,,https://www.sec.gov/Archives/edgar/data/1982810/000195917326008587/0001959173-26-008587-index.htm,LOW
 2026-12-04T18:16:50+00:00,STAKE_13D,,Carilli Robert,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2100066/000149315226055367/0001493152-26-055367-index.htm,LOW
+2026-12-04T18:26:46+00:00,FORM_144,APD,"Air Products & Chemicals, Inc.",proposed sale $763K,762918,,https://www.sec.gov/Archives/edgar/data/1876281/000195917326008589/0001959173-26-008589-index.htm,LOW
+2026-12-04T18:26:47+00:00,FORM_144,AVNT,AVIENT CORP,proposed sale $1.02M,1015529,,https://www.sec.gov/Archives/edgar/data/1614139/000195917326008588/0001959173-26-008588-index.htm,LOW
