@@ -9931,3 +9931,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T21:40:02+00:00,FORM_144,CBLL,"Ceribell, Inc.",proposed sale $156K,156474,,https://www.sec.gov/Archives/edgar/data/2036112/000195917326008609/0001959173-26-008609-index.htm,LOW
 2026-12-04T21:40:02+00:00,FORM_144,BFLY,"Butterfly Network, Inc.",proposed sale $1.16M,1160000,,https://www.sec.gov/Archives/edgar/data/1804176/000197415826000119/0001974158-26-000119-index.htm,LOW
 2026-12-04T21:40:03+00:00,FORM_144,OSW,ONESPAWORLD HOLDINGS Ltd,proposed sale $2.03M,2030915,,https://www.sec.gov/Archives/edgar/data/1758488/000197248126000315/0001972481-26-000315-index.htm,LOW
+2026-12-04T21:41:47+00:00,INSIDER_CLUSTER,XRN,Chiron Real Estate Inc.,Fitzgerald Charles $1.30M,1304440,2,https://www.sec.gov/Archives/edgar/data/1533615/000162828026077486/0001628280-26-077486-index.htm,HIGH
+2026-12-04T21:41:50+00:00,FORM_144,PEGA,PEGASYSTEMS INC.,proposed sale $205K,204571,,https://www.sec.gov/Archives/edgar/data/1480560/000195004726011929/0001950047-26-011929-index.htm,LOW
