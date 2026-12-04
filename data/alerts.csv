@@ -9961,3 +9961,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T23:26:38+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $96,95,,https://www.sec.gov/Archives/edgar/data/2126748/000212674826000019/0002126748-26-000019-index.htm,LOW
 2026-12-04T23:31:48+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $13K,12517,,https://www.sec.gov/Archives/edgar/data/2126744/000212674426000024/0002126744-26-000024-index.htm,LOW
 2026-12-04T23:36:35+00:00,FORM_144,DNLI,Denali Therapeutics Inc.,proposed sale $156K,155603,,https://www.sec.gov/Archives/edgar/data/2124755/000212475526000015/0002124755-26-000015-index.htm,LOW
+2026-12-04T23:46:44+00:00,STAKE_13D,,WINDWARD BIO GROUP AG,WINDWARD BIO GROUP AG (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2145089/000185687926000004/0001856879-26-000004-index.htm,LOW
