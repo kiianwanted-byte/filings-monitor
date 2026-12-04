@@ -9820,3 +9820,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T13:31:51+00:00,STAKE_13G,,DSC Holdings Ltd.,DSC Holdings Ltd. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1966041/000094562126001500/0000945621-26-001500-index.htm,LOW
 2026-12-04T13:31:51+00:00,STAKE_13G,,Zacks Trust,Zacks Trust (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1760588/000009223026000131/0000092230-26-000131-index.htm,LOW
 2026-12-04T13:36:33+00:00,FORM_144,CING,Cingulate Inc.,proposed sale $746K,746252,,https://www.sec.gov/Archives/edgar/data/2158024/000215802426000002/0002158024-26-000002-index.htm,LOW
+2026-12-04T14:31:42+00:00,FORM_144,ETON,"Eton Pharmaceuticals, Inc.",proposed sale $6.65M,6651996,,https://www.sec.gov/Archives/edgar/data/2149737/000197407826000435/0001974078-26-000435-index.htm,LOW
