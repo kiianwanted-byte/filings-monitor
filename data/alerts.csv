@@ -9834,3 +9834,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T15:41:46+00:00,FORM_144,SAIC,Science Applications International Corp,proposed sale $612K,612000,,https://www.sec.gov/Archives/edgar/data/1585983/000195917326008581/0001959173-26-008581-index.htm,LOW
 2026-12-04T15:46:46+00:00,STAKE_13G,,Federated Hermes ETF Trust,Federated Hermes ETF Trust (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1849998/000081097226000054/0000810972-26-000054-index.htm,LOW
 2026-12-04T16:21:46+00:00,FORM_144,STGW,Stagwell Inc,proposed sale $5.70M,5700000,,https://www.sec.gov/Archives/edgar/data/1771735/000194984626000702/0001949846-26-000702-index.htm,LOW
+2026-12-04T17:06:50+00:00,FORM_144,BAH,Booz Allen Hamilton Holding Corp,proposed sale $19K,19082,,https://www.sec.gov/Archives/edgar/data/2049705/000195917326008582/0001959173-26-008582-index.htm,LOW
