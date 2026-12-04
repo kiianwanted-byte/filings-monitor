@@ -9947,3 +9947,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T22:06:35+00:00,FORM_144,PCOR,"Procore Technologies, Inc.",proposed sale $6.54M,6538169,,https://www.sec.gov/Archives/edgar/data/1611052/000195824426000775/0001958244-26-000775-index.htm,LOW
 2026-12-04T22:11:40+00:00,FORM_144,RBRK,"RUBRIK, INC.",proposed sale $545K,544789,,https://www.sec.gov/Archives/edgar/data/1943896/000162828026077507/0001628280-26-077507-index.htm,LOW
 2026-12-04T22:11:40+00:00,FORM_144,RBRK,"RUBRIK, INC.",proposed sale $261K,261364,,https://www.sec.gov/Archives/edgar/data/1943896/000162828026077506/0001628280-26-077506-index.htm,LOW
+2026-12-04T22:16:50+00:00,FORM_144,SLGL,Sol-Gel Technologies Ltd.,proposed sale $282K,282390,,https://www.sec.gov/Archives/edgar/data/2114582/000117891326005535/0001178913-26-005535-index.htm,LOW
+2026-12-04T22:16:51+00:00,FORM_144,AMH,AMERICAN HOMES 4 RENT,proposed sale $84K,83562,,https://www.sec.gov/Archives/edgar/data/1699226/000195004726011935/0001950047-26-011935-index.htm,LOW
+2026-12-04T22:16:51+00:00,FORM_144,WMS,"ADVANCED DRAINAGE SYSTEMS, INC.",proposed sale $1.14M,1139690,,https://www.sec.gov/Archives/edgar/data/1716232/000195004726011934/0001950047-26-011934-index.htm,LOW
