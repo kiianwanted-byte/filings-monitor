@@ -9872,3 +9872,13 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T21:06:52+00:00,FORM_144,KNSA,"Kiniksa Pharmaceuticals International, plc",proposed sale $1.24M,1239592,,https://www.sec.gov/Archives/edgar/data/1730430/000192109426001288/0001921094-26-001288-index.htm,LOW
 2026-12-04T21:06:53+00:00,FORM_144,BIIB,BIOGEN INC.,proposed sale $447K,446600,,https://www.sec.gov/Archives/edgar/data/1973607/000195917326008602/0001959173-26-008602-index.htm,LOW
 2026-12-04T21:06:53+00:00,STAKE_13G,,"JANE STREET GROUP, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1595888/000159588826000175/0001595888-26-000175-index.htm,LOW
+2026-12-04T21:11:58+00:00,FORM_144,HNGE,"Hinge Health, Inc.",proposed sale $14.18M,14179797,,https://www.sec.gov/Archives/edgar/data/1748910/000162828026077439/0001628280-26-077439-index.htm,LOW
+2026-12-04T21:11:59+00:00,FORM_144,HNGE,"Hinge Health, Inc.",proposed sale $15.11M,15105203,,https://www.sec.gov/Archives/edgar/data/1768640/000162828026077434/0001628280-26-077434-index.htm,LOW
+2026-12-04T21:11:59+00:00,FORM_144,BBIO,"BRIDGEBIO PHARMA, INC.",proposed sale $3.66M,3655606,,https://www.sec.gov/Archives/edgar/data/1743881/000195004726011892/0001950047-26-011892-index.htm,LOW
+2026-12-04T21:12:00+00:00,FORM_144,SHOP,Shopify Inc.,proposed sale $5.20M,5202600,,https://www.sec.gov/Archives/edgar/data/1666546/000159480526000078/0001594805-26-000078-index.htm,LOW
+2026-12-04T21:12:00+00:00,FORM_144,ACEL,"Accel Entertainment, Inc.",proposed sale $1.25M,1250000,,https://www.sec.gov/Archives/edgar/data/1794156/000196858226001225/0001968582-26-001225-index.htm,LOW
+2026-12-04T21:12:01+00:00,FORM_144,ALKS,Alkermes plc.,proposed sale $2.22M,2215181,,https://www.sec.gov/Archives/edgar/data/1675905/000196430626000538/0001964306-26-000538-index.htm,LOW
+2026-12-04T21:12:01+00:00,FORM_144,TWLO,TWILIO INC,proposed sale $1.83M,1829439,,https://www.sec.gov/Archives/edgar/data/1965469/000192109426001291/0001921094-26-001291-index.htm,LOW
+2026-12-04T21:12:02+00:00,FORM_144,BETA,"BETA Technologies, Inc.",proposed sale $280K,279707,,https://www.sec.gov/Archives/edgar/data/2090083/000195917326008603/0001959173-26-008603-index.htm,LOW
+2026-12-04T21:12:02+00:00,FORM_144,PMT,PennyMac Mortgage Investment Trust,proposed sale $285K,284684,,https://www.sec.gov/Archives/edgar/data/1544302/000196430626000537/0001964306-26-000537-index.htm,LOW
+2026-12-04T21:12:03+00:00,FORM_144,BFAM,BRIGHT HORIZONS FAMILY SOLUTIONS INC.,proposed sale $424K,423768,,https://www.sec.gov/Archives/edgar/data/1437578/000195004726011891/0001950047-26-011891-index.htm,LOW
