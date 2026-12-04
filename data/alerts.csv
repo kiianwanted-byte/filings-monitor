@@ -9817,3 +9817,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T12:01:42+00:00,FORM_144,BZ,Kanzhun Limited,proposed sale $356K,356000,,https://www.sec.gov/Archives/edgar/data/1994255/000110465926134571/0001104659-26-134571-index.htm,LOW
 2026-12-04T12:06:32+00:00,FORM_144,BZ,Kanzhun Limited,proposed sale $64K,64307,,https://www.sec.gov/Archives/edgar/data/2116220/000110465926134575/0001104659-26-134575-index.htm,LOW
 2026-12-04T12:51:37+00:00,FORM_144,VTRS,Viatris Inc,proposed sale $889K,889200,,https://www.sec.gov/Archives/edgar/data/1792044/000162828026077333/0001628280-26-077333-index.htm,LOW
+2026-12-04T13:31:51+00:00,STAKE_13G,,DSC Holdings Ltd.,DSC Holdings Ltd. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1966041/000094562126001500/0000945621-26-001500-index.htm,LOW
+2026-12-04T13:31:51+00:00,STAKE_13G,,Zacks Trust,Zacks Trust (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1760588/000009223026000131/0000092230-26-000131-index.htm,LOW
