@@ -9809,3 +9809,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T02:31:51+00:00,FORM_144,XENE,Xenon Pharmaceuticals Inc.,proposed sale $32K,32475,,https://www.sec.gov/Archives/edgar/data/1633639/000119312526487544/0001193125-26-487544-index.htm,LOW
 2026-12-04T02:31:52+00:00,FORM_144,XENE,Xenon Pharmaceuticals Inc.,proposed sale $219K,219054,,https://www.sec.gov/Archives/edgar/data/1880129/000119312526487543/0001193125-26-487543-index.htm,LOW
 2026-12-04T11:06:41+00:00,STAKE_13G,,"Kayne Anderson BDC, Inc.","Kayne Anderson BDC, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/1747172/000114036126046915/0001140361-26-046915-index.htm,LOW
+2026-12-04T11:11:37+00:00,FORM_144,NYAX,Nayax Ltd.,proposed sale $99K,99333,,https://www.sec.gov/Archives/edgar/data/2081587/000197640826001009/0001976408-26-001009-index.htm,LOW
+2026-12-04T11:11:42+00:00,FORM_144,RDWR,RADWARE LTD,proposed sale $174K,174027,,https://www.sec.gov/Archives/edgar/data/2045516/000197640826001007/0001976408-26-001007-index.htm,LOW
+2026-12-04T11:11:42+00:00,FORM_144,ZIM,ZIM Integrated Shipping Services Ltd.,proposed sale $332K,332215,,https://www.sec.gov/Archives/edgar/data/2110975/000197640826001006/0001976408-26-001006-index.htm,LOW
