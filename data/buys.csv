@@ -3651,3 +3651,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-04T22:21:40+00:00,2026-12-02,PLBY,"Playboy, Inc.",Docler Holding S.a r.l.,"Director, 10% owner",1233000,1.30,1604338,5.4,0001012975-26-001142
 2026-12-04T22:26:41+00:00,2026-12-03,LOMA,Loma Negra Compania Industrial Argentina Sociedad Anonima,Mindlin Marcos Marcelo,Director,345,90892.23,31441166,0.1,0002022936-26-000021
 2026-12-04T22:46:46+00:00,2026-12-04,VTIX,Virtuix Holdings Inc.,Goetgeluk Jan Roger,"Director, Chief Executive Officer",15000,0.42,6355,0.4,0001213900-26-126979
+2026-12-04T22:51:49+00:00,2026-12-02,EP,EMPIRE PETROLEUM CORP,"Energy Evolution Master Fund, Ltd.",10% owner,18675,3.19,59516,0.2,0001072613-26-000947
