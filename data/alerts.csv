@@ -9816,3 +9816,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T12:01:42+00:00,FORM_144,BZ,Kanzhun Limited,proposed sale $328K,327520,,https://www.sec.gov/Archives/edgar/data/2001887/000110465926134574/0001104659-26-134574-index.htm,LOW
 2026-12-04T12:01:42+00:00,FORM_144,BZ,Kanzhun Limited,proposed sale $356K,356000,,https://www.sec.gov/Archives/edgar/data/1994255/000110465926134571/0001104659-26-134571-index.htm,LOW
 2026-12-04T12:06:32+00:00,FORM_144,BZ,Kanzhun Limited,proposed sale $64K,64307,,https://www.sec.gov/Archives/edgar/data/2116220/000110465926134575/0001104659-26-134575-index.htm,LOW
+2026-12-04T12:51:37+00:00,FORM_144,VTRS,Viatris Inc,proposed sale $889K,889200,,https://www.sec.gov/Archives/edgar/data/1792044/000162828026077333/0001628280-26-077333-index.htm,LOW
