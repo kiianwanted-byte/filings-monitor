@@ -9846,3 +9846,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T18:26:46+00:00,FORM_144,APD,"Air Products & Chemicals, Inc.",proposed sale $763K,762918,,https://www.sec.gov/Archives/edgar/data/1876281/000195917326008589/0001959173-26-008589-index.htm,LOW
 2026-12-04T18:26:47+00:00,FORM_144,AVNT,AVIENT CORP,proposed sale $1.02M,1015529,,https://www.sec.gov/Archives/edgar/data/1614139/000195917326008588/0001959173-26-008588-index.htm,LOW
 2026-12-04T18:36:40+00:00,FORM_144,AMP,AMERIPRISE FINANCIAL INC,proposed sale $251K,251167,,https://www.sec.gov/Archives/edgar/data/1340573/000195779926000217/0001957799-26-000217-index.htm,LOW
+2026-12-04T18:46:44+00:00,FORM_144,PBF,PBF Energy Inc.,proposed sale $881K,881218,,https://www.sec.gov/Archives/edgar/data/2014155/000195917326008590/0001959173-26-008590-index.htm,LOW
+2026-12-04T18:46:44+00:00,FORM_144,AVA,AVISTA CORP,proposed sale $674K,674198,,https://www.sec.gov/Archives/edgar/data/1174957/000195779926000218/0001957799-26-000218-index.htm,LOW
