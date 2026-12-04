@@ -9798,3 +9798,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T00:01:48+00:00,FORM_144,SLS,"SELLAS Life Sciences Group, Inc.",proposed sale $333K,333000,,https://www.sec.gov/Archives/edgar/data/1390478/000110465926134460/0001104659-26-134460-index.htm,LOW
 2026-12-04T00:21:44+00:00,FORM_144,PTRN,PATTERN GROUP INC.,proposed sale $116.55M,116550000,,https://www.sec.gov/Archives/edgar/data/2087149/000119312526487407/0001193125-26-487407-index.htm,MEDIUM
 2026-12-04T00:21:45+00:00,FORM_144,WEX,WEX Inc.,proposed sale $20.52M,20515029,,https://www.sec.gov/Archives/edgar/data/1786767/000092189526003303/0000921895-26-003303-index.htm,LOW
+2026-12-04T01:07:02+00:00,INSIDER_BUY,FBDT,"First Breach, Inc.",BASOLIS ELBERT G JR $2.00M,2000000,3,https://www.sec.gov/Archives/edgar/data/1892704/000121390026126592/0001213900-26-126592-index.htm,MEDIUM
