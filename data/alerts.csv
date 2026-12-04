@@ -9805,3 +9805,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T01:31:37+00:00,STAKE_13D,,Dowd Kevin Francis,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2095401/000149315226055311/0001493152-26-055311-index.htm,LOW
 2026-12-04T01:31:37+00:00,STAKE_13D,,Taylor Richard David,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2100446/000149315226055310/0001493152-26-055310-index.htm,LOW
 2026-12-04T02:21:54+00:00,INSIDER_CLUSTER,JBS,JBS N.V.,Batista Joesley Mendonca $4.75M,4746105,2,https://www.sec.gov/Archives/edgar/data/1791942/000121390026126612/0001213900-26-126612-index.htm,HIGH
+2026-12-04T02:26:33+00:00,FORM_144,XENE,Xenon Pharmaceuticals Inc.,proposed sale $214K,213883,,https://www.sec.gov/Archives/edgar/data/1692506/000119312526487542/0001193125-26-487542-index.htm,LOW
