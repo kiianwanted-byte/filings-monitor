@@ -9950,3 +9950,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T22:16:50+00:00,FORM_144,SLGL,Sol-Gel Technologies Ltd.,proposed sale $282K,282390,,https://www.sec.gov/Archives/edgar/data/2114582/000117891326005535/0001178913-26-005535-index.htm,LOW
 2026-12-04T22:16:51+00:00,FORM_144,AMH,AMERICAN HOMES 4 RENT,proposed sale $84K,83562,,https://www.sec.gov/Archives/edgar/data/1699226/000195004726011935/0001950047-26-011935-index.htm,LOW
 2026-12-04T22:16:51+00:00,FORM_144,WMS,"ADVANCED DRAINAGE SYSTEMS, INC.",proposed sale $1.14M,1139690,,https://www.sec.gov/Archives/edgar/data/1716232/000195004726011934/0001950047-26-011934-index.htm,LOW
+2026-12-04T22:26:41+00:00,INSIDER_BUY,LOMA,Loma Negra Compania Industrial Argentina Sociedad Anonima,Mindlin Marcos Marcelo $31.44M,31441166,1,https://www.sec.gov/Archives/edgar/data/2022936/000202293626000021/0002022936-26-000021-index.htm,HIGH
+2026-12-04T22:26:43+00:00,FORM_144,IBTA,"IBOTTA, INC.",proposed sale $3.65M,3653613,,https://www.sec.gov/Archives/edgar/data/1875168/000195824426000776/0001958244-26-000776-index.htm,LOW
+2026-12-04T22:26:43+00:00,FORM_144,FWRG,"FIRST WATCH RESTAURANT GROUP, INC.",proposed sale $340K,340000,,https://www.sec.gov/Archives/edgar/data/1789940/000195004726011936/0001950047-26-011936-index.htm,LOW
