@@ -9864,3 +9864,11 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T20:46:37+00:00,FORM_144,NXST,"NEXSTAR MEDIA GROUP, INC.",proposed sale $59K,59422,,https://www.sec.gov/Archives/edgar/data/2089706/000195917326008600/0001959173-26-008600-index.htm,LOW
 2026-12-04T20:51:33+00:00,FORM_144,PESI,PERMA FIX ENVIRONMENTAL SERVICES INC,proposed sale $253K,252800,,https://www.sec.gov/Archives/edgar/data/1819004/000195917326008601/0001959173-26-008601-index.htm,LOW
 2026-12-04T21:01:37+00:00,FORM_144,AIT,APPLIED INDUSTRIAL TECHNOLOGIES INC,proposed sale $274K,273606,,https://www.sec.gov/Archives/edgar/data/1295366/000192109426001287/0001921094-26-001287-index.htm,LOW
+2026-12-04T21:06:50+00:00,FORM_144,IT,"GARTNER, INC.",proposed sale $481K,480537,,https://www.sec.gov/Archives/edgar/data/1610073/000195004726011890/0001950047-26-011890-index.htm,LOW
+2026-12-04T21:06:51+00:00,FORM_144,HAPN,"Happen, Inc.",proposed sale $60K,59682,,https://www.sec.gov/Archives/edgar/data/1644258/000192109426001290/0001921094-26-001290-index.htm,LOW
+2026-12-04T21:06:51+00:00,FORM_144,HAWK,"HAWKEYE 360, INC.",proposed sale $401K,400826,,https://www.sec.gov/Archives/edgar/data/1750704/000195004726011889/0001950047-26-011889-index.htm,LOW
+2026-12-04T21:06:51+00:00,FORM_144,WAB,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORPORATION,proposed sale $215K,215200,,https://www.sec.gov/Archives/edgar/data/2109043/000195004726011888/0001950047-26-011888-index.htm,LOW
+2026-12-04T21:06:52+00:00,FORM_144,IOT,Samsara Inc.,proposed sale $1.21M,1206116,,https://www.sec.gov/Archives/edgar/data/1895148/000192109426001289/0001921094-26-001289-index.htm,LOW
+2026-12-04T21:06:52+00:00,FORM_144,KNSA,"Kiniksa Pharmaceuticals International, plc",proposed sale $1.24M,1239592,,https://www.sec.gov/Archives/edgar/data/1730430/000192109426001288/0001921094-26-001288-index.htm,LOW
+2026-12-04T21:06:53+00:00,FORM_144,BIIB,BIOGEN INC.,proposed sale $447K,446600,,https://www.sec.gov/Archives/edgar/data/1973607/000195917326008602/0001959173-26-008602-index.htm,LOW
+2026-12-04T21:06:53+00:00,STAKE_13G,,"JANE STREET GROUP, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1595888/000159588826000175/0001595888-26-000175-index.htm,LOW
