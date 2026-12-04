@@ -9954,3 +9954,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T22:26:43+00:00,FORM_144,IBTA,"IBOTTA, INC.",proposed sale $3.65M,3653613,,https://www.sec.gov/Archives/edgar/data/1875168/000195824426000776/0001958244-26-000776-index.htm,LOW
 2026-12-04T22:26:43+00:00,FORM_144,FWRG,"FIRST WATCH RESTAURANT GROUP, INC.",proposed sale $340K,340000,,https://www.sec.gov/Archives/edgar/data/1789940/000195004726011936/0001950047-26-011936-index.htm,LOW
 2026-12-04T23:11:39+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $56K,56347,,https://www.sec.gov/Archives/edgar/data/2137243/000213724326000004/0002137243-26-000004-index.htm,LOW
+2026-12-04T23:16:31+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $3.69M,3691979,,https://www.sec.gov/Archives/edgar/data/2135135/000213513526000019/0002135135-26-000019-index.htm,LOW
