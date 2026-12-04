@@ -9924,3 +9924,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T21:32:01+00:00,FORM_144,NBP,NovaBridge Biosciences,proposed sale $12K,11962,,https://www.sec.gov/Archives/edgar/data/2109966/000197449426000350/0001974494-26-000350-index.htm,LOW
 2026-12-04T21:32:02+00:00,FORM_144,PLMR,"Palomar Holdings, Inc.",proposed sale $366K,365707,,https://www.sec.gov/Archives/edgar/data/1834875/000195004726011924/0001950047-26-011924-index.htm,LOW
 2026-12-04T21:32:02+00:00,FORM_144,RNG,"RINGCENTRAL, INC.",proposed sale $779K,779325,,https://www.sec.gov/Archives/edgar/data/1599821/000195004726011923/0001950047-26-011923-index.htm,LOW
+2026-12-04T21:36:55+00:00,FORM_144,SYPR,SYPRIS SOLUTIONS INC,proposed sale $13K,13343,,https://www.sec.gov/Archives/edgar/data/1192422/000195004726011928/0001950047-26-011928-index.htm,LOW
+2026-12-04T21:36:56+00:00,FORM_144,DFTX,"DEFINIUM THERAPEUTICS, INC.",proposed sale $180K,180233,,https://www.sec.gov/Archives/edgar/data/1813814/000195004726011927/0001950047-26-011927-index.htm,LOW
+2026-12-04T21:36:56+00:00,FORM_144,WDC,WESTERN DIGITAL CORPORATION,proposed sale $135K,135146,,https://www.sec.gov/Archives/edgar/data/2057088/000195004726011926/0001950047-26-011926-index.htm,LOW
+2026-12-04T21:36:57+00:00,FORM_144,OSW,ONESPAWORLD HOLDINGS Ltd,proposed sale $2.29M,2292969,,https://www.sec.gov/Archives/edgar/data/1758488/000197248126000314/0001972481-26-000314-index.htm,LOW
