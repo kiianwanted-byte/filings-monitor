@@ -9855,3 +9855,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T19:21:42+00:00,FORM_144,CCOI,"COGENT COMMUNICATIONS HOLDINGS, INC.",proposed sale $13K,13176,,https://www.sec.gov/Archives/edgar/data/1599812/000194984626000704/0001949846-26-000704-index.htm,LOW
 2026-12-04T19:21:42+00:00,FORM_144,SJM,J M SMUCKER Co,proposed sale $1.08M,1076422,,https://www.sec.gov/Archives/edgar/data/2110430/000195917326008595/0001959173-26-008595-index.htm,LOW
 2026-12-04T19:21:43+00:00,FORM_144,CASK,"SEMPREON, INC.",proposed sale $245K,244977,,https://www.sec.gov/Archives/edgar/data/1853887/000114036126047003/0001140361-26-047003-index.htm,LOW
+2026-12-04T19:26:34+00:00,FORM_144,SJM,J M SMUCKER Co,proposed sale $8.29M,8293568,,https://www.sec.gov/Archives/edgar/data/1251544/000195917326008596/0001959173-26-008596-index.htm,LOW
