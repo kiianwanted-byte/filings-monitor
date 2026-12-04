@@ -418,3 +418,4 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-04T14:06:40+00:00,MPG,Leverage Shares 2X Long MP Daily ETF,T3,News and resumption times,19:50:00.000 12/03/2026,09:00 ET 4 Dec (22:00 SGT),NASDAQ,no
 2026-12-04T14:36:41+00:00,CMCM,"Cheetah Mobile Inc. American Depositary Shares, each represe",M,"Volatility pause, single stock (NYSE or other exchange listed)",09:32:02.666 12/04/2026,,NYSE,no
 2026-12-04T14:36:41+00:00,SPCI,Tuttle Capital Space Industry Income Blast ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:31:15.113 12/04/2026,,Non NASDAQ,no
+2026-12-04T14:46:32+00:00,DGZ,"DB Gold Short ETN due February 15, 2038",M,"Volatility pause, single stock (NYSE or other exchange listed)",09:44:44.580 12/04/2026,,NYSE Arca,no
