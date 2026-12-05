@@ -9968,3 +9968,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-05T01:31:39+00:00,FORM_144,CLSK,"CLEANSPARK, INC.",proposed sale $1K,1341,,https://www.sec.gov/Archives/edgar/data/2022141/000119312526488677/0001193125-26-488677-index.htm,LOW
 2026-12-05T01:36:32+00:00,STAKE_13D,,Pertento Partners LLP,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1894571/000091957426008372/0000919574-26-008372-index.htm,LOW
 2026-12-05T02:21:42+00:00,FORM_144,SHC,Sotera Health Company,proposed sale $1.34M,1340964,,https://www.sec.gov/Archives/edgar/data/1822479/000119312526488709/0001193125-26-488709-index.htm,LOW
+2026-12-05T02:32:04+00:00,FORM_144,RDVT,"RED VIOLET, INC.",proposed sale $399K,398860,,https://www.sec.gov/Archives/edgar/data/1720116/000119312526488715/0001193125-26-488715-index.htm,LOW
+2026-12-05T02:32:04+00:00,FORM_144,RDVT,"RED VIOLET, INC.",proposed sale $1.81M,1813000,,https://www.sec.gov/Archives/edgar/data/1720116/000119312526488714/0001193125-26-488714-index.htm,LOW
+2026-12-05T02:32:05+00:00,FORM_144,RDVT,"RED VIOLET, INC.",proposed sale $1.81M,1813000,,https://www.sec.gov/Archives/edgar/data/1720116/000119312526488713/0001193125-26-488713-index.htm,LOW
+2026-12-05T02:32:05+00:00,FORM_144,RDVT,"RED VIOLET, INC.",proposed sale $1.81M,1813000,,https://www.sec.gov/Archives/edgar/data/1720116/000119312526488712/0001193125-26-488712-index.htm,LOW
