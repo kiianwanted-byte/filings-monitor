@@ -427,3 +427,9 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-04T21:26:31+00:00,AHT$H,Ashford Hospitality Trust Inc 7.50% Series H Cumulative Pref,H11,Regulatory concern,16:10:23.054 12/04/2026,,NYSE,no
 2026-12-04T21:26:31+00:00,AHT$I,Ashford Hospitality Trust Inc 7.50% Series I Cumulative Pref,H11,Regulatory concern,16:10:23.054 12/04/2026,,NYSE,no
 2026-12-04T21:26:31+00:00,AHT$D,Ashford Hospitality Trust Inc 8.45% Series D Cumulative Pref,H11,Regulatory concern,16:10:23.054 12/04/2026,,NYSE,no
+2026-12-05T01:15:21+00:00,AHT$G,Ashford Hospitality Trust Inc 7.375% Series G Cumulative Pre,D,Security deletion or delisting,16:10:23.054 12/04/2026,17:35 ET 4 Dec (06:35 SGT 5 Dec),NYSE,no
+2026-12-05T01:15:21+00:00,AHT$F,Ashford Hospitality Trust Inc 7.375% Series F Cumulative Pre,D,Security deletion or delisting,16:10:23.054 12/04/2026,17:35 ET 4 Dec (06:35 SGT 5 Dec),NYSE,no
+2026-12-05T01:15:21+00:00,AHT,Ashford Hospitality Trust Inc,D,Security deletion or delisting,16:10:23.054 12/04/2026,17:35 ET 4 Dec (06:35 SGT 5 Dec),NYSE,no
+2026-12-05T01:15:21+00:00,AHT$H,Ashford Hospitality Trust Inc 7.50% Series H Cumulative Pref,D,Security deletion or delisting,16:10:23.054 12/04/2026,17:35 ET 4 Dec (06:35 SGT 5 Dec),NYSE,no
+2026-12-05T01:15:21+00:00,AHT$I,Ashford Hospitality Trust Inc 7.50% Series I Cumulative Pref,D,Security deletion or delisting,16:10:23.054 12/04/2026,17:35 ET 4 Dec (06:35 SGT 5 Dec),NYSE,no
+2026-12-05T01:15:21+00:00,AHT$D,Ashford Hospitality Trust Inc 8.45% Series D Cumulative Pref,D,Security deletion or delisting,16:10:23.054 12/04/2026,17:35 ET 4 Dec (06:35 SGT 5 Dec),NYSE,no
