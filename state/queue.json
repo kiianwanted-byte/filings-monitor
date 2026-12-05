@@ -1,13 +1,13 @@
 [
 {
-"key": "4|0001213900-26-126893",
+"key": "4|0001193125-26-488392",
 "form": "4",
-"accession": "0001213900-26-126893",
-"company": "JPMORGAN CHASE & CO",
-"cik": "0000019617",
-"link": "https://www.sec.gov/Archives/edgar/data/19617/000121390026126893/0001213900-26-126893-index.htm",
+"accession": "0001193125-26-488392",
+"company": "GOLDMAN SACHS GROUP INC",
+"cik": "0000886982",
+"link": "https://www.sec.gov/Archives/edgar/data/886982/000119312526488392/0001193125-26-488392-index.htm",
 "filed": "2026-12-04",
 "actual_form": "424B2",
-"tries": 2
+"tries": 1
 }
 ]
