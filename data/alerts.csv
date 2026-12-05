@@ -9963,3 +9963,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-04T23:36:35+00:00,FORM_144,DNLI,Denali Therapeutics Inc.,proposed sale $156K,155603,,https://www.sec.gov/Archives/edgar/data/2124755/000212475526000015/0002124755-26-000015-index.htm,LOW
 2026-12-04T23:46:44+00:00,STAKE_13D,,WINDWARD BIO GROUP AG,WINDWARD BIO GROUP AG (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2145089/000185687926000004/0001856879-26-000004-index.htm,LOW
 2026-12-05T00:01:51+00:00,FORM_144,MAIN,MAIN STREET CAPITAL CORP,proposed sale $1.19M,1192178,,https://www.sec.gov/Archives/edgar/data/1437113/000143711326000023/0001437113-26-000023-index.htm,LOW
+2026-12-05T01:26:33+00:00,FORM_144,CLSK,"CLEANSPARK, INC.",proposed sale $6K,6031,,https://www.sec.gov/Archives/edgar/data/2022147/000119312526488675/0001193125-26-488675-index.htm,LOW
+2026-12-05T01:26:33+00:00,FORM_144,CLSK,"CLEANSPARK, INC.",proposed sale $3K,3198,,https://www.sec.gov/Archives/edgar/data/1568128/000119312526488673/0001193125-26-488673-index.htm,LOW
