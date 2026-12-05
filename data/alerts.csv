@@ -9966,3 +9966,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-05T01:26:33+00:00,FORM_144,CLSK,"CLEANSPARK, INC.",proposed sale $6K,6031,,https://www.sec.gov/Archives/edgar/data/2022147/000119312526488675/0001193125-26-488675-index.htm,LOW
 2026-12-05T01:26:33+00:00,FORM_144,CLSK,"CLEANSPARK, INC.",proposed sale $3K,3198,,https://www.sec.gov/Archives/edgar/data/1568128/000119312526488673/0001193125-26-488673-index.htm,LOW
 2026-12-05T01:31:39+00:00,FORM_144,CLSK,"CLEANSPARK, INC.",proposed sale $1K,1341,,https://www.sec.gov/Archives/edgar/data/2022141/000119312526488677/0001193125-26-488677-index.htm,LOW
+2026-12-05T01:36:32+00:00,STAKE_13D,,Pertento Partners LLP,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1894571/000091957426008372/0000919574-26-008372-index.htm,LOW
