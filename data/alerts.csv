@@ -9973,3 +9973,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-05T02:32:05+00:00,FORM_144,RDVT,"RED VIOLET, INC.",proposed sale $1.81M,1813000,,https://www.sec.gov/Archives/edgar/data/1720116/000119312526488713/0001193125-26-488713-index.htm,LOW
 2026-12-05T02:32:05+00:00,FORM_144,RDVT,"RED VIOLET, INC.",proposed sale $1.81M,1813000,,https://www.sec.gov/Archives/edgar/data/1720116/000119312526488712/0001193125-26-488712-index.htm,LOW
 2026-12-05T02:36:45+00:00,STAKE_13D,,"Red Violet, Inc.","Red Violet, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/1720116/000119312526488716/0001193125-26-488716-index.htm,LOW
+2026-12-05T03:01:36+00:00,FORM_144,GCT,GigaCloud Technology Inc,proposed sale $210K,209760,,https://www.sec.gov/Archives/edgar/data/2004299/000200429926000010/0002004299-26-000010-index.htm,LOW
