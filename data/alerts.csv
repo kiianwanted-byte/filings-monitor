@@ -9977,3 +9977,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T12:11:34+00:00,FORM_144,RSKD,RISKIFIED LTD.,proposed sale $6.58M,6579000,,https://www.sec.gov/Archives/edgar/data/1899771/000197640826001018/0001976408-26-001018-index.htm,LOW
 2026-12-07T12:16:32+00:00,INSIDER_CLUSTER,NTRP,"NextTrip, Inc.",Jiang David T $389K,388512,4,https://www.sec.gov/Archives/edgar/data/2090185/000149315226055505/0001493152-26-055505-index.htm,HIGH
 2026-12-07T12:46:42+00:00,FORM_144,BNTX,BioNTech SE,proposed sale $391.60M,391600000,,https://www.sec.gov/Archives/edgar/data/1803150/000208592926000017/0002085929-26-000017-index.htm,MEDIUM
+2026-12-07T12:51:41+00:00,FORM_144,RDWR,RADWARE LTD,proposed sale $80K,79934,,https://www.sec.gov/Archives/edgar/data/2029762/000197640826001021/0001976408-26-001021-index.htm,LOW
+2026-12-07T12:51:41+00:00,FORM_144,RDWR,RADWARE LTD,proposed sale $262K,262311,,https://www.sec.gov/Archives/edgar/data/2045516/000197640826001020/0001976408-26-001020-index.htm,LOW
+2026-12-07T12:51:42+00:00,FORM_144,ZIM,ZIM Integrated Shipping Services Ltd.,proposed sale $285K,285177,,https://www.sec.gov/Archives/edgar/data/2112373/000197640826001019/0001976408-26-001019-index.htm,LOW
