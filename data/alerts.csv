@@ -10128,3 +10128,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T21:56:48+00:00,FORM_144,DYN,"Dyne Therapeutics, Inc.",proposed sale $27K,27006,,https://www.sec.gov/Archives/edgar/data/1818794/000197248126000317/0001972481-26-000317-index.htm,LOW
 2026-12-07T21:56:48+00:00,FORM_144,VLTO,Veralto Corp,proposed sale $1.08M,1082386,,https://www.sec.gov/Archives/edgar/data/1991684/000195917326008653/0001959173-26-008653-index.htm,LOW
 2026-12-07T21:56:49+00:00,FORM_144,BATRA,Atlanta Braves Holdings Inc.,proposed sale $592K,591624,,https://www.sec.gov/Archives/edgar/data/2036189/000196922326001260/0001969223-26-001260-index.htm,LOW
+2026-12-07T22:01:58+00:00,FORM_144,WMB,"WILLIAMS COMPANIES, INC.",proposed sale $290K,290240,,https://www.sec.gov/Archives/edgar/data/1703388/000195917326008654/0001959173-26-008654-index.htm,LOW
