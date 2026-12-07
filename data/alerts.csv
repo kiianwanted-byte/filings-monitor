@@ -10133,3 +10133,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T22:07:00+00:00,FORM_144,ROK,"ROCKWELL AUTOMATION, INC",proposed sale $1.24M,1240272,,https://www.sec.gov/Archives/edgar/data/1305128/000192109426001295/0001921094-26-001295-index.htm,LOW
 2026-12-07T22:07:00+00:00,FORM_144,ROK,"ROCKWELL AUTOMATION, INC",proposed sale $164K,163877,,https://www.sec.gov/Archives/edgar/data/1693217/000192109426001294/0001921094-26-001294-index.htm,LOW
 2026-12-07T22:07:01+00:00,STAKE_13G,,Streeterville Capital LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1851416/000185141626000036/0001851416-26-000036-index.htm,LOW
+2026-12-07T22:11:48+00:00,FORM_144,AMPL,"Amplitude, Inc.",proposed sale $52K,51700,,https://www.sec.gov/Archives/edgar/data/1883022/000195917326008655/0001959173-26-008655-index.htm,LOW
+2026-12-07T22:11:49+00:00,FORM_144,ZG,"ZILLOW GROUP, INC.",proposed sale $51K,51146,,https://www.sec.gov/Archives/edgar/data/2155008/000192109426001296/0001921094-26-001296-index.htm,LOW
