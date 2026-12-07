@@ -439,3 +439,4 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-07T14:01:35+00:00,FRSX,Foresight Autonomous Holdings,M1,Corporate action,20:55:00.133 12/06/2026,08:00 ET 7 Dec (21:00 SGT),NASDAQ,no
 2026-12-07T14:01:35+00:00,SITM,SiTime Corporation Cmn Stk,M1,Corporate action,20:55:00.080 12/06/2026,08:00 ET 7 Dec (21:00 SGT),NASDAQ,no
 2026-12-07T14:01:35+00:00,LABT,Lakewood-Amedex Biothera Com S,M1,Corporate action,20:55:00.203 12/06/2026,08:00 ET 7 Dec (21:00 SGT),NASDAQ,no
+2026-12-07T14:31:40+00:00,COPR,Idaho Copper Corporation Common Stock,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:15.193 12/07/2026,,AMEX,no
