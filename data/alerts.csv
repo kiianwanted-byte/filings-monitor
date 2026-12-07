@@ -10040,3 +10040,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T20:41:47+00:00,FORM_144,GROY,Gold Royalty Corp.,proposed sale $48K,47975,,https://www.sec.gov/Archives/edgar/data/2103138/000197449426000356/0001974494-26-000356-index.htm,LOW
 2026-12-07T20:46:37+00:00,FORM_144,ONON,On Holding AG,proposed sale $45K,45165,,https://www.sec.gov/Archives/edgar/data/2129772/000195917326008638/0001959173-26-008638-index.htm,LOW
 2026-12-07T20:46:37+00:00,FORM_144,TWST,Twist Bioscience Corp,proposed sale $45K,44573,,https://www.sec.gov/Archives/edgar/data/1883451/000195917326008637/0001959173-26-008637-index.htm,LOW
+2026-12-07T20:51:47+00:00,INSIDER_CLUSTER,BPRE,Bluerock Private Real Estate Fund,KAMFAR RAMIN $1.94M,1940495,4,https://www.sec.gov/Archives/edgar/data/1551047/000139834426021490/0001398344-26-021490-index.htm,HIGH
+2026-12-07T20:51:49+00:00,FORM_144,SBGI,"Sinclair, Inc.",proposed sale $608K,608260,,https://www.sec.gov/Archives/edgar/data/1971213/000194984626000708/0001949846-26-000708-index.htm,LOW
