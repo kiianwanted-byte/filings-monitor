@@ -10002,3 +10002,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T17:11:44+00:00,FORM_144,ESEA,EUROSEAS LTD.,proposed sale $58K,57950,,https://www.sec.gov/Archives/edgar/data/2122342/000212234226000009/0002122342-26-000009-index.htm,LOW
 2026-12-07T17:16:44+00:00,FORM_144,EDRY,EuroDry Ltd.,proposed sale $38K,37506,,https://www.sec.gov/Archives/edgar/data/2122342/000212234226000010/0002122342-26-000010-index.htm,LOW
 2026-12-07T17:36:56+00:00,STAKE_13D,,Runway Growth Finance Corp.,Runway Growth Finance Corp. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1653384/000140225826000004/0001402258-26-000004-index.htm,LOW
+2026-12-07T17:41:34+00:00,FORM_144,OKLO,Oklo Inc.,proposed sale $4K,4314,,https://www.sec.gov/Archives/edgar/data/2146790/000195917326008619/0001959173-26-008619-index.htm,LOW
