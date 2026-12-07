@@ -457,3 +457,5 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-07T15:31:33+00:00,EQS,"Equus Total Return, Inc. Common Stock",M,"Volatility pause, single stock (NYSE or other exchange listed)",10:26:00.863 12/07/2026,,NYSE,no
 2026-12-07T15:36:34+00:00,RYDE,Ryde Group Ltd. Class A Ordinary Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",10:33:39.863 12/07/2026,,AMEX,no
 2026-12-07T15:36:34+00:00,EQS,"Equus Total Return, Inc. Common Stock",M,"Volatility pause, single stock (NYSE or other exchange listed)",10:31:53.473 12/07/2026,,NYSE,no
+2026-12-07T16:36:35+00:00,SLG,SL Green Realty Corp Common Stock,T1,News pending,11:06:39.072 12/07/2026,,NYSE,yes
+2026-12-07T16:36:35+00:00,SLG$I,SL Green Realty Corporation Preferred Series I,T1,News pending,11:06:39.072 12/07/2026,,NYSE,yes
