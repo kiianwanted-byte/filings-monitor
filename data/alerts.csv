@@ -10158,3 +10158,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T23:11:38+00:00,STAKE_13G,,Stellar V Capital Corp. (Cayman Islands),Stellar V Capital Corp. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2033593/000119312526489953/0001193125-26-489953-index.htm,LOW
 2026-12-07T23:16:41+00:00,STAKE_13G,,"Harraden Circle Investments, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1910592/000119312526489960/0001193125-26-489960-index.htm,LOW
 2026-12-07T23:36:48+00:00,FORM_144,BCPC,BALCHEM CORP,proposed sale $218K,217958,,https://www.sec.gov/Archives/edgar/data/1305182/000197248126000321/0001972481-26-000321-index.htm,LOW
+2026-12-07T23:51:46+00:00,INSIDER_CLUSTER,GAM,GENERAL AMERICAN INVESTORS CO INC,Stark Eugene S $216K,216500,0,https://www.sec.gov/Archives/edgar/data/1315319/000004041726000059/0000040417-26-000059-index.htm,HIGH
