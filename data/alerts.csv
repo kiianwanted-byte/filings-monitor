@@ -9990,3 +9990,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T14:56:46+00:00,FORM_144,AMP,"Ameriprise Financial, Inc",proposed sale $1.00M,1002000,,https://www.sec.gov/Archives/edgar/data/1340573/000196922326001251/0001969223-26-001251-index.htm,LOW
 2026-12-07T15:01:42+00:00,FORM_144,ESQ,"Esquire Financial Holdings, Inc.",proposed sale $2.29M,2289950,,https://www.sec.gov/Archives/edgar/data/1709836/000194984626000705/0001949846-26-000705-index.htm,LOW
 2026-12-07T15:06:39+00:00,STAKE_13G,,"Mentari Therapeutics, Inc.","Mentari Therapeutics, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/1728328/000031506626003008/0000315066-26-003008-index.htm,LOW
+2026-12-07T15:11:53+00:00,FORM_144,WTRG,Essential Utilities,proposed sale $12K,11750,,https://www.sec.gov/Archives/edgar/data/1957696/000162828026077619/0001628280-26-077619-index.htm,LOW
