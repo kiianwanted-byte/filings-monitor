@@ -10013,3 +10013,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T18:41:45+00:00,FORM_144,LUNR,"Intuitive Machines, Inc.",proposed sale $141K,141190,,https://www.sec.gov/Archives/edgar/data/1963575/000195917326008624/0001959173-26-008624-index.htm,LOW
 2026-12-07T18:46:29+00:00,FORM_144,ZEO,Zeo Energy Corp.,proposed sale $86K,86400,,https://www.sec.gov/Archives/edgar/data/2014406/000194984626000707/0001949846-26-000707-index.htm,LOW
 2026-12-07T18:46:30+00:00,FORM_144,HRB,H&R BLOCK INC,proposed sale $209K,208516,,https://www.sec.gov/Archives/edgar/data/1854196/000195917326008625/0001959173-26-008625-index.htm,LOW
+2026-12-07T18:51:34+00:00,FORM_144,ATRC,"AtriCure, Inc.",proposed sale $1.03M,1025512,,https://www.sec.gov/Archives/edgar/data/1666600/000100027526000140/0001000275-26-000140-index.htm,LOW
