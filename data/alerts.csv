@@ -10156,3 +10156,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T23:01:53+00:00,STAKE_13G,,"ATW Partners Opportunities Management, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1947975/000194797526000032/0001947975-26-000032-index.htm,LOW
 2026-12-07T23:11:37+00:00,FORM_144,CRCL,"Circle Internet Group, Inc.",proposed sale $10.59M,10590681,,https://www.sec.gov/Archives/edgar/data/1876042/000196858226001230/0001968582-26-001230-index.htm,LOW
 2026-12-07T23:11:38+00:00,STAKE_13G,,Stellar V Capital Corp. (Cayman Islands),Stellar V Capital Corp. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2033593/000119312526489953/0001193125-26-489953-index.htm,LOW
+2026-12-07T23:16:41+00:00,STAKE_13G,,"Harraden Circle Investments, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1910592/000119312526489960/0001193125-26-489960-index.htm,LOW
