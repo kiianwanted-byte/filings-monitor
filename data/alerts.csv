@@ -10124,3 +10124,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T21:46:43+00:00,FORM_144,META,"Meta Platforms, Inc.",proposed sale $936K,936012,,https://www.sec.gov/Archives/edgar/data/1564475/000192109426001292/0001921094-26-001292-index.htm,LOW
 2026-12-07T21:52:02+00:00,FORM_144,TOST,"Toast, Inc.",proposed sale $152K,151542,,https://www.sec.gov/Archives/edgar/data/2004790/000195917326008652/0001959173-26-008652-index.htm,LOW
 2026-12-07T21:52:02+00:00,FORM_144,APPN,Appian Corporation,proposed sale $1.68M,1681500,,https://www.sec.gov/Archives/edgar/data/1441683/000196858226001227/0001968582-26-001227-index.htm,LOW
+2026-12-07T21:56:40+00:00,INSIDER_BUY,CMRF,"CIM GROUP, INC.",RESSLER RICHARD S $2.44M,2444836,4,https://www.sec.gov/Archives/edgar/data/1498547/000149854726000095/0001498547-26-000095-index.htm,MEDIUM
+2026-12-07T21:56:48+00:00,FORM_144,DYN,"Dyne Therapeutics, Inc.",proposed sale $27K,27006,,https://www.sec.gov/Archives/edgar/data/1818794/000197248126000317/0001972481-26-000317-index.htm,LOW
+2026-12-07T21:56:48+00:00,FORM_144,VLTO,Veralto Corp,proposed sale $1.08M,1082386,,https://www.sec.gov/Archives/edgar/data/1991684/000195917326008653/0001959173-26-008653-index.htm,LOW
+2026-12-07T21:56:49+00:00,FORM_144,BATRA,Atlanta Braves Holdings Inc.,proposed sale $592K,591624,,https://www.sec.gov/Archives/edgar/data/2036189/000196922326001260/0001969223-26-001260-index.htm,LOW
