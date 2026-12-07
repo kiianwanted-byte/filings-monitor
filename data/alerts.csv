@@ -10009,3 +10009,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T18:11:59+00:00,FORM_144,ALLT,Allot Ltd.,proposed sale $53K,52528,,https://www.sec.gov/Archives/edgar/data/2072237/000197640826001032/0001976408-26-001032-index.htm,LOW
 2026-12-07T18:11:59+00:00,STAKE_13G,,IRulya Therapeutics Inc.,IRulya Therapeutics Inc. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1662774/000127417326000287/0001274173-26-000287-index.htm,LOW
 2026-12-07T18:21:35+00:00,FORM_144,IBTA,"Ibotta, Inc.",proposed sale $86K,85635,,https://www.sec.gov/Archives/edgar/data/1861786/000195917326008622/0001959173-26-008622-index.htm,LOW
+2026-12-07T18:36:38+00:00,FORM_144,EXLS,"ExlService Holdings, Inc.",proposed sale $925K,925400,,https://www.sec.gov/Archives/edgar/data/1798124/000195917326008623/0001959173-26-008623-index.htm,LOW
