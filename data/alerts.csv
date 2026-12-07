@@ -10145,3 +10145,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T22:21:46+00:00,STAKE_13G,,KIORA PHARMACEUTICALS INC,KIORA PHARMACEUTICALS INC (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1372514/000110465926135288/0001104659-26-135288-index.htm,LOW
 2026-12-07T22:21:46+00:00,STAKE_13D,,FURY GOLD MINES LTD,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1514597/000106299326006428/0001062993-26-006428-index.htm,LOW
 2026-12-07T22:21:46+00:00,STAKE_13G,,NORTHSTRIVE FUND II LP,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2099270/000121390026127367/0001213900-26-127367-index.htm,LOW
+2026-12-07T22:26:49+00:00,FORM_144,PHVS,PHARVARIS N.V.,proposed sale $518K,518154,,https://www.sec.gov/Archives/edgar/data/1897890/000195004726011987/0001950047-26-011987-index.htm,LOW

@@ -3720,3 +3720,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-07T22:01:47+00:00,2026-12-03,AZTR,"Azitra, Inc.",Salva Francisco D.,"Director, President and CEO",100,0.80,80,0.0,0001493152-26-055683
 2026-12-07T22:01:48+00:00,2026-12-04,APC,ARKO Petroleum Corp.,Maurer Carlos A.,Director,2000,16.32,32640,26.8,0001193125-26-489886
 2026-12-07T22:06:57+00:00,2026-12-03,GLP,GLOBAL PARTNERS LP,Global GP LLC,,4811,40.40,194388,2.3,0001339396-26-000098
+2026-12-07T22:26:47+00:00,2026-12-03,REI,"RING ENERGY, INC.",Dyes Alexander,EVP Chief Operations Officer,49405,1.01,50120,4.0,0001628280-26-077753
