@@ -10140,3 +10140,8 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T22:16:52+00:00,FORM_144,FLYW,Flywire Corporation,proposed sale $294K,294491,,https://www.sec.gov/Archives/edgar/data/1862133/000196858226001228/0001968582-26-001228-index.htm,LOW
 2026-12-07T22:16:52+00:00,STAKE_13G,,WIRED PONTOONS INC.,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2168956/000110465926135281/0001104659-26-135281-index.htm,LOW
 2026-12-07T22:16:53+00:00,STAKE_13D,,"PBT Land & Minerals, Inc.","PBT Land & Minerals, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/2142855/000110465926135279/0001104659-26-135279-index.htm,LOW
+2026-12-07T22:21:45+00:00,FORM_144,POST,"Post Holdings, Inc.",proposed sale $235K,235323,,https://www.sec.gov/Archives/edgar/data/1759632/000192109426001298/0001921094-26-001298-index.htm,LOW
+2026-12-07T22:21:45+00:00,FORM_144,HRB,H&R BLOCK INC,proposed sale $21K,21320,,https://www.sec.gov/Archives/edgar/data/1906564/000195917326008656/0001959173-26-008656-index.htm,LOW
+2026-12-07T22:21:46+00:00,STAKE_13G,,KIORA PHARMACEUTICALS INC,KIORA PHARMACEUTICALS INC (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1372514/000110465926135288/0001104659-26-135288-index.htm,LOW
+2026-12-07T22:21:46+00:00,STAKE_13D,,FURY GOLD MINES LTD,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1514597/000106299326006428/0001062993-26-006428-index.htm,LOW
+2026-12-07T22:21:46+00:00,STAKE_13G,,NORTHSTRIVE FUND II LP,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2099270/000121390026127367/0001213900-26-127367-index.htm,LOW
