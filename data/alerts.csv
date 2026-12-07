@@ -10022,3 +10022,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T19:34:20+00:00,STAKE_13G,,PenderFund Capital Management Ltd.,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1706164/000170616426000011/0001706164-26-000011-index.htm,LOW
 2026-12-07T19:34:20+00:00,STAKE_13G,,"Health In Tech, Inc.","Health In Tech, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/2019505/000093583626000667/0000935836-26-000667-index.htm,LOW
 2026-12-07T19:34:20+00:00,STAKE_13G,,Bellevue Group AG,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1674546/000110465926135142/0001104659-26-135142-index.htm,LOW
+2026-12-07T19:46:57+00:00,FORM_144,WMB,"WILLIAMS COMPANIES, INC.",proposed sale $948K,948221,,https://www.sec.gov/Archives/edgar/data/1917558/000195917326008629/0001959173-26-008629-index.htm,LOW
