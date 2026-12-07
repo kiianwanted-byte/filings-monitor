@@ -10147,3 +10147,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T22:21:46+00:00,STAKE_13G,,NORTHSTRIVE FUND II LP,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2099270/000121390026127367/0001213900-26-127367-index.htm,LOW
 2026-12-07T22:26:49+00:00,FORM_144,PHVS,PHARVARIS N.V.,proposed sale $518K,518154,,https://www.sec.gov/Archives/edgar/data/1897890/000195004726011987/0001950047-26-011987-index.htm,LOW
 2026-12-07T22:31:40+00:00,FORM_144,REPL,"REPLIMUNE GROUP, INC.",proposed sale $59K,58771,,https://www.sec.gov/Archives/edgar/data/1978705/000195004726011988/0001950047-26-011988-index.htm,LOW
+2026-12-07T22:46:52+00:00,FORM_144,HRL,HORMEL FOODS CORPORATION,proposed sale $1.53M,1529668,,https://www.sec.gov/Archives/edgar/data/1196024/000195004726011989/0001950047-26-011989-index.htm,LOW
+2026-12-07T22:46:53+00:00,FORM_144,BSRR,SIERRA BANCORP,proposed sale $1.52M,1523545,,https://www.sec.gov/Archives/edgar/data/1168759/000197248126000319/0001972481-26-000319-index.htm,LOW
