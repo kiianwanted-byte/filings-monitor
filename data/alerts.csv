@@ -9993,3 +9993,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T15:11:53+00:00,FORM_144,WTRG,Essential Utilities,proposed sale $12K,11750,,https://www.sec.gov/Archives/edgar/data/1957696/000162828026077619/0001628280-26-077619-index.htm,LOW
 2026-12-07T15:21:46+00:00,FORM_144,RBLX,Roblox Corp,proposed sale $5.28M,5280340,,https://www.sec.gov/Archives/edgar/data/1834988/000195917326008614/0001959173-26-008614-index.htm,LOW
 2026-12-07T15:41:39+00:00,STAKE_13G,,"Clearthink Capital Partners, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2003919/000121390026127110/0001213900-26-127110-index.htm,LOW
+2026-12-07T16:21:46+00:00,FORM_144,CCEP,COCA-COLA EUROPACIFIC PARTNERS plc,proposed sale $509K,509358,,https://www.sec.gov/Archives/edgar/data/2035282/000197337926000397/0001973379-26-000397-index.htm,LOW
