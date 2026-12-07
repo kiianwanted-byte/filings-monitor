@@ -10089,3 +10089,20 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T21:27:06+00:00,FORM_144,DRH,DiamondRock Hospitality Co,proposed sale $593K,592620,,https://www.sec.gov/Archives/edgar/data/1938537/000195917326008647/0001959173-26-008647-index.htm,LOW
 2026-12-07T21:27:07+00:00,FORM_144,BNAI,Brand Engagement Network Inc.,proposed sale $83K,82800,,https://www.sec.gov/Archives/edgar/data/2012914/000195917326008646/0001959173-26-008646-index.htm,LOW
 2026-12-07T21:27:07+00:00,FORM_144,FHI,FEDERATED HERMES INC.,proposed sale $187K,186607,,https://www.sec.gov/Archives/edgar/data/1744486/000195004726011960/0001950047-26-011960-index.htm,LOW
+2026-12-07T21:31:54+00:00,FORM_144,FIX,"COMFORT SYSTEMS USA, INC.",proposed sale $5.66M,5656432,,https://www.sec.gov/Archives/edgar/data/1448240/000195004726011977/0001950047-26-011977-index.htm,LOW
+2026-12-07T21:31:54+00:00,FORM_144,CRBG,"Corebridge Financial, Inc.",proposed sale $168.49M,168489000,,https://www.sec.gov/Archives/edgar/data/2017585/000119312526489841/0001193125-26-489841-index.htm,MEDIUM
+2026-12-07T21:31:56+00:00,FORM_144,FWRG,"FIRST WATCH RESTAURANT GROUP, INC.",proposed sale $346K,345665,,https://www.sec.gov/Archives/edgar/data/1880954/000195004726011976/0001950047-26-011976-index.htm,LOW
+2026-12-07T21:31:56+00:00,FORM_144,MGNI,"MAGNITE, INC.",proposed sale $828K,828368,,https://www.sec.gov/Archives/edgar/data/1865116/000195004726011975/0001950047-26-011975-index.htm,LOW
+2026-12-07T21:31:56+00:00,FORM_144,FIVN,FIVE9 INC,proposed sale $88K,88245,,https://www.sec.gov/Archives/edgar/data/1886762/000195004726011974/0001950047-26-011974-index.htm,LOW
+2026-12-07T21:31:57+00:00,FORM_144,RELY,REMITLY GLOBAL INC,proposed sale $24K,24170,,https://www.sec.gov/Archives/edgar/data/1782170/000195004726011973/0001950047-26-011973-index.htm,LOW
+2026-12-07T21:31:57+00:00,FORM_144,MGNI,"MAGNITE, INC.",proposed sale $427K,426666,,https://www.sec.gov/Archives/edgar/data/1595974/000195004726011972/0001950047-26-011972-index.htm,LOW
+2026-12-07T21:31:58+00:00,FORM_144,BATRA,Atlanta Braves Holdings Inc.,proposed sale $861K,860544,,https://www.sec.gov/Archives/edgar/data/2036190/000196922326001258/0001969223-26-001258-index.htm,LOW
+2026-12-07T21:31:58+00:00,FORM_144,RELY,REMITLY GLOBAL INC,proposed sale $121K,120850,,https://www.sec.gov/Archives/edgar/data/1999488/000195004726011971/0001950047-26-011971-index.htm,LOW
+2026-12-07T21:31:58+00:00,FORM_144,LIF,"Life360, Inc.",proposed sale $1.31M,1313250,,https://www.sec.gov/Archives/edgar/data/1932498/000195917326008649/0001959173-26-008649-index.htm,LOW
+2026-12-07T21:31:59+00:00,FORM_144,KTOS,"KRATOS DEFENSE & SECURITY SOLUTIONS, INC.",proposed sale $278K,278349,,https://www.sec.gov/Archives/edgar/data/1080997/000195004726011970/0001950047-26-011970-index.htm,LOW
+2026-12-07T21:31:59+00:00,FORM_144,FIVN,"Five9, Inc.",proposed sale $35K,35146,,https://www.sec.gov/Archives/edgar/data/2063775/000195004726011969/0001950047-26-011969-index.htm,LOW
+2026-12-07T21:31:59+00:00,FORM_144,PTON,"Peloton Interactive, Inc.",proposed sale $474K,474121,,https://www.sec.gov/Archives/edgar/data/1838934/000195004726011968/0001950047-26-011968-index.htm,LOW
+2026-12-07T21:32:00+00:00,FORM_144,SYNA,SYNAPTICS INCORPORATED,proposed sale $294K,293887,,https://www.sec.gov/Archives/edgar/data/1984784/000195004726011967/0001950047-26-011967-index.htm,LOW
+2026-12-07T21:32:00+00:00,FORM_144,SOPH,SOPHIA GENETICS SA,proposed sale $10K,10049,,https://www.sec.gov/Archives/edgar/data/2006414/000195004726011966/0001950047-26-011966-index.htm,LOW
+2026-12-07T21:32:01+00:00,STAKE_13G,,ClearBridge Energy Midstream Opportunity Fund Inc.,ClearBridge Energy Midstream Opportunity Fund Inc. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1517518/000113777426000241/0001137774-26-000241-index.htm,LOW
+2026-12-07T21:32:01+00:00,STAKE_13D,,Famatown Finance Ltd,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1560220/000091957426008379/0000919574-26-008379-index.htm,LOW
