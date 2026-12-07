@@ -10129,3 +10129,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T21:56:48+00:00,FORM_144,VLTO,Veralto Corp,proposed sale $1.08M,1082386,,https://www.sec.gov/Archives/edgar/data/1991684/000195917326008653/0001959173-26-008653-index.htm,LOW
 2026-12-07T21:56:49+00:00,FORM_144,BATRA,Atlanta Braves Holdings Inc.,proposed sale $592K,591624,,https://www.sec.gov/Archives/edgar/data/2036189/000196922326001260/0001969223-26-001260-index.htm,LOW
 2026-12-07T22:01:58+00:00,FORM_144,WMB,"WILLIAMS COMPANIES, INC.",proposed sale $290K,290240,,https://www.sec.gov/Archives/edgar/data/1703388/000195917326008654/0001959173-26-008654-index.htm,LOW
+2026-12-07T22:06:59+00:00,FORM_144,AEYE,"AUDIOEYE, INC.",proposed sale $228K,227681,,https://www.sec.gov/Archives/edgar/data/1794012/000195004726011986/0001950047-26-011986-index.htm,LOW
+2026-12-07T22:07:00+00:00,FORM_144,ROK,"ROCKWELL AUTOMATION, INC",proposed sale $1.24M,1240272,,https://www.sec.gov/Archives/edgar/data/1305128/000192109426001295/0001921094-26-001295-index.htm,LOW
+2026-12-07T22:07:00+00:00,FORM_144,ROK,"ROCKWELL AUTOMATION, INC",proposed sale $164K,163877,,https://www.sec.gov/Archives/edgar/data/1693217/000192109426001294/0001921094-26-001294-index.htm,LOW
+2026-12-07T22:07:01+00:00,STAKE_13G,,Streeterville Capital LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1851416/000185141626000036/0001851416-26-000036-index.htm,LOW
