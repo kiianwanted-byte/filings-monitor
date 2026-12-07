@@ -3669,3 +3669,5 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-07T12:16:32+00:00,2026-12-03,NTRP,"NextTrip, Inc.",Jiang David T,"Director, 10% owner",384666,1.01,388512,24.3,0001493152-26-055505
 2026-12-07T12:56:53+00:00,2026-12-04,GRAB,Grab Holdings Ltd,TISHMAN STEVEN,Director,36000,2.79,100260,20.8,0001199552-26-000004
 2026-12-07T13:01:38+00:00,2026-12-04,UXIN,Uxin Ltd,Dai Kun,"Director, Chief Executive Officer",4449,0.86,3815,1.6,0001493152-26-055512
+2026-12-07T13:11:48+00:00,2026-12-04,LUMN,"Lumen Technologies, Inc.",Fowler James,"EVP, Chief Tech & Product Off.",25773,3.88,99971,1.6,0000018926-26-000082
+2026-12-07T13:11:49+00:00,2026-12-03,ONEW,OneWater Marine Inc.,Singleton Philip Austin Jr.,"Director, Executive Chairman",7230,8.46,61165,1.0,0001772921-26-000061
