@@ -10079,3 +10079,13 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T21:22:11+00:00,FORM_144,VLTO,Veralto Corp,proposed sale $766K,765621,,https://www.sec.gov/Archives/edgar/data/1991636/000195917326008644/0001959173-26-008644-index.htm,LOW
 2026-12-07T21:22:12+00:00,FORM_144,BATRA,Atlanta Braves Holdings Inc.,proposed sale $5.16M,5163858,,https://www.sec.gov/Archives/edgar/data/1958140/000196922326001255/0001969223-26-001255-index.htm,LOW
 2026-12-07T21:22:14+00:00,STAKE_13G,,"Boxer Capital Management, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2018299/000117266126005484/0001172661-26-005484-index.htm,LOW
+2026-12-07T21:27:00+00:00,INSIDER_CLUSTER,TMC,TMC the metals Co Inc.,Mallon Liam M $115K,115475,3,https://www.sec.gov/Archives/edgar/data/1798562/000110465926135238/0001104659-26-135238-index.htm,HIGH
+2026-12-07T21:27:04+00:00,FORM_144,FSLY,"FASTLY, INC.",proposed sale $228K,227600,,https://www.sec.gov/Archives/edgar/data/1830164/000195004726011965/0001950047-26-011965-index.htm,LOW
+2026-12-07T21:27:04+00:00,FORM_144,ICHR,"ICHOR HOLDINGS, LTD.",proposed sale $37K,37412,,https://www.sec.gov/Archives/edgar/data/1723433/000195004726011964/0001950047-26-011964-index.htm,LOW
+2026-12-07T21:27:05+00:00,FORM_144,FIVN,"Five9, Inc.",proposed sale $74K,74008,,https://www.sec.gov/Archives/edgar/data/2000932/000195004726011963/0001950047-26-011963-index.htm,LOW
+2026-12-07T21:27:05+00:00,FORM_144,IT,"GARTNER, INC.",proposed sale $154K,154172,,https://www.sec.gov/Archives/edgar/data/2053986/000195004726011962/0001950047-26-011962-index.htm,LOW
+2026-12-07T21:27:05+00:00,FORM_144,PRVA,"Privia Health Group, Inc.",proposed sale $485K,484541,,https://www.sec.gov/Archives/edgar/data/1858398/000195917326008648/0001959173-26-008648-index.htm,LOW
+2026-12-07T21:27:06+00:00,FORM_144,FROG,JFrog Ltd.,proposed sale $6.00M,6005000,,https://www.sec.gov/Archives/edgar/data/1800667/000195004726011961/0001950047-26-011961-index.htm,LOW
+2026-12-07T21:27:06+00:00,FORM_144,DRH,DiamondRock Hospitality Co,proposed sale $593K,592620,,https://www.sec.gov/Archives/edgar/data/1938537/000195917326008647/0001959173-26-008647-index.htm,LOW
+2026-12-07T21:27:07+00:00,FORM_144,BNAI,Brand Engagement Network Inc.,proposed sale $83K,82800,,https://www.sec.gov/Archives/edgar/data/2012914/000195917326008646/0001959173-26-008646-index.htm,LOW
+2026-12-07T21:27:07+00:00,FORM_144,FHI,FEDERATED HERMES INC.,proposed sale $187K,186607,,https://www.sec.gov/Archives/edgar/data/1744486/000195004726011960/0001950047-26-011960-index.htm,LOW
