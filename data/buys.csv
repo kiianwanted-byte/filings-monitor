@@ -3713,3 +3713,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-07T21:27:00+00:00,2026-12-04,TMC,TMC the metals Co Inc.,Mallon Liam M,Director,50000,2.31,115475,48.5,0001104659-26-135238
 2026-12-07T21:31:50+00:00,2026-12-04,TEAM,Atlassian Corp,Cannon-Brookes Michael,"Director, CEO, Co-Founder, 10% owner",13400,142.24,1906072,2.7,0001666120-26-000049
 2026-12-07T21:31:51+00:00,2026-12-07,DLPN,"Dolphin Entertainment, Inc.",O'Dowd William IV,"Director, Chief Executive Officer, 10% owner",5400,0.89,4784,0.7,0001079973-26-001592
+2026-12-07T21:36:49+00:00,2026-12-03,USCB,"USCB FINANCIAL HOLDINGS, INC.",Feinglass Howard,"Director, 10% owner",1000,18.69,18690,7.2,0001437749-26-039060

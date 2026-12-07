@@ -10106,3 +10106,10 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T21:32:00+00:00,FORM_144,SOPH,SOPHIA GENETICS SA,proposed sale $10K,10049,,https://www.sec.gov/Archives/edgar/data/2006414/000195004726011966/0001950047-26-011966-index.htm,LOW
 2026-12-07T21:32:01+00:00,STAKE_13G,,ClearBridge Energy Midstream Opportunity Fund Inc.,ClearBridge Energy Midstream Opportunity Fund Inc. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1517518/000113777426000241/0001137774-26-000241-index.htm,LOW
 2026-12-07T21:32:01+00:00,STAKE_13D,,Famatown Finance Ltd,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1560220/000091957426008379/0000919574-26-008379-index.htm,LOW
+2026-12-07T21:36:50+00:00,FORM_144,UPWK,UPWORK INC.,proposed sale $162K,161788,,https://www.sec.gov/Archives/edgar/data/1860481/000195004726011982/0001950047-26-011982-index.htm,LOW
+2026-12-07T21:36:51+00:00,FORM_144,DYN,"Dyne Therapeutics, Inc.",proposed sale $82K,81723,,https://www.sec.gov/Archives/edgar/data/1818794/000197248126000316/0001972481-26-000316-index.htm,LOW
+2026-12-07T21:36:51+00:00,FORM_144,EBAY,eBay Inc.,proposed sale $3.90M,3900565,,https://www.sec.gov/Archives/edgar/data/2067199/000195004726011981/0001950047-26-011981-index.htm,LOW
+2026-12-07T21:36:52+00:00,FORM_144,NTSK,Netskope Inc,proposed sale $159K,158541,,https://www.sec.gov/Archives/edgar/data/2063196/000162828026077732/0001628280-26-077732-index.htm,LOW
+2026-12-07T21:36:52+00:00,FORM_144,DASH,"DOORDASH, INC.",proposed sale $3.43M,3427800,,https://www.sec.gov/Archives/edgar/data/1832390/000195004726011980/0001950047-26-011980-index.htm,LOW
+2026-12-07T21:36:53+00:00,FORM_144,FTNT,"FORTINET, INC.",proposed sale $8K,7664,,https://www.sec.gov/Archives/edgar/data/2016813/000195004726011979/0001950047-26-011979-index.htm,LOW
+2026-12-07T21:36:53+00:00,FORM_144,FIVN,FIVE9 INC,proposed sale $69K,69429,,https://www.sec.gov/Archives/edgar/data/1846877/000195004726011978/0001950047-26-011978-index.htm,LOW
