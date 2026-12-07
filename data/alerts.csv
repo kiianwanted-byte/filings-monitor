@@ -10113,3 +10113,8 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T21:36:52+00:00,FORM_144,DASH,"DOORDASH, INC.",proposed sale $3.43M,3427800,,https://www.sec.gov/Archives/edgar/data/1832390/000195004726011980/0001950047-26-011980-index.htm,LOW
 2026-12-07T21:36:53+00:00,FORM_144,FTNT,"FORTINET, INC.",proposed sale $8K,7664,,https://www.sec.gov/Archives/edgar/data/2016813/000195004726011979/0001950047-26-011979-index.htm,LOW
 2026-12-07T21:36:53+00:00,FORM_144,FIVN,FIVE9 INC,proposed sale $69K,69429,,https://www.sec.gov/Archives/edgar/data/1846877/000195004726011978/0001950047-26-011978-index.htm,LOW
+2026-12-07T21:41:46+00:00,INSIDER_BUY,ASND,Ascendis Pharma A/S,BIENAIME JEAN JACQUES $477K,477423,4,https://www.sec.gov/Archives/edgar/data/1612042/000161071726000485/0001610717-26-000485-index.htm,MEDIUM
+2026-12-07T21:41:52+00:00,FORM_144,BFLY,"Butterfly Network, Inc.",proposed sale $226K,226000,,https://www.sec.gov/Archives/edgar/data/1804176/000197415826000120/0001974158-26-000120-index.htm,LOW
+2026-12-07T21:41:52+00:00,FORM_144,RBLX,Roblox Corporation,proposed sale $16.51M,16510642,,https://www.sec.gov/Archives/edgar/data/1834991/000195004726011984/0001950047-26-011984-index.htm,LOW
+2026-12-07T21:41:53+00:00,FORM_144,RBLX,Roblox Corporation,proposed sale $7.47M,7467559,,https://www.sec.gov/Archives/edgar/data/1834991/000195004726011983/0001950047-26-011983-index.htm,LOW
+2026-12-07T21:41:53+00:00,FORM_144,TMO,THERMO FISHER SCIENTIFIC INC.,proposed sale $6.88M,6880566,,https://www.sec.gov/Archives/edgar/data/1216055/000195917326008650/0001959173-26-008650-index.htm,LOW
