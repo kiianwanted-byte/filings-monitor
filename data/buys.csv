@@ -3675,3 +3675,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-07T13:36:46+00:00,2026-12-03,TMS,Teamshares Inc,Brown Michael Ashby Sutherland,"Director, Chief Executive Officer",50000,3.89,194665,33.3,0001628280-26-077551
 2026-12-07T13:56:41+00:00,2026-06-04,LNZA,"LanzaTech Global, Inc.",TZENOV IVO LATCHEZAROV,10% owner,3000,5.85,17550,NEW,0001539497-26-003194
 2026-12-07T13:56:43+00:00,2026-06-04,LNZA,"LanzaTech Global, Inc.",SITEGROUND CAPITAL LTD,10% owner,3000,5.85,17550,NEW,0001539497-26-003193
+2026-12-07T14:16:41+00:00,2026-12-03,GAIA,"GAIA, INC",Sutherland Paul Howard,Director,3164,1.22,3856,0.7,0001193125-26-488978
