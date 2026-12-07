@@ -10118,3 +10118,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T21:41:52+00:00,FORM_144,RBLX,Roblox Corporation,proposed sale $16.51M,16510642,,https://www.sec.gov/Archives/edgar/data/1834991/000195004726011984/0001950047-26-011984-index.htm,LOW
 2026-12-07T21:41:53+00:00,FORM_144,RBLX,Roblox Corporation,proposed sale $7.47M,7467559,,https://www.sec.gov/Archives/edgar/data/1834991/000195004726011983/0001950047-26-011983-index.htm,LOW
 2026-12-07T21:41:53+00:00,FORM_144,TMO,THERMO FISHER SCIENTIFIC INC.,proposed sale $6.88M,6880566,,https://www.sec.gov/Archives/edgar/data/1216055/000195917326008650/0001959173-26-008650-index.htm,LOW
+2026-12-07T21:46:42+00:00,FORM_144,BATRA,Atlanta Braves Holdings Inc.,proposed sale $592K,591624,,https://www.sec.gov/Archives/edgar/data/2036380/000196922326001259/0001969223-26-001259-index.htm,LOW
+2026-12-07T21:46:42+00:00,FORM_144,NVDA,NVIDIA CORP,proposed sale $57K,56947,,https://www.sec.gov/Archives/edgar/data/1818224/000192109426001293/0001921094-26-001293-index.htm,LOW
+2026-12-07T21:46:43+00:00,FORM_144,EVCM,EverCommerce Inc.,proposed sale $20K,20283,,https://www.sec.gov/Archives/edgar/data/1856906/000195917326008651/0001959173-26-008651-index.htm,LOW
+2026-12-07T21:46:43+00:00,FORM_144,META,"Meta Platforms, Inc.",proposed sale $936K,936012,,https://www.sec.gov/Archives/edgar/data/1564475/000192109426001292/0001921094-26-001292-index.htm,LOW

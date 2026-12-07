@@ -3715,3 +3715,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-07T21:31:51+00:00,2026-12-07,DLPN,"Dolphin Entertainment, Inc.",O'Dowd William IV,"Director, Chief Executive Officer, 10% owner",5400,0.89,4784,0.7,0001079973-26-001592
 2026-12-07T21:36:49+00:00,2026-12-03,USCB,"USCB FINANCIAL HOLDINGS, INC.",Feinglass Howard,"Director, 10% owner",1000,18.69,18690,7.2,0001437749-26-039060
 2026-12-07T21:41:46+00:00,2026-12-03,ASND,Ascendis Pharma A/S,BIENAIME JEAN JACQUES,Director,1700,280.84,477423,NEW,0001610717-26-000485
+2026-12-07T21:46:41+00:00,2026-12-03,TXO,"TXO Partners, L.P.",SIMPSON BOB R,"Director, 10% owner",138470,12.59,1743381,1.4,0001182684-26-000027
