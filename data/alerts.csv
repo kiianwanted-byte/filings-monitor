@@ -10068,3 +10068,14 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T21:12:20+00:00,FORM_144,MGNI,"MAGNITE, INC.",proposed sale $392K,392301,,https://www.sec.gov/Archives/edgar/data/1595974/000195004726011954/0001950047-26-011954-index.htm,LOW
 2026-12-07T21:12:21+00:00,FORM_144,ARQT,"Arcutis Biotherapeutics, Inc.",proposed sale $291K,290762,,https://www.sec.gov/Archives/edgar/data/1787306/000162828026077699/0001628280-26-077699-index.htm,LOW
 2026-12-07T21:12:22+00:00,FORM_144,IBEX,IBEX Limited,proposed sale $1.22M,1215557,,https://www.sec.gov/Archives/edgar/data/1720420/000197449426000368/0001974494-26-000368-index.htm,LOW
+2026-12-07T21:22:06+00:00,FORM_144,BATRA,Atlanta Braves Holdings Inc.,proposed sale $145K,145206,,https://www.sec.gov/Archives/edgar/data/2035944/000196922326001257/0001969223-26-001257-index.htm,LOW
+2026-12-07T21:22:07+00:00,FORM_144,FROG,JFrog Ltd,proposed sale $2.23M,2230600,,https://www.sec.gov/Archives/edgar/data/1823400/000196922326001256/0001969223-26-001256-index.htm,LOW
+2026-12-07T21:22:08+00:00,FORM_144,TSLA,"TESLA, INC.",proposed sale $1.06M,1056964,,https://www.sec.gov/Archives/edgar/data/1771340/000195004726011959/0001950047-26-011959-index.htm,LOW
+2026-12-07T21:22:08+00:00,FORM_144,BDX,"BECTON, DICKINSON AND COMPANY",proposed sale $3.49M,3492894,,https://www.sec.gov/Archives/edgar/data/1708067/000195004726011958/0001950047-26-011958-index.htm,LOW
+2026-12-07T21:22:09+00:00,FORM_144,GRAB,GRAB HOLDINGS LIMITED,proposed sale $113K,112620,,https://www.sec.gov/Archives/edgar/data/1990865/000195004726011957/0001950047-26-011957-index.htm,LOW
+2026-12-07T21:22:10+00:00,FORM_144,KFRC,Kforce Inc.,proposed sale $56K,55891,,https://www.sec.gov/Archives/edgar/data/1034045/000103404526000017/0001034045-26-000017-index.htm,LOW
+2026-12-07T21:22:10+00:00,FORM_144,AME,"AMETEK, INC.",proposed sale $5.42M,5422050,,https://www.sec.gov/Archives/edgar/data/1262305/000195004726011956/0001950047-26-011956-index.htm,LOW
+2026-12-07T21:22:11+00:00,FORM_144,CB,Chubb Ltd,proposed sale $5.58M,5580179,,https://www.sec.gov/Archives/edgar/data/1582738/000195917326008645/0001959173-26-008645-index.htm,LOW
+2026-12-07T21:22:11+00:00,FORM_144,VLTO,Veralto Corp,proposed sale $766K,765621,,https://www.sec.gov/Archives/edgar/data/1991636/000195917326008644/0001959173-26-008644-index.htm,LOW
+2026-12-07T21:22:12+00:00,FORM_144,BATRA,Atlanta Braves Holdings Inc.,proposed sale $5.16M,5163858,,https://www.sec.gov/Archives/edgar/data/1958140/000196922326001255/0001969223-26-001255-index.htm,LOW
+2026-12-07T21:22:14+00:00,STAKE_13G,,"Boxer Capital Management, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2018299/000117266126005484/0001172661-26-005484-index.htm,LOW
