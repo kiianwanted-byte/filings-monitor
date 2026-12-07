@@ -9986,3 +9986,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T14:36:43+00:00,INSIDER_CLUSTER,BWFG,"Bankwell Financial Group, Inc.",Drexler Blake S $8K,7750,3,https://www.sec.gov/Archives/edgar/data/1607538/000150573226000120/0001505732-26-000120-index.htm,HIGH
 2026-12-07T14:41:35+00:00,FORM_144,WIX,Wix.com Ltd.,proposed sale $251K,251132,,https://www.sec.gov/Archives/edgar/data/1969795/000010362326000049/0000103623-26-000049-index.htm,LOW
 2026-12-07T14:46:37+00:00,FORM_144,AEIS,ADVANCED ENERGY INDUSTRIES INC,proposed sale $58K,57628,,https://www.sec.gov/Archives/edgar/data/1770310/000195917326008613/0001959173-26-008613-index.htm,LOW
+2026-12-07T14:51:46+00:00,STAKE_13G,,FIRST TRUST EXCHANGE-TRADED ALPHADEX FUND II,FIRST TRUST EXCHANGE-TRADED ALPHADEX FUND II (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1510337/000144554626009178/0001445546-26-009178-index.htm,LOW
