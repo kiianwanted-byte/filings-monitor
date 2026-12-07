@@ -445,3 +445,5 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-07T14:41:40+00:00,TESC,Corgi TSLA 2x Daily ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:34:57.466 12/07/2026,09:39 ET 7 Dec (22:39 SGT),Non NASDAQ,no
 2026-12-07T14:41:40+00:00,FHIL,Federated Hermes International Leaders ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:32:56.030 12/07/2026,09:37 ET 7 Dec (22:37 SGT),Non NASDAQ,no
 2026-12-07T14:41:40+00:00,HOID,Tuttle - Rareview Humanoid Robotics ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:32:52.073 12/07/2026,09:37 ET 7 Dec (22:37 SGT),Non NASDAQ,no
+2026-12-07T14:56:33+00:00,SMDS,,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:53:51.306 12/07/2026,,NYSE,no
+2026-12-07T14:56:33+00:00,HOID,Tuttle - Rareview Humanoid Robotics ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:51:49.013 12/07/2026,,Non NASDAQ,no
