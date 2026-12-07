@@ -447,3 +447,7 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-07T14:41:40+00:00,HOID,Tuttle - Rareview Humanoid Robotics ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:32:52.073 12/07/2026,09:37 ET 7 Dec (22:37 SGT),Non NASDAQ,no
 2026-12-07T14:56:33+00:00,SMDS,,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:53:51.306 12/07/2026,,NYSE,no
 2026-12-07T14:56:33+00:00,HOID,Tuttle - Rareview Humanoid Robotics ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:51:49.013 12/07/2026,,Non NASDAQ,no
+2026-12-07T15:11:49+00:00,HOID,Tuttle - Rareview Humanoid Robotics ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",10:10:43.543 12/07/2026,,Non NASDAQ,no
+2026-12-07T15:11:49+00:00,HOID,Tuttle - Rareview Humanoid Robotics ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",10:03:57.046 12/07/2026,10:08 ET 7 Dec (23:08 SGT),Non NASDAQ,no
+2026-12-07T15:11:49+00:00,SMDS,,M,"Volatility pause, single stock (NYSE or other exchange listed)",10:00:33.826 12/07/2026,,NYSE,no
+2026-12-07T15:11:49+00:00,HOID,Tuttle - Rareview Humanoid Robotics ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:57:20.000 12/07/2026,10:02 ET 7 Dec (23:02 SGT),Non NASDAQ,no
