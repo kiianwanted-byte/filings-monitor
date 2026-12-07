@@ -10047,3 +10047,17 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T21:01:51+00:00,FORM_144,BVFL,"BV Financial, Inc.",proposed sale $4K,4086,,https://www.sec.gov/Archives/edgar/data/1987205/000195917326008640/0001959173-26-008640-index.htm,LOW
 2026-12-07T21:01:52+00:00,FORM_144,BATRA,Atlanta Braves Holdings Inc.,proposed sale $826K,825606,,https://www.sec.gov/Archives/edgar/data/1958140/000196922326001252/0001969223-26-001252-index.htm,LOW
 2026-12-07T21:01:52+00:00,STAKE_13G,,Frappier Marco,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2168795/000110465926135211/0001104659-26-135211-index.htm,LOW
+2026-12-07T21:06:55+00:00,INSIDER_CLUSTER,FLNA,"FILANA THERAPEUTICS, INC.",Barry Richard $15K,15300,12,https://www.sec.gov/Archives/edgar/data/1562371/000143774926039039/0001437749-26-039039-index.htm,HIGH
+2026-12-07T21:07:01+00:00,FORM_144,WDAY,"Workday, Inc.",proposed sale $2.99M,2993809,,https://www.sec.gov/Archives/edgar/data/1928908/000196922326001253/0001969223-26-001253-index.htm,LOW
+2026-12-07T21:07:01+00:00,FORM_144,FWRG,"FIRST WATCH RESTAURANT GROUP, INC.",proposed sale $769K,769132,,https://www.sec.gov/Archives/edgar/data/1789940/000195004726011953/0001950047-26-011953-index.htm,LOW
+2026-12-07T21:07:02+00:00,FORM_144,TRUP,"TRUPANION, INC.",proposed sale $157K,156748,,https://www.sec.gov/Archives/edgar/data/1967117/000195004726011952/0001950047-26-011952-index.htm,LOW
+2026-12-07T21:07:02+00:00,FORM_144,HNST,"THE HONEST COMPANY, INC.",proposed sale $58K,58212,,https://www.sec.gov/Archives/edgar/data/2016633/000195004726011951/0001950047-26-011951-index.htm,LOW
+2026-12-07T21:07:03+00:00,FORM_144,RNG,"RINGCENTRAL, INC.",proposed sale $295K,295464,,https://www.sec.gov/Archives/edgar/data/1599821/000195004726011950/0001950047-26-011950-index.htm,LOW
+2026-12-07T21:07:03+00:00,FORM_144,HIMS,"Hims & Hers Health, Inc.",proposed sale $37K,36889,,https://www.sec.gov/Archives/edgar/data/1894602/000195917326008643/0001959173-26-008643-index.htm,LOW
+2026-12-07T21:07:04+00:00,FORM_144,CRVL,CORVEL CORPORATION,proposed sale $78K,77827,,https://www.sec.gov/Archives/edgar/data/2100449/000195004726011949/0001950047-26-011949-index.htm,LOW
+2026-12-07T21:07:04+00:00,FORM_144,GWRE,"GUIDEWIRE SOFTWARE, INC.",proposed sale $167K,167460,,https://www.sec.gov/Archives/edgar/data/1784996/000195004726011948/0001950047-26-011948-index.htm,LOW
+2026-12-07T21:07:05+00:00,FORM_144,DOCU,"DOCUSIGN, INC.",proposed sale $1.80M,1798886,,https://www.sec.gov/Archives/edgar/data/1796825/000195004726011947/0001950047-26-011947-index.htm,LOW
+2026-12-07T21:07:05+00:00,FORM_144,FROG,JFROG LTD.,proposed sale $148K,148437,,https://www.sec.gov/Archives/edgar/data/1800667/000195004726011946/0001950047-26-011946-index.htm,LOW
+2026-12-07T21:07:06+00:00,FORM_144,BETA,"BETA Technologies, Inc.",proposed sale $263K,262591,,https://www.sec.gov/Archives/edgar/data/2090083/000195917326008642/0001959173-26-008642-index.htm,LOW
+2026-12-07T21:07:06+00:00,STAKE_13D,,Barry Richard,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1562371/000149315226055615/0001493152-26-055615-index.htm,LOW
+2026-12-07T21:07:07+00:00,STAKE_13G,,"JANE STREET GROUP, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1595888/000159588826000176/0001595888-26-000176-index.htm,LOW
