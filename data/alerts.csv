@@ -10028,3 +10028,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T20:11:51+00:00,STAKE_13G,,MJL Manager LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2103370/000210337026000007/0002103370-26-000007-index.htm,LOW
 2026-12-07T20:21:53+00:00,FORM_144,TWST,Twist Bioscience Corp,proposed sale $254K,253886,,https://www.sec.gov/Archives/edgar/data/1753655/000195917326008632/0001959173-26-008632-index.htm,LOW
 2026-12-07T20:26:38+00:00,FORM_144,TWST,Twist Bioscience Corp,proposed sale $26K,25833,,https://www.sec.gov/Archives/edgar/data/1590947/000195917326008633/0001959173-26-008633-index.htm,LOW
+2026-12-07T20:31:35+00:00,FORM_144,TWST,Twist Bioscience Corp,proposed sale $98K,98251,,https://www.sec.gov/Archives/edgar/data/1753672/000195917326008635/0001959173-26-008635-index.htm,LOW
+2026-12-07T20:31:35+00:00,FORM_144,ONON,On Holding AG,proposed sale $21K,21109,,https://www.sec.gov/Archives/edgar/data/2126576/000195917326008634/0001959173-26-008634-index.htm,LOW
