@@ -10031,3 +10031,10 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T20:31:35+00:00,FORM_144,TWST,Twist Bioscience Corp,proposed sale $98K,98251,,https://www.sec.gov/Archives/edgar/data/1753672/000195917326008635/0001959173-26-008635-index.htm,LOW
 2026-12-07T20:31:35+00:00,FORM_144,ONON,On Holding AG,proposed sale $21K,21109,,https://www.sec.gov/Archives/edgar/data/2126576/000195917326008634/0001959173-26-008634-index.htm,LOW
 2026-12-07T20:36:54+00:00,FORM_144,GROY,Gold Royalty Corp.,proposed sale $45K,44979,,https://www.sec.gov/Archives/edgar/data/2103492/000197449426000352/0001974494-26-000352-index.htm,LOW
+2026-12-07T20:41:45+00:00,FORM_144,GROY,Gold Royalty Corp.,proposed sale $29K,28711,,https://www.sec.gov/Archives/edgar/data/2103199/000197449426000366/0001974494-26-000366-index.htm,LOW
+2026-12-07T20:41:45+00:00,FORM_144,AORT,"ARTIVION, INC.",proposed sale $374K,373995,,https://www.sec.gov/Archives/edgar/data/1478716/000195917326008636/0001959173-26-008636-index.htm,LOW
+2026-12-07T20:41:46+00:00,FORM_144,GROY,Gold Royalty Corp.,proposed sale $23K,23246,,https://www.sec.gov/Archives/edgar/data/2103139/000197449426000363/0001974494-26-000363-index.htm,LOW
+2026-12-07T20:41:46+00:00,FORM_144,GROY,Gold Royalty Corp.,proposed sale $48K,47975,,https://www.sec.gov/Archives/edgar/data/2103152/000197449426000361/0001974494-26-000361-index.htm,LOW
+2026-12-07T20:41:47+00:00,FORM_144,GROY,Gold Royalty Corp.,proposed sale $103K,103070,,https://www.sec.gov/Archives/edgar/data/2103303/000197449426000359/0001974494-26-000359-index.htm,LOW
+2026-12-07T20:41:47+00:00,FORM_144,GROY,Gold Royalty Corp.,proposed sale $29K,28711,,https://www.sec.gov/Archives/edgar/data/2103147/000197449426000357/0001974494-26-000357-index.htm,LOW
+2026-12-07T20:41:47+00:00,FORM_144,GROY,Gold Royalty Corp.,proposed sale $48K,47975,,https://www.sec.gov/Archives/edgar/data/2103138/000197449426000356/0001974494-26-000356-index.htm,LOW
