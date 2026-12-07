@@ -10006,3 +10006,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T17:56:32+00:00,FORM_144,SNOW,Snowflake Inc.,proposed sale $653K,652800,,https://www.sec.gov/Archives/edgar/data/1640147/000195917326008620/0001959173-26-008620-index.htm,LOW
 2026-12-07T18:02:00+00:00,FORM_144,DGX,QUEST DIAGNOSTICS INC,proposed sale $1.18M,1177535,,https://www.sec.gov/Archives/edgar/data/1497368/000195917326008621/0001959173-26-008621-index.htm,LOW
 2026-12-07T18:02:01+00:00,FORM_144,RXRX,"Recursion Pharmaceuticals, Inc.",proposed sale $54K,53981,,https://www.sec.gov/Archives/edgar/data/2020969/000162828026077649/0001628280-26-077649-index.htm,LOW
+2026-12-07T18:11:59+00:00,FORM_144,ALLT,Allot Ltd.,proposed sale $53K,52528,,https://www.sec.gov/Archives/edgar/data/2072237/000197640826001032/0001976408-26-001032-index.htm,LOW
+2026-12-07T18:11:59+00:00,STAKE_13G,,IRulya Therapeutics Inc.,IRulya Therapeutics Inc. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1662774/000127417326000287/0001274173-26-000287-index.htm,LOW
