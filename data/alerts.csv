@@ -9997,3 +9997,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T16:26:39+00:00,FORM_144,AEO,AMERICAN EAGLE OUTFITTERS INC,proposed sale $4.49M,4491757,,https://www.sec.gov/Archives/edgar/data/1595988/000195917326008615/0001959173-26-008615-index.htm,LOW
 2026-12-07T16:41:35+00:00,FORM_144,LOB,"Live Oak Bancshares, Inc.",proposed sale $308K,307900,,https://www.sec.gov/Archives/edgar/data/1462120/000195917326008616/0001959173-26-008616-index.htm,LOW
 2026-12-07T16:46:44+00:00,FORM_144,GNRC,GENERAC HOLDINGS INC.,proposed sale $121K,121000,,https://www.sec.gov/Archives/edgar/data/1474735/000195917326008617/0001959173-26-008617-index.htm,LOW
+2026-12-07T16:51:38+00:00,FORM_144,FROG,JFrog Ltd,proposed sale $12.38M,12379619,,https://www.sec.gov/Archives/edgar/data/1823009/000194984626000706/0001949846-26-000706-index.htm,LOW
