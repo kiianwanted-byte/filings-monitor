@@ -440,3 +440,8 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-07T14:01:35+00:00,SITM,SiTime Corporation Cmn Stk,M1,Corporate action,20:55:00.080 12/06/2026,08:00 ET 7 Dec (21:00 SGT),NASDAQ,no
 2026-12-07T14:01:35+00:00,LABT,Lakewood-Amedex Biothera Com S,M1,Corporate action,20:55:00.203 12/06/2026,08:00 ET 7 Dec (21:00 SGT),NASDAQ,no
 2026-12-07T14:31:40+00:00,COPR,Idaho Copper Corporation Common Stock,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:15.193 12/07/2026,,AMEX,no
+2026-12-07T14:41:40+00:00,RYDE,Ryde Group Ltd. Class A Ordinary Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:40:15.030 12/07/2026,,AMEX,no
+2026-12-07T14:41:40+00:00,HOID,Tuttle - Rareview Humanoid Robotics ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:39:03.816 12/07/2026,,Non NASDAQ,no
+2026-12-07T14:41:40+00:00,TESC,Corgi TSLA 2x Daily ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:34:57.466 12/07/2026,09:39 ET 7 Dec (22:39 SGT),Non NASDAQ,no
+2026-12-07T14:41:40+00:00,FHIL,Federated Hermes International Leaders ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:32:56.030 12/07/2026,09:37 ET 7 Dec (22:37 SGT),Non NASDAQ,no
+2026-12-07T14:41:40+00:00,HOID,Tuttle - Rareview Humanoid Robotics ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:32:52.073 12/07/2026,09:37 ET 7 Dec (22:37 SGT),Non NASDAQ,no
