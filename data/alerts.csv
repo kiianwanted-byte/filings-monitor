@@ -10061,3 +10061,10 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T21:07:06+00:00,FORM_144,BETA,"BETA Technologies, Inc.",proposed sale $263K,262591,,https://www.sec.gov/Archives/edgar/data/2090083/000195917326008642/0001959173-26-008642-index.htm,LOW
 2026-12-07T21:07:06+00:00,STAKE_13D,,Barry Richard,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1562371/000149315226055615/0001493152-26-055615-index.htm,LOW
 2026-12-07T21:07:07+00:00,STAKE_13G,,"JANE STREET GROUP, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1595888/000159588826000176/0001595888-26-000176-index.htm,LOW
+2026-12-07T21:12:11+00:00,INSIDER_CLUSTER,PRFX,PRF Technologies Ltd.,GELLER EHUD $92K,92300,31,https://www.sec.gov/Archives/edgar/data/1801834/000117891326005567/0001178913-26-005567-index.htm,HIGH
+2026-12-07T21:12:17+00:00,FORM_144,ACEL,"Accel Entertainment, Inc.",proposed sale $137K,137000,,https://www.sec.gov/Archives/edgar/data/2161365/000196922326001254/0001969223-26-001254-index.htm,LOW
+2026-12-07T21:12:18+00:00,FORM_144,RBRK,"RUBRIK, INC.",proposed sale $83K,83104,,https://www.sec.gov/Archives/edgar/data/2051424/000195004726011955/0001950047-26-011955-index.htm,LOW
+2026-12-07T21:12:19+00:00,FORM_144,YUMC,"Yum China Holdings, Inc.",proposed sale $3.08M,3075196,,https://www.sec.gov/Archives/edgar/data/1685864/000162828026077702/0001628280-26-077702-index.htm,LOW
+2026-12-07T21:12:20+00:00,FORM_144,MGNI,"MAGNITE, INC.",proposed sale $392K,392301,,https://www.sec.gov/Archives/edgar/data/1595974/000195004726011954/0001950047-26-011954-index.htm,LOW
+2026-12-07T21:12:21+00:00,FORM_144,ARQT,"Arcutis Biotherapeutics, Inc.",proposed sale $291K,290762,,https://www.sec.gov/Archives/edgar/data/1787306/000162828026077699/0001628280-26-077699-index.htm,LOW
+2026-12-07T21:12:22+00:00,FORM_144,IBEX,IBEX Limited,proposed sale $1.22M,1215557,,https://www.sec.gov/Archives/edgar/data/1720420/000197449426000368/0001974494-26-000368-index.htm,LOW
