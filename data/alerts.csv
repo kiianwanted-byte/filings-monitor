@@ -10135,3 +10135,8 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T22:07:01+00:00,STAKE_13G,,Streeterville Capital LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1851416/000185141626000036/0001851416-26-000036-index.htm,LOW
 2026-12-07T22:11:48+00:00,FORM_144,AMPL,"Amplitude, Inc.",proposed sale $52K,51700,,https://www.sec.gov/Archives/edgar/data/1883022/000195917326008655/0001959173-26-008655-index.htm,LOW
 2026-12-07T22:11:49+00:00,FORM_144,ZG,"ZILLOW GROUP, INC.",proposed sale $51K,51146,,https://www.sec.gov/Archives/edgar/data/2155008/000192109426001296/0001921094-26-001296-index.htm,LOW
+2026-12-07T22:16:51+00:00,FORM_144,BLND,"Blend Labs, Inc.",proposed sale $25K,25048,,https://www.sec.gov/Archives/edgar/data/1870974/000192109426001297/0001921094-26-001297-index.htm,LOW
+2026-12-07T22:16:52+00:00,FORM_144,KIDS,ORTHOPEDIATRICS CORP,proposed sale $498K,497723,,https://www.sec.gov/Archives/edgar/data/1425450/000197248126000318/0001972481-26-000318-index.htm,LOW
+2026-12-07T22:16:52+00:00,FORM_144,FLYW,Flywire Corporation,proposed sale $294K,294491,,https://www.sec.gov/Archives/edgar/data/1862133/000196858226001228/0001968582-26-001228-index.htm,LOW
+2026-12-07T22:16:52+00:00,STAKE_13G,,WIRED PONTOONS INC.,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2168956/000110465926135281/0001104659-26-135281-index.htm,LOW
+2026-12-07T22:16:53+00:00,STAKE_13D,,"PBT Land & Minerals, Inc.","PBT Land & Minerals, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/2142855/000110465926135279/0001104659-26-135279-index.htm,LOW
