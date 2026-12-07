@@ -10023,3 +10023,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T19:34:20+00:00,STAKE_13G,,"Health In Tech, Inc.","Health In Tech, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/2019505/000093583626000667/0000935836-26-000667-index.htm,LOW
 2026-12-07T19:34:20+00:00,STAKE_13G,,Bellevue Group AG,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1674546/000110465926135142/0001104659-26-135142-index.htm,LOW
 2026-12-07T19:46:57+00:00,FORM_144,WMB,"WILLIAMS COMPANIES, INC.",proposed sale $948K,948221,,https://www.sec.gov/Archives/edgar/data/1917558/000195917326008629/0001959173-26-008629-index.htm,LOW
+2026-12-07T19:56:40+00:00,INSIDER_CLUSTER,TISI,TEAM INC,Roeder Clinton William $841K,840697,20,https://www.sec.gov/Archives/edgar/data/2141866/000214186626000008/0002141866-26-000008-index.htm,HIGH
+2026-12-07T19:56:41+00:00,FORM_144,SGHT,"Sight Sciences, Inc.",proposed sale $194K,193500,,https://www.sec.gov/Archives/edgar/data/1870825/000195917326008630/0001959173-26-008630-index.htm,LOW
