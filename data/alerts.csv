@@ -10151,3 +10151,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T22:46:53+00:00,FORM_144,BSRR,SIERRA BANCORP,proposed sale $1.52M,1523545,,https://www.sec.gov/Archives/edgar/data/1168759/000197248126000319/0001972481-26-000319-index.htm,LOW
 2026-12-07T22:51:41+00:00,FORM_144,DLTR,"DOLLAR TREE, INC.",proposed sale $306K,305600,,https://www.sec.gov/Archives/edgar/data/2086734/000192109426001299/0001921094-26-001299-index.htm,LOW
 2026-12-07T22:56:58+00:00,FORM_144,BCPC,BALCHEM CORP,proposed sale $4.14M,4142257,,https://www.sec.gov/Archives/edgar/data/1378228/000192109426001300/0001921094-26-001300-index.htm,LOW
+2026-12-07T23:01:51+00:00,FORM_144,EBC,"Eastern Bankshares, Inc.",proposed sale $68.04M,68042700,,https://www.sec.gov/Archives/edgar/data/2166535/000197248126000320/0001972481-26-000320-index.htm,MEDIUM
+2026-12-07T23:01:52+00:00,FORM_144,BCPC,BALCHEM CORP,proposed sale $671K,670901,,https://www.sec.gov/Archives/edgar/data/1908271/000192109426001301/0001921094-26-001301-index.htm,LOW
+2026-12-07T23:01:53+00:00,STAKE_13G,,"ATW Partners Opportunities Management, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1947975/000194797526000032/0001947975-26-000032-index.htm,LOW
