@@ -10043,3 +10043,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T20:51:47+00:00,INSIDER_CLUSTER,BPRE,Bluerock Private Real Estate Fund,KAMFAR RAMIN $1.94M,1940495,4,https://www.sec.gov/Archives/edgar/data/1551047/000139834426021490/0001398344-26-021490-index.htm,HIGH
 2026-12-07T20:51:49+00:00,FORM_144,SBGI,"Sinclair, Inc.",proposed sale $608K,608260,,https://www.sec.gov/Archives/edgar/data/1971213/000194984626000708/0001949846-26-000708-index.htm,LOW
 2026-12-07T20:56:39+00:00,FORM_144,QNST,"QUINSTREET, INC",proposed sale $75K,74675,,https://www.sec.gov/Archives/edgar/data/1563458/000195917326008639/0001959173-26-008639-index.htm,LOW
+2026-12-07T21:01:51+00:00,FORM_144,WMB,"WILLIAMS COMPANIES, INC.",proposed sale $2.15M,2147652,,https://www.sec.gov/Archives/edgar/data/1757747/000195917326008641/0001959173-26-008641-index.htm,LOW
+2026-12-07T21:01:51+00:00,FORM_144,BVFL,"BV Financial, Inc.",proposed sale $4K,4086,,https://www.sec.gov/Archives/edgar/data/1987205/000195917326008640/0001959173-26-008640-index.htm,LOW
+2026-12-07T21:01:52+00:00,FORM_144,BATRA,Atlanta Braves Holdings Inc.,proposed sale $826K,825606,,https://www.sec.gov/Archives/edgar/data/1958140/000196922326001252/0001969223-26-001252-index.htm,LOW
+2026-12-07T21:01:52+00:00,STAKE_13G,,Frappier Marco,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2168795/000110465926135211/0001104659-26-135211-index.htm,LOW
