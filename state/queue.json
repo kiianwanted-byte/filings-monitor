@@ -1,13 +1,13 @@
 [
 {
-"key": "4|0001315098-26-000223",
+"key": "4|0001114446-26-008555",
 "form": "4",
-"accession": "0001315098-26-000223",
-"company": "Baszucki David",
-"cik": "0001834991",
-"link": "https://www.sec.gov/Archives/edgar/data/1834991/000131509826000223/0001315098-26-000223-index.htm",
+"accession": "0001114446-26-008555",
+"company": "UBS AG",
+"cik": "0001114446",
+"link": "https://www.sec.gov/Archives/edgar/data/1114446/000111444626008555/0001114446-26-008555-index.htm",
 "filed": "2026-12-08",
-"actual_form": "4",
+"actual_form": "424B2",
 "tries": 1
 }
 ]
