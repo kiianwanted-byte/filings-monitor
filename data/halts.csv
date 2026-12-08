@@ -485,3 +485,4 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-08T15:31:40+00:00,RYDE,Ryde Group Ltd. Class A Ordinary Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",10:26:24.716 12/08/2026,,AMEX,no
 2026-12-08T16:01:46+00:00,TNUK,Tortoise Nuclear Renaissance ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",10:58:35.153 12/08/2026,,NYSE Arca,no
 2026-12-08T16:36:44+00:00,RYDE,Ryde Group Ltd. Class A Ordinary Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",11:32:36.483 12/08/2026,,AMEX,no
+2026-12-08T17:06:37+00:00,BTCK,7RCC Spot Bitcoin and Carbon Credit Futures ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",12:05:30.306 12/08/2026,,NYSE Arca,no
