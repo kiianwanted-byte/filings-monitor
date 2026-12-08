@@ -10220,3 +10220,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T18:51:49+00:00,FORM_144,CON,"Concentra Group Holdings Parent, Inc.",proposed sale $137K,136791,,https://www.sec.gov/Archives/edgar/data/2029835/000195917326008666/0001959173-26-008666-index.htm,LOW
 2026-12-08T18:56:33+00:00,FORM_144,TGT,TARGET CORP,proposed sale $442K,442459,,https://www.sec.gov/Archives/edgar/data/2110401/000195917326008667/0001959173-26-008667-index.htm,LOW
 2026-12-08T19:01:56+00:00,FORM_144,AXTI,AXT INC,proposed sale $118K,117705,,https://www.sec.gov/Archives/edgar/data/1268534/000194984626000712/0001949846-26-000712-index.htm,LOW
+2026-12-08T19:06:36+00:00,INSIDER_CLUSTER,AUGO,Aura Minerals Inc.,Sousa Mauad Bruno $3.53M,3528499,1,https://www.sec.gov/Archives/edgar/data/2117905/000211790526000060/0002117905-26-000060-index.htm,HIGH
+2026-12-08T19:06:39+00:00,FORM_144,LIF,"Life360, Inc.",proposed sale $2.16M,2158195,,https://www.sec.gov/Archives/edgar/data/1932498/000195917326008668/0001959173-26-008668-index.htm,LOW
