@@ -481,3 +481,5 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-08T15:11:40+00:00,MANU,Manchester United Ltd. Class A Ordinary Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",10:06:43.010 12/08/2026,,NYSE,no
 2026-12-08T15:21:31+00:00,MYND,"Mynd.ai, Inc. American Depositary Shares, each representing ",M,"Volatility pause, single stock (NYSE or other exchange listed)",10:18:14.203 12/08/2026,,AMEX,no
 2026-12-08T15:26:32+00:00,DRMA,Dermata Therapeutics Cs,T3,News and resumption times,09:55:00.000 12/08/2026,10:40 ET 8 Dec (23:40 SGT),NASDAQ,no
+2026-12-08T15:31:40+00:00,LANV,Lanvin Group Holdings Limited Ordinary Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",10:29:10.623 12/08/2026,,NYSE,no
+2026-12-08T15:31:40+00:00,RYDE,Ryde Group Ltd. Class A Ordinary Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",10:26:24.716 12/08/2026,,AMEX,no
