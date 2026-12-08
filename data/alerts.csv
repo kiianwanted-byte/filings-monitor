@@ -10198,3 +10198,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T02:56:46+00:00,FORM_144,LB,LandBridge Corporation,proposed sale $121.61M,121605000,,https://www.sec.gov/Archives/edgar/data/2029175/000119312526490122/0001193125-26-490122-index.htm,MEDIUM
 2026-12-08T11:07:01+00:00,FORM_144,ALMR,"Alamar Biosciences, Inc.",proposed sale $195K,195419,,https://www.sec.gov/Archives/edgar/data/2104204/000119312526490193/0001193125-26-490193-index.htm,LOW
 2026-12-08T11:07:02+00:00,STAKE_13G,,CHAN KAI FUNG,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2168648/000149315226055738/0001493152-26-055738-index.htm,LOW
+2026-12-08T11:11:47+00:00,FORM_144,CHKP,CHECK POINT SOFTWARE TECHNOLOGIES LTD,proposed sale $2.33M,2331660,,https://www.sec.gov/Archives/edgar/data/2162025/000197640826001033/0001976408-26-001033-index.htm,LOW
+2026-12-08T11:11:47+00:00,STAKE_13G,,CHAN KAI SANG,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2168651/000149315226055743/0001493152-26-055743-index.htm,LOW
