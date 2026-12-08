@@ -10255,3 +10255,12 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T21:07:03+00:00,FORM_144,EW,Edwards Lifesciences Corp,proposed sale $509K,509310,,https://www.sec.gov/Archives/edgar/data/1235408/000192109426001303/0001921094-26-001303-index.htm,LOW
 2026-12-08T21:07:04+00:00,STAKE_13G,,Claritev Corp,Claritev Corp (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1793229/000159588826000177/0001595888-26-000177-index.htm,LOW
 2026-12-08T21:07:04+00:00,STAKE_13G,,CASTLE BIOSCIENCES INC,CASTLE BIOSCIENCES INC (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1447362/000110465926135576/0001104659-26-135576-index.htm,LOW
+2026-12-08T21:11:42+00:00,FORM_144,BSM,"BLACK STONE MINERALS, L.P.",proposed sale $336K,335560,,https://www.sec.gov/Archives/edgar/data/1621434/000195004726011999/0001950047-26-011999-index.htm,LOW
+2026-12-08T21:11:42+00:00,FORM_144,PWP,PERELLA WEINBERG PARTNERS,proposed sale $896K,896487,,https://www.sec.gov/Archives/edgar/data/1867859/000195004726011998/0001950047-26-011998-index.htm,LOW
+2026-12-08T21:11:42+00:00,FORM_144,NSP,"INSPERITY, INC.",proposed sale $512K,512237,,https://www.sec.gov/Archives/edgar/data/1055604/000195917326008685/0001959173-26-008685-index.htm,LOW
+2026-12-08T21:11:43+00:00,FORM_144,QNST,"QUINSTREET, INC",proposed sale $139K,138796,,https://www.sec.gov/Archives/edgar/data/1563458/000195917326008684/0001959173-26-008684-index.htm,LOW
+2026-12-08T21:11:43+00:00,FORM_144,ULTA,"Ulta Beauty, Inc.",proposed sale $537K,536800,,https://www.sec.gov/Archives/edgar/data/1411457/000192109426001309/0001921094-26-001309-index.htm,LOW
+2026-12-08T21:11:44+00:00,FORM_144,INSW,"INTERNATIONAL SEAWAYS, INC.",proposed sale $338K,338336,,https://www.sec.gov/Archives/edgar/data/1679049/000195004726011997/0001950047-26-011997-index.htm,LOW
+2026-12-08T21:11:44+00:00,FORM_144,ULTA,"Ulta Beauty, Inc.",proposed sale $3.79M,3785955,,https://www.sec.gov/Archives/edgar/data/1866021/000192109426001308/0001921094-26-001308-index.htm,LOW
+2026-12-08T21:11:45+00:00,STAKE_13G,,Helus Pharma Inc.,Helus Pharma Inc. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1833141/000091957426008389/0000919574-26-008389-index.htm,LOW
+2026-12-08T21:11:45+00:00,STAKE_13G,,Managed Portfolio Series,Managed Portfolio Series (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1511699/000089706926002033/0000897069-26-002033-index.htm,LOW
