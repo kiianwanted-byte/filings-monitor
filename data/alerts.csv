@@ -10163,3 +10163,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T00:01:37+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $428K,428105,,https://www.sec.gov/Archives/edgar/data/2137290/000213729026000001/0002137290-26-000001-index.htm,LOW
 2026-12-08T00:01:38+00:00,FORM_144,EXR,"Extra Space Storage, Inc.",proposed sale $948K,947798,,https://www.sec.gov/Archives/edgar/data/1537959/000196858226001232/0001968582-26-001232-index.htm,LOW
 2026-12-08T00:01:39+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.24M,1243289,,https://www.sec.gov/Archives/edgar/data/2135147/000213514726000018/0002135147-26-000018-index.htm,LOW
+2026-12-08T00:06:48+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $64K,63573,,https://www.sec.gov/Archives/edgar/data/2137243/000213724326000005/0002137243-26-000005-index.htm,LOW
+2026-12-08T00:06:48+00:00,FORM_144,SYM,Symbotic Inc.,proposed sale $222K,221700,,https://www.sec.gov/Archives/edgar/data/1837240/000195824426000778/0001958244-26-000778-index.htm,LOW
