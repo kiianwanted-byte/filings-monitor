@@ -469,3 +469,4 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-08T03:50:27+00:00,OMSW,,M1,Corporate action,20:55:00.010 12/07/2026,,NASDAQ,no
 2026-12-08T03:50:27+00:00,APRE,"Aprea Therapeutics, Inc. CS",M1,Corporate action,20:55:00.010 12/07/2026,,NASDAQ,no
 2026-12-08T03:50:27+00:00,KRSA,Korsana Biosciences Ord Shs,M1,Corporate action,20:55:00.080 12/07/2026,,NASDAQ,no
+2026-12-08T14:01:43+00:00,IMUX,Immunic Inc Cmn Stk,T3,News and resumption times,06:55:00.000 12/08/2026,07:30 ET 8 Dec (20:30 SGT),NASDAQ,no
