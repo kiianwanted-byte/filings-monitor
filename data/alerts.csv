@@ -10185,3 +10185,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T00:51:45+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $2K,2338,,https://www.sec.gov/Archives/edgar/data/2126748/000212674826000020/0002126748-26-000020-index.htm,LOW
 2026-12-08T00:51:45+00:00,STAKE_13G,,Lion Group Holding Ltd,Lion Group Holding Ltd (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1806524/000119380526001578/0001193805-26-001578-index.htm,LOW
 2026-12-08T00:51:46+00:00,STAKE_13G,,Day John M.,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2168136/000216813626000002/0002168136-26-000002-index.htm,LOW
+2026-12-08T00:56:57+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $257K,257106,,https://www.sec.gov/Archives/edgar/data/2126744/000212674426000026/0002126744-26-000026-index.htm,LOW
+2026-12-08T00:56:58+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $308K,308428,,https://www.sec.gov/Archives/edgar/data/2126744/000212674426000025/0002126744-26-000025-index.htm,LOW
