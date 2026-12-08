@@ -10168,3 +10168,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T00:12:01+00:00,INSIDER_CLUSTER,GLXY,Galaxy Digital Inc.,Novogratz Michael $2.00M,2003840,0,https://www.sec.gov/Archives/edgar/data/1912562/000138061526000022/0001380615-26-000022-index.htm,HIGH
 2026-12-08T00:12:03+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $2.06M,2056832,,https://www.sec.gov/Archives/edgar/data/2135135/000213513526000020/0002135135-26-000020-index.htm,LOW
 2026-12-08T00:12:04+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $352K,352402,,https://www.sec.gov/Archives/edgar/data/2135137/000213513726000022/0002135137-26-000022-index.htm,LOW
+2026-12-08T00:16:47+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $137K,136851,,https://www.sec.gov/Archives/edgar/data/2135151/000213515126000015/0002135151-26-000015-index.htm,LOW
