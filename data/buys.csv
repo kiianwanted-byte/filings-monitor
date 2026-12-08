@@ -3752,3 +3752,5 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-08T14:01:52+00:00,2026-09-03,PMHS,"Polomar Health Services, Inc.",HORNIG GEORGE,"Director, Executive Chairman",42502,0.22,9350,NEW,0001493152-26-055778
 2026-12-08T14:16:37+00:00,2026-12-04,GAIA,"GAIA, INC",Sutherland Paul Howard,Director,1794,1.19,2135,0.4,0001193125-26-490307
 2026-12-08T15:36:58+00:00,2026-12-07,,"Fundrise Income Real Estate Fund, LLC",Hall Bjorn,Secretary and CCO,98,10.13,1000,6.4,0001435109-26-000175
+2026-12-08T16:31:57+00:00,2026-07-12,BMN,BlackRock 2037 Municipal Target Term Trust,BANK OF AMERICA CORP /DE/,10% owner,1000,22.17,22172,NEW,0000070858-26-000624
+2026-12-08T16:31:58+00:00,2026-12-07,,"Fundrise Real Estate Interval Fund, LLC",Booth Richard Whitaker,,41,11.91,499,0.7,0001435109-26-000176
