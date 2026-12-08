@@ -10172,3 +10172,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T00:21:42+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.16M,1162050,,https://www.sec.gov/Archives/edgar/data/2126755/000212675526000019/0002126755-26-000019-index.htm,LOW
 2026-12-08T00:21:42+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $5K,4951,,https://www.sec.gov/Archives/edgar/data/2126756/000212675626000010/0002126756-26-000010-index.htm,LOW
 2026-12-08T00:21:43+00:00,FORM_144,ARXS,"ARXIS, INC.",proposed sale $1.29M,1287500,,https://www.sec.gov/Archives/edgar/data/2126584/000195824426000779/0001958244-26-000779-index.htm,LOW
+2026-12-08T00:26:51+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.07M,1072454,,https://www.sec.gov/Archives/edgar/data/2126753/000212675326000017/0002126753-26-000017-index.htm,LOW
+2026-12-08T00:26:52+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $162K,162447,,https://www.sec.gov/Archives/edgar/data/2126754/000212675426000011/0002126754-26-000011-index.htm,LOW
+2026-12-08T00:26:52+00:00,STAKE_13G,,Richards Bruce J,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1983069/000149315226055721/0001493152-26-055721-index.htm,LOW
