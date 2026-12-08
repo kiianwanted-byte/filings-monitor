@@ -10193,3 +10193,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T01:46:48+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $94K,93984,,https://www.sec.gov/Archives/edgar/data/2135151/000213515126000016/0002135151-26-000016-index.htm,LOW
 2026-12-08T02:01:41+00:00,INSIDER_BUY,ABTC,American Bitcoin Corp.,Mateen Justin $2.12M,2119018,4,https://www.sec.gov/Archives/edgar/data/1755953/000119312526490050/0001193125-26-490050-index.htm,MEDIUM
 2026-12-08T02:06:29+00:00,STAKE_13D,,American Bitcoin Corp.,American Bitcoin Corp. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1755953/000119312526490053/0001193125-26-490053-index.htm,LOW
+2026-12-08T02:41:33+00:00,FORM_144,FNRN,FIRST NORTHERN COMMUNITY BANCORP,proposed sale $42K,42175,,https://www.sec.gov/Archives/edgar/data/1700166/000143774926039090/0001437749-26-039090-index.htm,LOW
