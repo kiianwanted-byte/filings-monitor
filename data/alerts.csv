@@ -10215,3 +10215,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T17:51:38+00:00,FORM_144,IBP,INSTALLED BUILDING PRODUCTS INC,proposed sale $1.58M,1575007,,https://www.sec.gov/Archives/edgar/data/1732519/000162828026077882/0001628280-26-077882-index.htm,LOW
 2026-12-08T17:56:42+00:00,FORM_144,TPCS,TECHPRECISION CORP,proposed sale $750K,750000,,https://www.sec.gov/Archives/edgar/data/1496771/000196530126000197/0001965301-26-000197-index.htm,LOW
 2026-12-08T18:22:03+00:00,FORM_144,CZR,"Caesars Entertainment, Inc.",proposed sale $17K,16550,,https://www.sec.gov/Archives/edgar/data/1590895/000194984626000711/0001949846-26-000711-index.htm,LOW
+2026-12-08T18:32:12+00:00,FORM_144,TGT,TARGET CORP,proposed sale $6.67M,6675000,,https://www.sec.gov/Archives/edgar/data/1288709/000128870926000022/0001288709-26-000022-index.htm,LOW
