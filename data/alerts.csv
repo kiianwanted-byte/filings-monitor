@@ -10316,3 +10316,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T21:47:00+00:00,STAKE_13G,,Helena Special Situations 1 Ltd,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2169255/000121390026127708/0001213900-26-127708-index.htm,LOW
 2026-12-08T21:47:00+00:00,STAKE_13G,,Rainier Acquisition Corp,Rainier Acquisition Corp (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2147219/000117266126005487/0001172661-26-005487-index.htm,LOW
 2026-12-08T21:47:00+00:00,STAKE_13G,,Averin Capital Acquisition Corp.,Averin Capital Acquisition Corp. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2096900/000176739326000025/0001767393-26-000025-index.htm,LOW
+2026-12-08T21:51:42+00:00,FORM_144,IPAR,INTERPARFUMS INC,proposed sale $419K,419310,,https://www.sec.gov/Archives/edgar/data/1990664/000197407826000437/0001974078-26-000437-index.htm,LOW
+2026-12-08T21:51:42+00:00,FORM_144,BFLY,"Butterfly Network, Inc.",proposed sale $1.42M,1420000,,https://www.sec.gov/Archives/edgar/data/1804176/000197415826000121/0001974158-26-000121-index.htm,LOW
