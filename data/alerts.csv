@@ -10209,3 +10209,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T15:51:37+00:00,FORM_144,ALL,ALLSTATE CORP,proposed sale $74K,73713,,https://www.sec.gov/Archives/edgar/data/1959476/000195917326008661/0001959173-26-008661-index.htm,LOW
 2026-12-08T15:56:36+00:00,FORM_144,PHR,"Phreesia, Inc.",proposed sale $20K,20298,,https://www.sec.gov/Archives/edgar/data/2027089/000195917326008662/0001959173-26-008662-index.htm,LOW
 2026-12-08T17:06:59+00:00,FORM_144,NXST,"NEXSTAR MEDIA GROUP, INC.",proposed sale $583K,583491,,https://www.sec.gov/Archives/edgar/data/1418459/000195917326008663/0001959173-26-008663-index.htm,LOW
+2026-12-08T17:11:48+00:00,INSIDER_BUY,ESE,ESCO TECHNOLOGIES INC,Abson Jeremy $394K,394275,1,https://www.sec.gov/Archives/edgar/data/1783201/000178320126000008/0001783201-26-000008-index.htm,MEDIUM
