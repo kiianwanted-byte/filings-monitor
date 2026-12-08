@@ -10160,3 +10160,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-07T23:36:48+00:00,FORM_144,BCPC,BALCHEM CORP,proposed sale $218K,217958,,https://www.sec.gov/Archives/edgar/data/1305182/000197248126000321/0001972481-26-000321-index.htm,LOW
 2026-12-07T23:51:46+00:00,INSIDER_CLUSTER,GAM,GENERAL AMERICAN INVESTORS CO INC,Stark Eugene S $216K,216500,0,https://www.sec.gov/Archives/edgar/data/1315319/000004041726000059/0000040417-26-000059-index.htm,HIGH
 2026-12-07T23:56:36+00:00,FORM_144,CSTL,"Castle Biosciences, Inc.",proposed sale $533K,533340,,https://www.sec.gov/Archives/edgar/data/1856542/000195824426000777/0001958244-26-000777-index.htm,LOW
+2026-12-08T00:01:37+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $428K,428105,,https://www.sec.gov/Archives/edgar/data/2137290/000213729026000001/0002137290-26-000001-index.htm,LOW
+2026-12-08T00:01:38+00:00,FORM_144,EXR,"Extra Space Storage, Inc.",proposed sale $948K,947798,,https://www.sec.gov/Archives/edgar/data/1537959/000196858226001232/0001968582-26-001232-index.htm,LOW
+2026-12-08T00:01:39+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.24M,1243289,,https://www.sec.gov/Archives/edgar/data/2135147/000213514726000018/0002135147-26-000018-index.htm,LOW
