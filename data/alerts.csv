@@ -10179,3 +10179,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T00:36:37+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $297K,296608,,https://www.sec.gov/Archives/edgar/data/2126752/000212675226000036/0002126752-26-000036-index.htm,LOW
 2026-12-08T00:36:38+00:00,STAKE_13D,,"Condire Management, LP",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1847739/000110465926135349/0001104659-26-135349-index.htm,LOW
 2026-12-08T00:41:41+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $46K,45826,,https://www.sec.gov/Archives/edgar/data/2126751/000212675126000020/0002126751-26-000020-index.htm,LOW
+2026-12-08T00:46:47+00:00,FORM_144,FLYW,Flywire Corporation,proposed sale $2.65M,2653875,,https://www.sec.gov/Archives/edgar/data/1862130/000195824426000780/0001958244-26-000780-index.htm,LOW
+2026-12-08T00:46:47+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $172K,172023,,https://www.sec.gov/Archives/edgar/data/2135154/000213515426000009/0002135154-26-000009-index.htm,LOW
+2026-12-08T00:46:47+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $8K,8365,,https://www.sec.gov/Archives/edgar/data/2126751/000212675126000021/0002126751-26-000021-index.htm,LOW
