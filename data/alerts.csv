@@ -10341,3 +10341,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T22:57:10+00:00,FORM_144,RBRK,"Rubrik, Inc.",proposed sale $7.68M,7678539,,https://www.sec.gov/Archives/edgar/data/2019143/000195824426000782/0001958244-26-000782-index.htm,LOW
 2026-12-08T23:01:47+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $158K,157923,,https://www.sec.gov/Archives/edgar/data/2126744/000212674426000027/0002126744-26-000027-index.htm,LOW
 2026-12-08T23:06:43+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $19K,19121,,https://www.sec.gov/Archives/edgar/data/2152878/000215287826000012/0002152878-26-000012-index.htm,LOW
+2026-12-08T23:11:33+00:00,INSIDER_BUY,ARKR,ARK RESTAURANTS CORP,SATTERFIELD THOMAS A JR $325K,324657,4,https://www.sec.gov/Archives/edgar/data/1132317/000110465926135655/0001104659-26-135655-index.htm,MEDIUM
