@@ -10264,3 +10264,10 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T21:11:44+00:00,FORM_144,ULTA,"Ulta Beauty, Inc.",proposed sale $3.79M,3785955,,https://www.sec.gov/Archives/edgar/data/1866021/000192109426001308/0001921094-26-001308-index.htm,LOW
 2026-12-08T21:11:45+00:00,STAKE_13G,,Helus Pharma Inc.,Helus Pharma Inc. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1833141/000091957426008389/0000919574-26-008389-index.htm,LOW
 2026-12-08T21:11:45+00:00,STAKE_13G,,Managed Portfolio Series,Managed Portfolio Series (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1511699/000089706926002033/0000897069-26-002033-index.htm,LOW
+2026-12-08T21:17:08+00:00,FORM_144,HPE,HEWLETT PACKARD ENTERPRISE COMPANY,proposed sale $4.92M,4919730,,https://www.sec.gov/Archives/edgar/data/1656326/000162828026077934/0001628280-26-077934-index.htm,LOW
+2026-12-08T21:17:09+00:00,FORM_144,H,HYATT HOTELS CORPORATION,proposed sale $1.06M,1056315,,https://www.sec.gov/Archives/edgar/data/1610669/000195004726012001/0001950047-26-012001-index.htm,LOW
+2026-12-08T21:17:10+00:00,FORM_144,RBA,RB GLOBAL INC.,proposed sale $2.36M,2355112,,https://www.sec.gov/Archives/edgar/data/1811969/000195917326008687/0001959173-26-008687-index.htm,LOW
+2026-12-08T21:17:10+00:00,FORM_144,LOB,"Live Oak Bancshares, Inc.",proposed sale $307K,306651,,https://www.sec.gov/Archives/edgar/data/1462120/000195917326008686/0001959173-26-008686-index.htm,LOW
+2026-12-08T21:17:11+00:00,FORM_144,CRM,"Salesforce, Inc.",proposed sale $25.38M,25377261,,https://www.sec.gov/Archives/edgar/data/1294774/000162828026077932/0001628280-26-077932-index.htm,MEDIUM
+2026-12-08T21:17:13+00:00,FORM_144,AIZ,"ASSURANT, INC.",proposed sale $628K,628373,,https://www.sec.gov/Archives/edgar/data/1817079/000195004726012000/0001950047-26-012000-index.htm,LOW
+2026-12-08T21:17:14+00:00,FORM_144,TEVA,Teva Pharmaceutical Industries Limited,proposed sale $1.38M,1383182,,https://www.sec.gov/Archives/edgar/data/1998173/000162828026077930/0001628280-26-077930-index.htm,LOW
