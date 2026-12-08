@@ -10210,3 +10210,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T15:56:36+00:00,FORM_144,PHR,"Phreesia, Inc.",proposed sale $20K,20298,,https://www.sec.gov/Archives/edgar/data/2027089/000195917326008662/0001959173-26-008662-index.htm,LOW
 2026-12-08T17:06:59+00:00,FORM_144,NXST,"NEXSTAR MEDIA GROUP, INC.",proposed sale $583K,583491,,https://www.sec.gov/Archives/edgar/data/1418459/000195917326008663/0001959173-26-008663-index.htm,LOW
 2026-12-08T17:11:48+00:00,INSIDER_BUY,ESE,ESCO TECHNOLOGIES INC,Abson Jeremy $394K,394275,1,https://www.sec.gov/Archives/edgar/data/1783201/000178320126000008/0001783201-26-000008-index.htm,MEDIUM
+2026-12-08T17:21:48+00:00,FORM_144,SBLK,Star Bulk Carriers Corp.,proposed sale $285K,285000,,https://www.sec.gov/Archives/edgar/data/2005037/000200503726000017/0002005037-26-000017-index.htm,LOW
