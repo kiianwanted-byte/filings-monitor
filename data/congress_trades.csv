@@ -3605,3 +3605,7 @@ timestamp,chamber,member,ticker,asset,action,amount_low,amount_high,trade_date,f
 2026-12-07T14:51:50+00:00,House,Mike Kelly,,Massachusetts St Ser Go 5% due,BUY,50001,100000,2026-11-18,2026-12-04,16,MEDIUM,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf,GS
 2026-12-07T14:51:50+00:00,House,Mike Kelly,MCD,McDonald's Corporation Common,SELL,1001,15000,2026-11-12,2026-12-04,22,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037961.pdf,ST
 2026-12-07T14:51:50+00:00,House,Greg Steube,PNFP,"Pinnacle Financial Partners, Inc",SELL,15001,50000,2026-10-29,2026-12-04,36,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035057.pdf,ST
+2026-12-08T18:21:35+00:00,House,Daniel Goldman,TBLA,Taboola.com Ltd. - Ordinary Shares,SELL,1001,15000,2026-11-16,2026-12-07,21,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037942.pdf,ST
+2026-12-08T18:21:35+00:00,House,Carol Devine Miller,CVX,Chevron Corporation Common Stock,SELL (partial),15001,50000,2026-11-02,2026-12-07,35,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf,ST
+2026-12-08T18:21:35+00:00,House,Carol Devine Miller,EOG,"EOG Resources, Inc. Common Stock",SELL (partial),1001,15000,2026-11-02,2026-12-07,35,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf,ST
+2026-12-08T18:21:35+00:00,House,Carol Devine Miller,SPGI,S&P Global Inc. Common Stock,BUY,15001,50000,2026-11-02,2026-12-07,35,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037987.pdf,ST
