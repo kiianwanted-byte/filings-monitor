@@ -10232,3 +10232,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T20:11:36+00:00,FORM_144,CME,CME GROUP INC.,proposed sale $1.12M,1124762,,https://www.sec.gov/Archives/edgar/data/1811883/000194984626000714/0001949846-26-000714-index.htm,LOW
 2026-12-08T20:11:36+00:00,FORM_144,BIIB,BIOGEN INC.,proposed sale $447K,446600,,https://www.sec.gov/Archives/edgar/data/1973607/000195917326008673/0001959173-26-008673-index.htm,LOW
 2026-12-08T20:16:40+00:00,FORM_144,IPSC,"Century Therapeutics, Inc.",proposed sale $859,858,,https://www.sec.gov/Archives/edgar/data/1867305/000195917326008674/0001959173-26-008674-index.htm,LOW
+2026-12-08T20:21:50+00:00,FORM_144,PRCT,PROCEPT BioRobotics Corp,proposed sale $10K,9814,,https://www.sec.gov/Archives/edgar/data/2132820/000195917326008677/0001959173-26-008677-index.htm,LOW
+2026-12-08T20:21:51+00:00,FORM_144,MSTR,Strategy Inc,proposed sale $58K,57717,,https://www.sec.gov/Archives/edgar/data/1834012/000195917326008676/0001959173-26-008676-index.htm,LOW
+2026-12-08T20:21:51+00:00,FORM_144,IPSC,"Century Therapeutics, Inc.",proposed sale $407,407,,https://www.sec.gov/Archives/edgar/data/1867173/000195917326008675/0001959173-26-008675-index.htm,LOW
+2026-12-08T20:21:52+00:00,STAKE_13G,,Sterling Capital Management LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1329883/000139834426021588/0001398344-26-021588-index.htm,LOW
