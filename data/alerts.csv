@@ -10271,3 +10271,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T21:17:11+00:00,FORM_144,CRM,"Salesforce, Inc.",proposed sale $25.38M,25377261,,https://www.sec.gov/Archives/edgar/data/1294774/000162828026077932/0001628280-26-077932-index.htm,MEDIUM
 2026-12-08T21:17:13+00:00,FORM_144,AIZ,"ASSURANT, INC.",proposed sale $628K,628373,,https://www.sec.gov/Archives/edgar/data/1817079/000195004726012000/0001950047-26-012000-index.htm,LOW
 2026-12-08T21:17:14+00:00,FORM_144,TEVA,Teva Pharmaceutical Industries Limited,proposed sale $1.38M,1383182,,https://www.sec.gov/Archives/edgar/data/1998173/000162828026077930/0001628280-26-077930-index.htm,LOW
+2026-12-08T21:21:58+00:00,FORM_144,AMPL,"Amplitude, Inc.",proposed sale $1.98M,1978234,,https://www.sec.gov/Archives/edgar/data/1883022/000195917326008689/0001959173-26-008689-index.htm,LOW
+2026-12-08T21:21:59+00:00,FORM_144,OOMA,OOMA INC,proposed sale $10.66M,10658094,,https://www.sec.gov/Archives/edgar/data/1327688/000194984626000715/0001949846-26-000715-index.htm,LOW
+2026-12-08T21:21:59+00:00,FORM_144,CARL,"CARLSMED, INC.",proposed sale $251K,251441,,https://www.sec.gov/Archives/edgar/data/1794546/000195917326008688/0001959173-26-008688-index.htm,LOW
+2026-12-08T21:22:00+00:00,FORM_144,PCTY,PAYLOCITY HOLDING CORPORATION,proposed sale $190K,189745,,https://www.sec.gov/Archives/edgar/data/1591698/000195004726012002/0001950047-26-012002-index.htm,LOW
