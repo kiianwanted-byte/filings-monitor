@@ -10311,3 +10311,8 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T21:42:06+00:00,FORM_144,CENT,Central Garden & Pet Company,proposed sale $106K,106170,,https://www.sec.gov/Archives/edgar/data/1489054/000196858226001236/0001968582-26-001236-index.htm,LOW
 2026-12-08T21:42:06+00:00,FORM_144,LFST,"LifeStance Health Group, Inc.",proposed sale $313K,313311,,https://www.sec.gov/Archives/edgar/data/1845257/000195917326008691/0001959173-26-008691-index.htm,LOW
 2026-12-08T21:42:06+00:00,FORM_144,PDEX,PRO DEX INC,proposed sale $1.77M,1773750,,https://www.sec.gov/Archives/edgar/data/1058465/000196794026000062/0001967940-26-000062-index.htm,LOW
+2026-12-08T21:46:59+00:00,FORM_144,PCOR,"Procore Technologies, Inc.",proposed sale $6.58M,6581070,,https://www.sec.gov/Archives/edgar/data/1611052/000195824426000781/0001958244-26-000781-index.htm,LOW
+2026-12-08T21:46:59+00:00,FORM_144,LH,LABCORP HOLDINGS INC.,proposed sale $1.45M,1452162,,https://www.sec.gov/Archives/edgar/data/1805303/000195917326008692/0001959173-26-008692-index.htm,LOW
+2026-12-08T21:47:00+00:00,STAKE_13G,,Helena Special Situations 1 Ltd,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2169255/000121390026127708/0001213900-26-127708-index.htm,LOW
+2026-12-08T21:47:00+00:00,STAKE_13G,,Rainier Acquisition Corp,Rainier Acquisition Corp (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2147219/000117266126005487/0001172661-26-005487-index.htm,LOW
+2026-12-08T21:47:00+00:00,STAKE_13G,,Averin Capital Acquisition Corp.,Averin Capital Acquisition Corp. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2096900/000176739326000025/0001767393-26-000025-index.htm,LOW
