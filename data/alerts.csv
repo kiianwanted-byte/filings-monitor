@@ -10296,3 +10296,11 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T21:26:55+00:00,FORM_144,WDAY,"WORKDAY, INC.",proposed sale $586K,586496,,https://www.sec.gov/Archives/edgar/data/2060774/000195004726012004/0001950047-26-012004-index.htm,LOW
 2026-12-08T21:26:56+00:00,FORM_144,RBLX,Roblox Corporation,proposed sale $250K,250002,,https://www.sec.gov/Archives/edgar/data/1835037/000195004726012003/0001950047-26-012003-index.htm,LOW
 2026-12-08T21:26:57+00:00,FORM_144,SEIC,SEI INVESTMENTS CO,proposed sale $2.70M,2703768,,https://www.sec.gov/Archives/edgar/data/1059374/000192109426001310/0001921094-26-001310-index.htm,LOW
+2026-12-08T21:32:09+00:00,FORM_144,EVCM,EverCommerce Inc.,proposed sale $72K,72377,,https://www.sec.gov/Archives/edgar/data/1856906/000195917326008690/0001959173-26-008690-index.htm,LOW
+2026-12-08T21:32:09+00:00,FORM_144,FORM,"FormFactor, Inc.",proposed sale $69K,68823,,https://www.sec.gov/Archives/edgar/data/1660926/000195004726012027/0001950047-26-012027-index.htm,LOW
+2026-12-08T21:32:10+00:00,FORM_144,VRSN,"VERISIGN, INC.",proposed sale $3.56M,3557869,,https://www.sec.gov/Archives/edgar/data/1204816/000195004726012026/0001950047-26-012026-index.htm,LOW
+2026-12-08T21:32:11+00:00,FORM_144,WDAY,"WORKDAY, INC.",proposed sale $2.05M,2054280,,https://www.sec.gov/Archives/edgar/data/1444158/000195004726012025/0001950047-26-012025-index.htm,LOW
+2026-12-08T21:32:11+00:00,FORM_144,HRL,HORMEL FOODS CORPORATION,proposed sale $199K,198744,,https://www.sec.gov/Archives/edgar/data/1196024/000195004726012024/0001950047-26-012024-index.htm,LOW
+2026-12-08T21:32:12+00:00,FORM_144,GDYN,"GRID DYNAMICS HOLDINGS, INC.",proposed sale $448K,447818,,https://www.sec.gov/Archives/edgar/data/1805657/000195004726012023/0001950047-26-012023-index.htm,LOW
+2026-12-08T21:32:12+00:00,FORM_144,RSI,"Rush Street Interactive, Inc.",proposed sale $730K,729992,,https://www.sec.gov/Archives/edgar/data/1834345/000195004726012022/0001950047-26-012022-index.htm,LOW
+2026-12-08T21:32:13+00:00,FORM_144,RSI,"Rush Street Interactive, Inc.",proposed sale $620K,620497,,https://www.sec.gov/Archives/edgar/data/1834345/000195004726012021/0001950047-26-012021-index.htm,LOW
