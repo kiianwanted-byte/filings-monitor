@@ -10169,3 +10169,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T00:12:03+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $2.06M,2056832,,https://www.sec.gov/Archives/edgar/data/2135135/000213513526000020/0002135135-26-000020-index.htm,LOW
 2026-12-08T00:12:04+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $352K,352402,,https://www.sec.gov/Archives/edgar/data/2135137/000213513726000022/0002135137-26-000022-index.htm,LOW
 2026-12-08T00:16:47+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $137K,136851,,https://www.sec.gov/Archives/edgar/data/2135151/000213515126000015/0002135151-26-000015-index.htm,LOW
+2026-12-08T00:21:42+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.16M,1162050,,https://www.sec.gov/Archives/edgar/data/2126755/000212675526000019/0002126755-26-000019-index.htm,LOW
+2026-12-08T00:21:42+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $5K,4951,,https://www.sec.gov/Archives/edgar/data/2126756/000212675626000010/0002126756-26-000010-index.htm,LOW
+2026-12-08T00:21:43+00:00,FORM_144,ARXS,"ARXIS, INC.",proposed sale $1.29M,1287500,,https://www.sec.gov/Archives/edgar/data/2126584/000195824426000779/0001958244-26-000779-index.htm,LOW
