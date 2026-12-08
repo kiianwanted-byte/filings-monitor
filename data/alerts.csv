@@ -10343,3 +10343,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T23:06:43+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $19K,19121,,https://www.sec.gov/Archives/edgar/data/2152878/000215287826000012/0002152878-26-000012-index.htm,LOW
 2026-12-08T23:11:33+00:00,INSIDER_BUY,ARKR,ARK RESTAURANTS CORP,SATTERFIELD THOMAS A JR $325K,324657,4,https://www.sec.gov/Archives/edgar/data/1132317/000110465926135655/0001104659-26-135655-index.htm,MEDIUM
 2026-12-08T23:31:44+00:00,INSIDER_CLUSTER,TMS,Teamshares Inc,Shiiba Kevin Rikio $133K,132965,4,https://www.sec.gov/Archives/edgar/data/2134151/000162828026077984/0001628280-26-077984-index.htm,HIGH
+2026-12-08T23:36:51+00:00,INSIDER_BUY,,Keenova Therapeutics plc,"Silver Point Capital, L.P. $10.09M",10089000,4,https://www.sec.gov/Archives/edgar/data/1567892/000119312526491201/0001193125-26-491201-index.htm,LOW
+2026-12-08T23:36:52+00:00,FORM_144,ABT,ABBOTT LABORATORIES,proposed sale $4.10M,4098220,,https://www.sec.gov/Archives/edgar/data/1620564/000162056426000010/0001620564-26-000010-index.htm,LOW
+2026-12-08T23:36:53+00:00,FORM_144,QTWO,"Q2 Holdings, Inc.",proposed sale $638K,638204,,https://www.sec.gov/Archives/edgar/data/2059189/000141038426000066/0001410384-26-000066-index.htm,LOW
