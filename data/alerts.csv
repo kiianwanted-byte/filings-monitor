@@ -10182,3 +10182,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T00:46:47+00:00,FORM_144,FLYW,Flywire Corporation,proposed sale $2.65M,2653875,,https://www.sec.gov/Archives/edgar/data/1862130/000195824426000780/0001958244-26-000780-index.htm,LOW
 2026-12-08T00:46:47+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $172K,172023,,https://www.sec.gov/Archives/edgar/data/2135154/000213515426000009/0002135154-26-000009-index.htm,LOW
 2026-12-08T00:46:47+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $8K,8365,,https://www.sec.gov/Archives/edgar/data/2126751/000212675126000021/0002126751-26-000021-index.htm,LOW
+2026-12-08T00:51:45+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $2K,2338,,https://www.sec.gov/Archives/edgar/data/2126748/000212674826000020/0002126748-26-000020-index.htm,LOW
+2026-12-08T00:51:45+00:00,STAKE_13G,,Lion Group Holding Ltd,Lion Group Holding Ltd (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1806524/000119380526001578/0001193805-26-001578-index.htm,LOW
+2026-12-08T00:51:46+00:00,STAKE_13G,,Day John M.,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2168136/000216813626000002/0002168136-26-000002-index.htm,LOW
