@@ -10333,3 +10333,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T22:21:46+00:00,STAKE_13G,,Fourth Sail Capital LP,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1803158/000180315826000019/0001803158-26-000019-index.htm,LOW
 2026-12-08T22:47:00+00:00,FORM_144,CRVL,CORVEL CORPORATION,proposed sale $285K,285236,,https://www.sec.gov/Archives/edgar/data/2141901/000195004726012039/0001950047-26-012039-index.htm,LOW
 2026-12-08T22:47:01+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $6K,6429,,https://www.sec.gov/Archives/edgar/data/2126752/000212675226000037/0002126752-26-000037-index.htm,LOW
+2026-12-08T22:51:41+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $13K,12931,,https://www.sec.gov/Archives/edgar/data/2126751/000212675126000022/0002126751-26-000022-index.htm,LOW
