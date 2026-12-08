@@ -10241,3 +10241,17 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T20:51:56+00:00,FORM_144,SYM,Symbotic Class A,proposed sale $549K,548550,,https://www.sec.gov/Archives/edgar/data/1837240/000195917326008680/0001959173-26-008680-index.htm,LOW
 2026-12-08T20:56:46+00:00,FORM_144,SYM,Symbotic Inc.,proposed sale $549K,548550,,https://www.sec.gov/Archives/edgar/data/1837240/000195917326008681/0001959173-26-008681-index.htm,LOW
 2026-12-08T21:01:46+00:00,FORM_144,EW,Edwards Lifesciences Corp,proposed sale $20K,20400,,https://www.sec.gov/Archives/edgar/data/2022347/000192109426001302/0001921094-26-001302-index.htm,LOW
+2026-12-08T21:06:41+00:00,INSIDER_BUY,ATCH,"AtlasClear Holdings, Inc.",Patel Sandip I $500K,500000,4,https://www.sec.gov/Archives/edgar/data/1963088/000149315226055844/0001493152-26-055844-index.htm,MEDIUM
+2026-12-08T21:06:54+00:00,INSIDER_BUY,GLXY,Galaxy Digital Inc.,Novogratz Michael $4.02M,4017012,0,https://www.sec.gov/Archives/edgar/data/1912562/000138061526000025/0001380615-26-000025-index.htm,MEDIUM
+2026-12-08T21:06:58+00:00,FORM_144,BALL,BALL CORPORATION,proposed sale $576K,575547,,https://www.sec.gov/Archives/edgar/data/1724475/000195004726011996/0001950047-26-011996-index.htm,LOW
+2026-12-08T21:06:59+00:00,FORM_144,ULTA,"Ulta Beauty, Inc.",proposed sale $3.66M,3664425,,https://www.sec.gov/Archives/edgar/data/1932609/000192109426001307/0001921094-26-001307-index.htm,LOW
+2026-12-08T21:06:59+00:00,FORM_144,PINS,"PINTEREST, INC.",proposed sale $939K,938524,,https://www.sec.gov/Archives/edgar/data/1773914/000192109426001306/0001921094-26-001306-index.htm,LOW
+2026-12-08T21:07:00+00:00,FORM_144,DG,DOLLAR GENERAL CORPORATION,proposed sale $289K,288633,,https://www.sec.gov/Archives/edgar/data/2165658/000195004726011995/0001950047-26-011995-index.htm,LOW
+2026-12-08T21:07:01+00:00,FORM_144,STEP,STEPSTONE GROUP INC.,proposed sale $2.27M,2267605,,https://www.sec.gov/Archives/edgar/data/1822443/000195004726011994/0001950047-26-011994-index.htm,LOW
+2026-12-08T21:07:01+00:00,FORM_144,KNSA,"Kiniksa Pharmaceuticals International, plc",proposed sale $5.11M,5105531,,https://www.sec.gov/Archives/edgar/data/1835458/000192109426001305/0001921094-26-001305-index.htm,LOW
+2026-12-08T21:07:02+00:00,FORM_144,EW,Edwards Lifesciences Corp,proposed sale $194K,193555,,https://www.sec.gov/Archives/edgar/data/1991414/000192109426001304/0001921094-26-001304-index.htm,LOW
+2026-12-08T21:07:02+00:00,FORM_144,BETA,"BETA Technologies, Inc.",proposed sale $259K,259242,,https://www.sec.gov/Archives/edgar/data/2090083/000195917326008683/0001959173-26-008683-index.htm,LOW
+2026-12-08T21:07:03+00:00,FORM_144,SYM,Symbotic Inc.,proposed sale $549K,548550,,https://www.sec.gov/Archives/edgar/data/1837240/000195917326008682/0001959173-26-008682-index.htm,LOW
+2026-12-08T21:07:03+00:00,FORM_144,EW,Edwards Lifesciences Corp,proposed sale $509K,509310,,https://www.sec.gov/Archives/edgar/data/1235408/000192109426001303/0001921094-26-001303-index.htm,LOW
+2026-12-08T21:07:04+00:00,STAKE_13G,,Claritev Corp,Claritev Corp (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1793229/000159588826000177/0001595888-26-000177-index.htm,LOW
+2026-12-08T21:07:04+00:00,STAKE_13G,,CASTLE BIOSCIENCES INC,CASTLE BIOSCIENCES INC (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1447362/000110465926135576/0001104659-26-135576-index.htm,LOW
