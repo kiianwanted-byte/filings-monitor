@@ -10195,3 +10195,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T02:06:29+00:00,STAKE_13D,,American Bitcoin Corp.,American Bitcoin Corp. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1755953/000119312526490053/0001193125-26-490053-index.htm,LOW
 2026-12-08T02:41:33+00:00,FORM_144,FNRN,FIRST NORTHERN COMMUNITY BANCORP,proposed sale $42K,42175,,https://www.sec.gov/Archives/edgar/data/1700166/000143774926039090/0001437749-26-039090-index.htm,LOW
 2026-12-08T02:46:37+00:00,FORM_144,ASPI,ASP Isotopes Inc.,proposed sale $158K,157950,,https://www.sec.gov/Archives/edgar/data/1951275/000147793226007454/0001477932-26-007454-index.htm,LOW
+2026-12-08T02:56:46+00:00,FORM_144,LB,LandBridge Corporation,proposed sale $121.61M,121605000,,https://www.sec.gov/Archives/edgar/data/2029175/000119312526490122/0001193125-26-490122-index.htm,MEDIUM
