@@ -10207,3 +10207,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T15:41:44+00:00,FORM_144,HRB,H&R BLOCK INC,proposed sale $83K,82680,,https://www.sec.gov/Archives/edgar/data/1906564/000195917326008660/0001959173-26-008660-index.htm,LOW
 2026-12-08T15:46:52+00:00,FORM_144,LGCY,Legacy Education Inc.,proposed sale $128K,127500,,https://www.sec.gov/Archives/edgar/data/2034917/000194984626000710/0001949846-26-000710-index.htm,LOW
 2026-12-08T15:51:37+00:00,FORM_144,ALL,ALLSTATE CORP,proposed sale $74K,73713,,https://www.sec.gov/Archives/edgar/data/1959476/000195917326008661/0001959173-26-008661-index.htm,LOW
+2026-12-08T15:56:36+00:00,FORM_144,PHR,"Phreesia, Inc.",proposed sale $20K,20298,,https://www.sec.gov/Archives/edgar/data/2027089/000195917326008662/0001959173-26-008662-index.htm,LOW
