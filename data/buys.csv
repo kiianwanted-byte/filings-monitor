@@ -3736,3 +3736,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-08T00:12:01+00:00,2026-12-07,GLXY,Galaxy Digital Inc.,Novogratz Michael,"Director, Chief Executive Officer, 10% owner",202000,9.92,2003840,16.0,0001380615-26-000022
 2026-12-08T00:21:41+00:00,2026-12-04,API,"Agora, Inc.",Zhao Bin,"Director, Chief Executive Officer",77414,3.34,258614,3.0,0001193125-26-489991
 2026-12-08T00:26:50+00:00,2026-12-04,AMPX,"Amprius Technologies, Inc.",DIXON DONALD R,Director,50000,7.48,373995,13.9,0001045434-26-000011
+2026-12-08T01:21:44+00:00,2026-12-04,VENU,Venu Holding Corp,ROTH JAY W,"Director, CEO & Chairman, 10% owner",8000,1.25,10000,0.1,0001493152-26-055727
