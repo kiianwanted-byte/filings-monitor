@@ -10304,3 +10304,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T21:32:12+00:00,FORM_144,GDYN,"GRID DYNAMICS HOLDINGS, INC.",proposed sale $448K,447818,,https://www.sec.gov/Archives/edgar/data/1805657/000195004726012023/0001950047-26-012023-index.htm,LOW
 2026-12-08T21:32:12+00:00,FORM_144,RSI,"Rush Street Interactive, Inc.",proposed sale $730K,729992,,https://www.sec.gov/Archives/edgar/data/1834345/000195004726012022/0001950047-26-012022-index.htm,LOW
 2026-12-08T21:32:13+00:00,FORM_144,RSI,"Rush Street Interactive, Inc.",proposed sale $620K,620497,,https://www.sec.gov/Archives/edgar/data/1834345/000195004726012021/0001950047-26-012021-index.htm,LOW
+2026-12-08T21:36:58+00:00,FORM_144,GDYN,"GRID DYNAMICS HOLDINGS, INC.",proposed sale $63K,62987,,https://www.sec.gov/Archives/edgar/data/1805673/000195004726012028/0001950047-26-012028-index.htm,LOW
+2026-12-08T21:36:58+00:00,FORM_144,YOU,"Clear Secure, Inc.",proposed sale $26.32M,26320775,,https://www.sec.gov/Archives/edgar/data/1856314/000196858226001235/0001968582-26-001235-index.htm,MEDIUM
+2026-12-08T21:37:00+00:00,FORM_144,EW,Edwards Lifesciences Corp,proposed sale $537K,537151,,https://www.sec.gov/Archives/edgar/data/1740963/000192109426001312/0001921094-26-001312-index.htm,LOW
