@@ -10225,3 +10225,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T19:17:03+00:00,FORM_144,SBAC,SBA COMMUNICATIONS CORP,proposed sale $14.05M,14045499,,https://www.sec.gov/Archives/edgar/data/1106860/000194984626000713/0001949846-26-000713-index.htm,LOW
 2026-12-08T19:26:43+00:00,FORM_144,HRB,H&R BLOCK INC,proposed sale $209K,209438,,https://www.sec.gov/Archives/edgar/data/1854231/000195917326008669/0001959173-26-008669-index.htm,LOW
 2026-12-08T19:51:36+00:00,FORM_144,CFBK,CF BANKSHARES INC.,proposed sale $484K,483607,,https://www.sec.gov/Archives/edgar/data/1556891/000100027526000141/0001000275-26-000141-index.htm,LOW
+2026-12-08T19:56:58+00:00,FORM_144,LIF,"Life360, Inc.",proposed sale $388K,388282,,https://www.sec.gov/Archives/edgar/data/1932498/000195917326008671/0001959173-26-008671-index.htm,LOW
+2026-12-08T19:56:58+00:00,FORM_144,ROOT,"Root, Inc.",proposed sale $33K,32648,,https://www.sec.gov/Archives/edgar/data/2019852/000195917326008670/0001959173-26-008670-index.htm,LOW
