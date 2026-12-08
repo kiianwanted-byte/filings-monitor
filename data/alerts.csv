@@ -10219,3 +10219,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T18:36:37+00:00,FORM_144,NWL,NEWELL BRANDS INC.,proposed sale $492K,492228,,https://www.sec.gov/Archives/edgar/data/1782639/000195917326008665/0001959173-26-008665-index.htm,LOW
 2026-12-08T18:51:49+00:00,FORM_144,CON,"Concentra Group Holdings Parent, Inc.",proposed sale $137K,136791,,https://www.sec.gov/Archives/edgar/data/2029835/000195917326008666/0001959173-26-008666-index.htm,LOW
 2026-12-08T18:56:33+00:00,FORM_144,TGT,TARGET CORP,proposed sale $442K,442459,,https://www.sec.gov/Archives/edgar/data/2110401/000195917326008667/0001959173-26-008667-index.htm,LOW
+2026-12-08T19:01:56+00:00,FORM_144,AXTI,AXT INC,proposed sale $118K,117705,,https://www.sec.gov/Archives/edgar/data/1268534/000194984626000712/0001949846-26-000712-index.htm,LOW
