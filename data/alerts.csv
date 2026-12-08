@@ -10339,3 +10339,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T22:57:09+00:00,FORM_144,ESTC,ELASTIC N.V.,proposed sale $840K,840239,,https://www.sec.gov/Archives/edgar/data/1927549/000195004726012040/0001950047-26-012040-index.htm,LOW
 2026-12-08T22:57:09+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $2K,2342,,https://www.sec.gov/Archives/edgar/data/2126748/000212674826000021/0002126748-26-000021-index.htm,LOW
 2026-12-08T22:57:10+00:00,FORM_144,RBRK,"Rubrik, Inc.",proposed sale $7.68M,7678539,,https://www.sec.gov/Archives/edgar/data/2019143/000195824426000782/0001958244-26-000782-index.htm,LOW
+2026-12-08T23:01:47+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $158K,157923,,https://www.sec.gov/Archives/edgar/data/2126744/000212674426000027/0002126744-26-000027-index.htm,LOW
