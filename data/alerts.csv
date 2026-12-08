@@ -10334,3 +10334,8 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T22:47:00+00:00,FORM_144,CRVL,CORVEL CORPORATION,proposed sale $285K,285236,,https://www.sec.gov/Archives/edgar/data/2141901/000195004726012039/0001950047-26-012039-index.htm,LOW
 2026-12-08T22:47:01+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $6K,6429,,https://www.sec.gov/Archives/edgar/data/2126752/000212675226000037/0002126752-26-000037-index.htm,LOW
 2026-12-08T22:51:41+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $13K,12931,,https://www.sec.gov/Archives/edgar/data/2126751/000212675126000022/0002126751-26-000022-index.htm,LOW
+2026-12-08T22:57:05+00:00,INSIDER_CLUSTER,XBP,"XBP Global Holdings, Inc.","Gates Capital Management, Inc. $1.19M",1185062,4,https://www.sec.gov/Archives/edgar/data/1839530/000090266426004782/0000902664-26-004782-index.htm,HIGH
+2026-12-08T22:57:08+00:00,FORM_144,SN,"SharkNinja, Inc.",proposed sale $198.17M,198172500,,https://www.sec.gov/Archives/edgar/data/1987144/000196858226001238/0001968582-26-001238-index.htm,MEDIUM
+2026-12-08T22:57:09+00:00,FORM_144,ESTC,ELASTIC N.V.,proposed sale $840K,840239,,https://www.sec.gov/Archives/edgar/data/1927549/000195004726012040/0001950047-26-012040-index.htm,LOW
+2026-12-08T22:57:09+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $2K,2342,,https://www.sec.gov/Archives/edgar/data/2126748/000212674826000021/0002126748-26-000021-index.htm,LOW
+2026-12-08T22:57:10+00:00,FORM_144,RBRK,"Rubrik, Inc.",proposed sale $7.68M,7678539,,https://www.sec.gov/Archives/edgar/data/2019143/000195824426000782/0001958244-26-000782-index.htm,LOW
