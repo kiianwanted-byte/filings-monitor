@@ -10222,3 +10222,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T19:01:56+00:00,FORM_144,AXTI,AXT INC,proposed sale $118K,117705,,https://www.sec.gov/Archives/edgar/data/1268534/000194984626000712/0001949846-26-000712-index.htm,LOW
 2026-12-08T19:06:36+00:00,INSIDER_CLUSTER,AUGO,Aura Minerals Inc.,Sousa Mauad Bruno $3.53M,3528499,1,https://www.sec.gov/Archives/edgar/data/2117905/000211790526000060/0002117905-26-000060-index.htm,HIGH
 2026-12-08T19:06:39+00:00,FORM_144,LIF,"Life360, Inc.",proposed sale $2.16M,2158195,,https://www.sec.gov/Archives/edgar/data/1932498/000195917326008668/0001959173-26-008668-index.htm,LOW
+2026-12-08T19:17:03+00:00,FORM_144,SBAC,SBA COMMUNICATIONS CORP,proposed sale $14.05M,14045499,,https://www.sec.gov/Archives/edgar/data/1106860/000194984626000713/0001949846-26-000713-index.htm,LOW
