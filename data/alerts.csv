@@ -10176,3 +10176,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T00:26:52+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $162K,162447,,https://www.sec.gov/Archives/edgar/data/2126754/000212675426000011/0002126754-26-000011-index.htm,LOW
 2026-12-08T00:26:52+00:00,STAKE_13G,,Richards Bruce J,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1983069/000149315226055721/0001493152-26-055721-index.htm,LOW
 2026-12-08T00:32:03+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $279K,278881,,https://www.sec.gov/Archives/edgar/data/2137613/000213761326000008/0002137613-26-000008-index.htm,LOW
+2026-12-08T00:36:37+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $297K,296608,,https://www.sec.gov/Archives/edgar/data/2126752/000212675226000036/0002126752-26-000036-index.htm,LOW
+2026-12-08T00:36:38+00:00,STAKE_13D,,"Condire Management, LP",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1847739/000110465926135349/0001104659-26-135349-index.htm,LOW
