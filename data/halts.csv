@@ -466,3 +466,6 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-07T18:21:42+00:00,SMDS,,M,"Volatility pause, single stock (NYSE or other exchange listed)",13:18:06.486 12/07/2026,,NYSE,no
 2026-12-07T18:51:33+00:00,CHOW,ChowChow Cloud International Holdings Limited Ordinary Share,M,"Volatility pause, single stock (NYSE or other exchange listed)",13:48:53.516 12/07/2026,,AMEX,no
 2026-12-07T20:31:36+00:00,NTH,"Nth Cycle Holdings, Inc. Common Stock",M,"Volatility pause, single stock (NYSE or other exchange listed)",15:28:34.323 12/07/2026,,NYSE,no
+2026-12-08T03:50:27+00:00,OMSW,,M1,Corporate action,20:55:00.010 12/07/2026,,NASDAQ,no
+2026-12-08T03:50:27+00:00,APRE,"Aprea Therapeutics, Inc. CS",M1,Corporate action,20:55:00.010 12/07/2026,,NASDAQ,no
+2026-12-08T03:50:27+00:00,KRSA,Korsana Biosciences Ord Shs,M1,Corporate action,20:55:00.080 12/07/2026,,NASDAQ,no
