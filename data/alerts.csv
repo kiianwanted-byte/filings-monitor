@@ -10201,3 +10201,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T11:11:47+00:00,FORM_144,CHKP,CHECK POINT SOFTWARE TECHNOLOGIES LTD,proposed sale $2.33M,2331660,,https://www.sec.gov/Archives/edgar/data/2162025/000197640826001033/0001976408-26-001033-index.htm,LOW
 2026-12-08T11:11:47+00:00,STAKE_13G,,CHAN KAI SANG,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2168651/000149315226055743/0001493152-26-055743-index.htm,LOW
 2026-12-08T14:46:40+00:00,FORM_144,VERX,"Vertex, Inc.",proposed sale $3.24M,3236465,,https://www.sec.gov/Archives/edgar/data/1818852/000194984626000709/0001949846-26-000709-index.htm,LOW
+2026-12-08T15:11:38+00:00,FORM_144,W,Wayfair Inc.,proposed sale $1.01M,1013971,,https://www.sec.gov/Archives/edgar/data/1950170/000195917326008658/0001959173-26-008658-index.htm,LOW
+2026-12-08T15:11:38+00:00,FORM_144,DXCM,DEXCOM INC,proposed sale $84K,83534,,https://www.sec.gov/Archives/edgar/data/1760581/000195917326008657/0001959173-26-008657-index.htm,LOW
