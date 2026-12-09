@@ -10410,3 +10410,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T20:46:44+00:00,FORM_144,BFLY,"Butterfly Network, Inc.",proposed sale $692K,691849,,https://www.sec.gov/Archives/edgar/data/1804176/000195917326008707/0001959173-26-008707-index.htm,LOW
 2026-12-09T20:51:51+00:00,FORM_144,FIX,COMFORT SYSTEMS USA INC,proposed sale $1.72M,1716019,,https://www.sec.gov/Archives/edgar/data/1527678/000100027526000142/0001000275-26-000142-index.htm,LOW
 2026-12-09T20:51:52+00:00,FORM_144,FOXA,Fox Corp,proposed sale $68.69M,68686010,,https://www.sec.gov/Archives/edgar/data/1754301/000195917326008708/0001959173-26-008708-index.htm,MEDIUM
+2026-12-09T21:01:48+00:00,FORM_144,OKLO,Oklo Inc.,proposed sale $7K,6969,,https://www.sec.gov/Archives/edgar/data/2146790/000195917326008710/0001959173-26-008710-index.htm,LOW
+2026-12-09T21:01:48+00:00,FORM_144,UTI,UNIVERSAL TECHNICAL INSTITUTE INC,proposed sale $236K,236168,,https://www.sec.gov/Archives/edgar/data/1799017/000195917326008709/0001959173-26-008709-index.htm,LOW
+2026-12-09T21:01:48+00:00,STAKE_13G,,Research Alliance Corp V,Research Alliance Corp V (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2137779/000117266126005489/0001172661-26-005489-index.htm,LOW
+2026-12-09T21:01:48+00:00,STAKE_13G,,Research Alliance Corp V,Research Alliance Corp V (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2137779/000119312526492016/0001193125-26-492016-index.htm,LOW
