@@ -10392,3 +10392,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T16:56:39+00:00,FORM_144,GLRE,"GREENLIGHT CAPITAL RE, LTD.",proposed sale $397K,397250,,https://www.sec.gov/Archives/edgar/data/1433548/000194984626000716/0001949846-26-000716-index.htm,LOW
 2026-12-09T17:06:43+00:00,STAKE_13G,,"D3 Fund, LP",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2164047/000216404726000003/0002164047-26-000003-index.htm,LOW
 2026-12-09T17:16:33+00:00,FORM_144,SMWB,SIMILARWEB LTD.,proposed sale $2.33M,2328148,,https://www.sec.gov/Archives/edgar/data/1910424/000197640826001041/0001976408-26-001041-index.htm,LOW
+2026-12-09T17:26:55+00:00,FORM_144,SFM,"Sprouts Farmers Market, Inc.",proposed sale $302K,301663,,https://www.sec.gov/Archives/edgar/data/1747971/000195917326008701/0001959173-26-008701-index.htm,LOW
