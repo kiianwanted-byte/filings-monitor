@@ -492,3 +492,5 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-09T01:14:56+00:00,RPID,Rapid Micro Biosystems Cl A Cm,T12,Additional information requested,19:50:00.000 12/08/2026,,NASDAQ,no
 2026-12-09T12:55:05+00:00,TRLN,,M1,Corporate action,20:55:00.043 12/08/2026,,NASDAQ,no
 2026-12-09T12:55:05+00:00,PRZO,ParaZero Tech Ltd Ord,M1,Corporate action,20:55:00.020 12/08/2026,,NASDAQ,no
+2026-12-09T14:31:34+00:00,SMJF,SMJ International Holdings Inc. Class A Ordinary Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:15.126 12/09/2026,,AMEX,no
+2026-12-09T14:31:34+00:00,AUST,Austin Gold Corp. Common Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:15.156 12/09/2026,,AMEX,no
