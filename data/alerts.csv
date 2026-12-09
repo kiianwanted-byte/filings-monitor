@@ -10394,3 +10394,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T17:16:33+00:00,FORM_144,SMWB,SIMILARWEB LTD.,proposed sale $2.33M,2328148,,https://www.sec.gov/Archives/edgar/data/1910424/000197640826001041/0001976408-26-001041-index.htm,LOW
 2026-12-09T17:26:55+00:00,FORM_144,SFM,"Sprouts Farmers Market, Inc.",proposed sale $302K,301663,,https://www.sec.gov/Archives/edgar/data/1747971/000195917326008701/0001959173-26-008701-index.htm,LOW
 2026-12-09T17:51:36+00:00,FORM_144,CHRD,Chord Energy Corp,proposed sale $1.28M,1282141,,https://www.sec.gov/Archives/edgar/data/1705952/000195917326008702/0001959173-26-008702-index.htm,LOW
+2026-12-09T17:56:42+00:00,INSIDER_CLUSTER,BULL,Webull Corp,Wang Anquan $778K,777500,0,https://www.sec.gov/Archives/edgar/data/2061858/000206185826000009/0002061858-26-000009-index.htm,HIGH

@@ -3871,3 +3871,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-09T17:01:33+00:00,2026-12-08-05:00,COSM,Cosmos Health Inc.,Siokas Grigorios,"Director, Chief Executive Officer, 10% owner",51240,2.42,124000,6.0,0001477932-26-007474
 2026-12-09T17:26:52+00:00,2026-12-07,CTRN,Citi Trends Inc,Liu Chaoyang (Charles),Director,1000,36.20,36200,14.3,0001104659-26-135857
 2026-12-09T17:41:46+00:00,2026-12-08,BLBD,Blue Bird Corp,Thau Daniel Mark,Director,501,42.64,21362,5.5,0002047774-26-000009
+2026-12-09T17:56:42+00:00,2026-12-09,BULL,Webull Corp,Wang Anquan,"Director, Chief Executive Officer, 10% owner",200000,3.89,777500,0.8,0002061858-26-000009
