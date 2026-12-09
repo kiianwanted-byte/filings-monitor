@@ -10348,3 +10348,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T23:36:53+00:00,FORM_144,QTWO,"Q2 Holdings, Inc.",proposed sale $638K,638204,,https://www.sec.gov/Archives/edgar/data/2059189/000141038426000066/0001410384-26-000066-index.htm,LOW
 2026-12-08T23:51:42+00:00,FORM_144,AMRX,"Amneal Pharmaceuticals, Inc.",proposed sale $36.82M,36822295,,https://www.sec.gov/Archives/edgar/data/1738701/000196858226001240/0001968582-26-001240-index.htm,MEDIUM
 2026-12-08T23:51:43+00:00,FORM_144,AMRX,"Amneal Pharmaceuticals, Inc.",proposed sale $31.73M,31727705,,https://www.sec.gov/Archives/edgar/data/1737428/000196858226001239/0001968582-26-001239-index.htm,MEDIUM
+2026-12-09T01:11:42+00:00,STAKE_13D,,Archer Aviation Inc.,Archer Aviation Inc. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1824502/000119312526491269/0001193125-26-491269-index.htm,LOW
