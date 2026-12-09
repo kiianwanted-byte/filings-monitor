@@ -506,3 +506,5 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-09T20:51:32+00:00,LVWR,"LiveWire Group, Inc.",H11,Regulatory concern,15:43:58.453 12/09/2026,,NYSE,no
 2026-12-09T21:06:45+00:00,ALGS,"Aligos Therapeutics, Cmn Stk",T1,News pending,16:01:00.000 12/09/2026,,NASDAQ,yes
 2026-12-09T21:11:44+00:00,ALGS,"Aligos Therapeutics, Cmn Stk",T2,News released,16:01:00.000 12/09/2026,,NASDAQ,no
+2026-12-09T21:21:42+00:00,ACRV,"Acrivon Therapeutics, Inc.",T1,News pending,16:16:43.990 12/09/2026,,NASDAQ,yes
+2026-12-09T21:21:42+00:00,ALGS,"Aligos Therapeutics, Cmn Stk",T3,News and resumption times,16:01:00.000 12/09/2026,16:35 ET 9 Dec (05:35 SGT 10 Dec),NASDAQ,no
