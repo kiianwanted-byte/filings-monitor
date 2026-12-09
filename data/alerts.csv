@@ -10513,3 +10513,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T23:36:42+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $4K,4179,,https://www.sec.gov/Archives/edgar/data/2126756/000212675626000011/0002126756-26-000011-index.htm,LOW
 2026-12-09T23:41:39+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $189K,188598,,https://www.sec.gov/Archives/edgar/data/2126754/000212675426000012/0002126754-26-000012-index.htm,LOW
 2026-12-09T23:41:39+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.10M,1104095,,https://www.sec.gov/Archives/edgar/data/2126755/000212675526000020/0002126755-26-000020-index.htm,LOW
+2026-12-09T23:46:49+00:00,INSIDER_BUY,SKYD,Skydance Corp,Cardinale Gerald J. $501K,500629,2,https://www.sec.gov/Archives/edgar/data/2041610/000089534526000513/0000895345-26-000513-index.htm,MEDIUM
+2026-12-09T23:46:52+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $266K,266155,,https://www.sec.gov/Archives/edgar/data/2137613/000213761326000009/0002137613-26-000009-index.htm,LOW
+2026-12-09T23:46:53+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.14M,1135489,,https://www.sec.gov/Archives/edgar/data/2126753/000212675326000018/0002126753-26-000018-index.htm,LOW
