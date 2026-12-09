@@ -10350,3 +10350,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-08T23:51:43+00:00,FORM_144,AMRX,"Amneal Pharmaceuticals, Inc.",proposed sale $31.73M,31727705,,https://www.sec.gov/Archives/edgar/data/1737428/000196858226001239/0001968582-26-001239-index.htm,MEDIUM
 2026-12-09T01:11:42+00:00,STAKE_13D,,Archer Aviation Inc.,Archer Aviation Inc. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1824502/000119312526491269/0001193125-26-491269-index.htm,LOW
 2026-12-09T01:26:37+00:00,FORM_144,OHI,"OMEGA HEALTHCARE INVESTORS, INC.",proposed sale $380K,380480,,https://www.sec.gov/Archives/edgar/data/2051514/000205151426000017/0002051514-26-000017-index.htm,LOW
+2026-12-09T01:56:51+00:00,FORM_144,PAYS,"Paysign, Inc.",proposed sale $81K,81060,,https://www.sec.gov/Archives/edgar/data/2136145/000168316826009366/0001683168-26-009366-index.htm,LOW
