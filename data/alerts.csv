@@ -10384,3 +10384,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T15:01:48+00:00,FORM_144,SNOW,Snowflake Inc.,proposed sale $816K,815971,,https://www.sec.gov/Archives/edgar/data/1979088/000195917326008696/0001959173-26-008696-index.htm,LOW
 2026-12-09T15:41:47+00:00,FORM_144,CHWY,"Chewy, Inc.",proposed sale $20K,19750,,https://www.sec.gov/Archives/edgar/data/1879000/000195917326008697/0001959173-26-008697-index.htm,LOW
 2026-12-09T15:51:42+00:00,FORM_144,CRCL,"Circle Internet Group, Inc.",proposed sale $23K,23150,,https://www.sec.gov/Archives/edgar/data/2060529/000195917326008698/0001959173-26-008698-index.htm,LOW
+2026-12-09T16:01:41+00:00,FORM_144,CNOB,ConnectOne Bank Corp,proposed sale $4K,4392,,https://www.sec.gov/Archives/edgar/data/1226353/000162828026078059/0001628280-26-078059-index.htm,LOW
