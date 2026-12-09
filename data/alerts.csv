@@ -10352,3 +10352,8 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T01:26:37+00:00,FORM_144,OHI,"OMEGA HEALTHCARE INVESTORS, INC.",proposed sale $380K,380480,,https://www.sec.gov/Archives/edgar/data/2051514/000205151426000017/0002051514-26-000017-index.htm,LOW
 2026-12-09T01:56:51+00:00,FORM_144,PAYS,"Paysign, Inc.",proposed sale $81K,81060,,https://www.sec.gov/Archives/edgar/data/2136145/000168316826009366/0001683168-26-009366-index.htm,LOW
 2026-12-09T02:11:33+00:00,STAKE_13D,,Brookfield Corp Ltd.,Brookfield Corp Ltd. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2161815/000110465926135691/0001104659-26-135691-index.htm,LOW
+2026-12-09T02:31:48+00:00,FORM_144,SAIL,"SailPoint, Inc.",proposed sale $39.80M,39799843,,https://www.sec.gov/Archives/edgar/data/2030781/000119312526491320/0001193125-26-491320-index.htm,MEDIUM
+2026-12-09T02:31:49+00:00,FORM_144,SAIL,"SailPoint, Inc.",proposed sale $754K,754481,,https://www.sec.gov/Archives/edgar/data/2030781/000119312526491319/0001193125-26-491319-index.htm,LOW
+2026-12-09T02:31:50+00:00,FORM_144,SAIL,"SailPoint, Inc.",proposed sale $130.95M,130946516,,https://www.sec.gov/Archives/edgar/data/2030781/000119312526491317/0001193125-26-491317-index.htm,MEDIUM
+2026-12-09T02:31:51+00:00,STAKE_13D,,ICAHN CARL C, 7.3%,,,https://www.sec.gov/Archives/edgar/data/921669/000153949726003274/0001539497-26-003274-index.htm,HIGH
+2026-12-09T02:31:52+00:00,STAKE_13D,,"Centuri Holdings, Inc.","Centuri Holdings, Inc. 8.1%",,,https://www.sec.gov/Archives/edgar/data/1981599/000153949726003272/0001539497-26-003272-index.htm,HIGH
