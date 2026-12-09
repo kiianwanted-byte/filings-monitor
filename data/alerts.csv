@@ -10399,3 +10399,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T18:16:58+00:00,FORM_144,SNOW,Snowflake Inc.,proposed sale $881K,880680,,https://www.sec.gov/Archives/edgar/data/1767659/000195917326008704/0001959173-26-008704-index.htm,LOW
 2026-12-09T18:21:44+00:00,FORM_144,TPC,TUTOR PERINI CORP,proposed sale $400K,399560,,https://www.sec.gov/Archives/edgar/data/1945448/000194984626000717/0001949846-26-000717-index.htm,LOW
 2026-12-09T18:21:44+00:00,FORM_144,PETS,"PetMed Express, Inc.",proposed sale $38K,38465,,https://www.sec.gov/Archives/edgar/data/2041727/000121390026127957/0001213900-26-127957-index.htm,LOW
+2026-12-09T18:41:55+00:00,FORM_144,OPLN,"OPENLANE, Inc.",proposed sale $123K,123451,,https://www.sec.gov/Archives/edgar/data/2012179/000195917326008705/0001959173-26-008705-index.htm,LOW
