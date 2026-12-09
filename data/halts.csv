@@ -490,3 +490,5 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-08T20:31:39+00:00,RYDE,Ryde Group Ltd. Class A Ordinary Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",15:26:08.290 12/08/2026,,AMEX,no
 2026-12-08T20:56:30+00:00,NTH,"Nth Cycle Holdings, Inc. Common Stock",M,"Volatility pause, single stock (NYSE or other exchange listed)",15:55:54.816 12/08/2026,,NYSE,no
 2026-12-09T01:14:56+00:00,RPID,Rapid Micro Biosystems Cl A Cm,T12,Additional information requested,19:50:00.000 12/08/2026,,NASDAQ,no
+2026-12-09T12:55:05+00:00,TRLN,,M1,Corporate action,20:55:00.043 12/08/2026,,NASDAQ,no
+2026-12-09T12:55:05+00:00,PRZO,ParaZero Tech Ltd Ord,M1,Corporate action,20:55:00.020 12/08/2026,,NASDAQ,no
