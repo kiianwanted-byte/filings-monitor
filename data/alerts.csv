@@ -10490,3 +10490,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T22:11:38+00:00,INSIDER_CLUSTER,AVTR,"Avantor, Inc.",MEHRA SANJEEV K $2.82M,2821593,1,https://www.sec.gov/Archives/edgar/data/1722482/000172248226000004/0001722482-26-000004-index.htm,HIGH
 2026-12-09T22:11:45+00:00,FORM_144,HNGE,"Hinge Health, Inc.",proposed sale $11.88M,11877426,,https://www.sec.gov/Archives/edgar/data/1748910/000162828026078228/0001628280-26-078228-index.htm,LOW
 2026-12-09T22:11:45+00:00,FORM_144,HNGE,"Hinge Health, Inc.",proposed sale $12.65M,12652574,,https://www.sec.gov/Archives/edgar/data/1768640/000162828026078227/0001628280-26-078227-index.htm,LOW
+2026-12-09T22:16:40+00:00,FORM_144,ARXS,"ARXIS, INC.",proposed sale $795K,795450,,https://www.sec.gov/Archives/edgar/data/2126572/000195824426000784/0001958244-26-000784-index.htm,LOW
+2026-12-09T22:16:40+00:00,FORM_144,ZTO,ZTO Express (Cayman) Inc.,proposed sale $3.05M,3051000,,https://www.sec.gov/Archives/edgar/data/1971621/000195824426000783/0001958244-26-000783-index.htm,LOW
+2026-12-09T22:16:40+00:00,STAKE_13G,,Research Alliance Corp V,Research Alliance Corp V (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2137779/000149315226056061/0001493152-26-056061-index.htm,LOW
