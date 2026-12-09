@@ -495,3 +495,5 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-09T14:31:34+00:00,SMJF,SMJ International Holdings Inc. Class A Ordinary Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:15.126 12/09/2026,,AMEX,no
 2026-12-09T14:31:34+00:00,AUST,Austin Gold Corp. Common Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:15.156 12/09/2026,,AMEX,no
 2026-12-09T14:36:33+00:00,LCO,LOGIQ Contrarian Opportunities ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:32:45.290 12/09/2026,,NYSE Arca,no
+2026-12-09T14:41:42+00:00,CLUB,Billionaires Club ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:38:31.116 12/09/2026,,NYSE Arca,no
+2026-12-09T14:41:42+00:00,BCGS,Bancreek Global Select ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:35:41.453 12/09/2026,09:40 ET 9 Dec (22:40 SGT),NYSE Arca,no
