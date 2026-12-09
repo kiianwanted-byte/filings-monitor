@@ -10479,3 +10479,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T21:36:59+00:00,FORM_144,APO,"Apollo Global Management, Inc.",proposed sale $6.26M,6262123,,https://www.sec.gov/Archives/edgar/data/1858681/000195917326008715/0001959173-26-008715-index.htm,LOW
 2026-12-09T21:42:03+00:00,FORM_144,CYRX,"CRYOPORT, INC.",proposed sale $248K,248003,,https://www.sec.gov/Archives/edgar/data/1611439/000195004726012085/0001950047-26-012085-index.htm,LOW
 2026-12-09T21:42:04+00:00,FORM_144,CHWY,"Chewy, Inc.",proposed sale $110K,109593,,https://www.sec.gov/Archives/edgar/data/2113657/000195917326008716/0001959173-26-008716-index.htm,LOW
+2026-12-09T21:46:43+00:00,FORM_144,,FRMO CORP,proposed sale $176K,175800,,https://www.sec.gov/Archives/edgar/data/2041217/000204121726000003/0002041217-26-000003-index.htm,LOW
