@@ -10504,3 +10504,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T23:01:32+00:00,FORM_144,MYE,"Myers Industries, Inc.",proposed sale $271K,271000,,https://www.sec.gov/Archives/edgar/data/1424368/000196858226001244/0001968582-26-001244-index.htm,LOW
 2026-12-09T23:16:37+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.26M,1258710,,https://www.sec.gov/Archives/edgar/data/2135147/000213514726000020/0002135147-26-000020-index.htm,LOW
 2026-12-09T23:16:38+00:00,STAKE_13G,,JATT II Acquisition Corp.,JATT II Acquisition Corp. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2112446/000119312526492289/0001193125-26-492289-index.htm,LOW
+2026-12-09T23:21:39+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $21K,20567,,https://www.sec.gov/Archives/edgar/data/2137243/000213724326000006/0002137243-26-000006-index.htm,LOW
+2026-12-09T23:21:39+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $216K,215742,,https://www.sec.gov/Archives/edgar/data/2137290/000213729026000002/0002137290-26-000002-index.htm,LOW
