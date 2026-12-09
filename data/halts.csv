@@ -500,3 +500,4 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-09T14:51:38+00:00,FDAT,Tactical Advantage ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:48:53.650 12/09/2026,,NYSE Arca,no
 2026-12-09T14:51:38+00:00,COIX,Corgi COIN 2x Daily ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:48:25.166 12/09/2026,,Non NASDAQ,no
 2026-12-09T14:51:38+00:00,LUNC,Longnook Uncommon Compounders ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:46:16.890 12/09/2026,09:51 ET 9 Dec (22:51 SGT),NYSE Arca,no
+2026-12-09T15:21:43+00:00,NTH,"Nth Cycle Holdings, Inc. Common Stock",M,"Volatility pause, single stock (NYSE or other exchange listed)",10:20:58.560 12/09/2026,,NYSE,no
