@@ -10484,3 +10484,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T21:51:41+00:00,FORM_144,WK,WORKIVA INC.,proposed sale $534K,534056,,https://www.sec.gov/Archives/edgar/data/1809344/000195004726012086/0001950047-26-012086-index.htm,LOW
 2026-12-09T21:56:45+00:00,FORM_144,WMS,"ADVANCED DRAINAGE SYSTEMS, INC.",proposed sale $289K,288591,,https://www.sec.gov/Archives/edgar/data/1716232/000195004726012087/0001950047-26-012087-index.htm,LOW
 2026-12-09T21:56:46+00:00,FORM_144,ASTI,"Ascent Solar Technologies, Inc.",proposed sale $130,130,,https://www.sec.gov/Archives/edgar/data/1947969/000107997326001596/0001079973-26-001596-index.htm,LOW
+2026-12-09T22:07:04+00:00,FORM_144,BFLY,"Butterfly Network, Inc.",proposed sale $260K,260000,,https://www.sec.gov/Archives/edgar/data/1804176/000197415826000122/0001974158-26-000122-index.htm,LOW
+2026-12-09T22:07:05+00:00,FORM_144,SERA,"Sera Prognostics, Inc.",proposed sale $34K,34399,,https://www.sec.gov/Archives/edgar/data/1891299/000119312526492193/0001193125-26-492193-index.htm,LOW
+2026-12-09T22:07:06+00:00,FORM_144,PAYC,"Paycom Software, Inc.",proposed sale $55.02M,55015800,,https://www.sec.gov/Archives/edgar/data/1607049/000196858226001242/0001968582-26-001242-index.htm,MEDIUM
