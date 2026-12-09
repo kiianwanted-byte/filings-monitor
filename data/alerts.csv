@@ -10487,3 +10487,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T22:07:04+00:00,FORM_144,BFLY,"Butterfly Network, Inc.",proposed sale $260K,260000,,https://www.sec.gov/Archives/edgar/data/1804176/000197415826000122/0001974158-26-000122-index.htm,LOW
 2026-12-09T22:07:05+00:00,FORM_144,SERA,"Sera Prognostics, Inc.",proposed sale $34K,34399,,https://www.sec.gov/Archives/edgar/data/1891299/000119312526492193/0001193125-26-492193-index.htm,LOW
 2026-12-09T22:07:06+00:00,FORM_144,PAYC,"Paycom Software, Inc.",proposed sale $55.02M,55015800,,https://www.sec.gov/Archives/edgar/data/1607049/000196858226001242/0001968582-26-001242-index.htm,MEDIUM
+2026-12-09T22:11:38+00:00,INSIDER_CLUSTER,AVTR,"Avantor, Inc.",MEHRA SANJEEV K $2.82M,2821593,1,https://www.sec.gov/Archives/edgar/data/1722482/000172248226000004/0001722482-26-000004-index.htm,HIGH
+2026-12-09T22:11:45+00:00,FORM_144,HNGE,"Hinge Health, Inc.",proposed sale $11.88M,11877426,,https://www.sec.gov/Archives/edgar/data/1748910/000162828026078228/0001628280-26-078228-index.htm,LOW
+2026-12-09T22:11:45+00:00,FORM_144,HNGE,"Hinge Health, Inc.",proposed sale $12.65M,12652574,,https://www.sec.gov/Archives/edgar/data/1768640/000162828026078227/0001628280-26-078227-index.htm,LOW
