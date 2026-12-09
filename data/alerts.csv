@@ -10476,3 +10476,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T21:32:18+00:00,FORM_144,CALY,CALLAWAY GOLF COMPANY,proposed sale $607K,606930,,https://www.sec.gov/Archives/edgar/data/2111904/000195004726012079/0001950047-26-012079-index.htm,LOW
 2026-12-09T21:32:19+00:00,FORM_144,S,SENTINELONE INC,proposed sale $272K,272067,,https://www.sec.gov/Archives/edgar/data/1608511/000195004726012078/0001950047-26-012078-index.htm,LOW
 2026-12-09T21:32:19+00:00,STAKE_13G,,"Soleus Capital Master Fund, L.P.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1812275/000121390026128049/0001213900-26-128049-index.htm,LOW
+2026-12-09T21:36:59+00:00,FORM_144,APO,"Apollo Global Management, Inc.",proposed sale $6.26M,6262123,,https://www.sec.gov/Archives/edgar/data/1858681/000195917326008715/0001959173-26-008715-index.htm,LOW

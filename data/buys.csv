@@ -3900,3 +3900,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-09T21:32:00+00:00,2026-12-07,HTLM,HomesToLife Ltd,Phua Yong Pin,"Director, 10% owner",240000,0.89,213600,NEW,0001493152-26-056031
 2026-12-09T21:32:01+00:00,2026-12-07,HTLM,HomesToLife Ltd,Phua Yong Tat,"Director, 10% owner",241000,0.89,214490,NEW,0001493152-26-056026
 2026-12-09T21:32:05+00:00,2026-12-07,FBLL,Football Manager SPAC Inc.,League Capital LLC,10% owner,121244,,0,NEW,0001104659-26-135962
+2026-12-09T21:36:52+00:00,2026-12-08,LIF,"Life360, Inc.",Hulls Chris,Director,66031,2.53,167058,17.6,0001581760-26-000209
