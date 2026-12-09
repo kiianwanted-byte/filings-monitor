@@ -10498,3 +10498,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T22:21:44+00:00,FORM_144,ADI,"Analog Devices, Inc.",proposed sale $2.94M,2935452,,https://www.sec.gov/Archives/edgar/data/900729/000195824426000785/0001958244-26-000785-index.htm,LOW
 2026-12-09T22:21:44+00:00,FORM_144,BOX,BOX INC,proposed sale $342K,342163,,https://www.sec.gov/Archives/edgar/data/1855496/000192109426001316/0001921094-26-001316-index.htm,LOW
 2026-12-09T22:31:54+00:00,STAKE_13D,,Abivardi Bronner Haleh,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2159308/000095010326019065/0000950103-26-019065-index.htm,LOW
+2026-12-09T22:36:37+00:00,FORM_144,PPHC,"Public Policy Holding Company, Inc.",proposed sale $40K,40000,,https://www.sec.gov/Archives/edgar/data/2095393/000197248126000322/0001972481-26-000322-index.htm,LOW
+2026-12-09T22:36:37+00:00,FORM_144,TPC,Tutor Perini Corporation,proposed sale $4.30M,4304636,,https://www.sec.gov/Archives/edgar/data/906134/000162828026078236/0001628280-26-078236-index.htm,LOW
