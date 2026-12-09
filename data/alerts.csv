@@ -10480,3 +10480,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T21:42:03+00:00,FORM_144,CYRX,"CRYOPORT, INC.",proposed sale $248K,248003,,https://www.sec.gov/Archives/edgar/data/1611439/000195004726012085/0001950047-26-012085-index.htm,LOW
 2026-12-09T21:42:04+00:00,FORM_144,CHWY,"Chewy, Inc.",proposed sale $110K,109593,,https://www.sec.gov/Archives/edgar/data/2113657/000195917326008716/0001959173-26-008716-index.htm,LOW
 2026-12-09T21:46:43+00:00,FORM_144,,FRMO CORP,proposed sale $176K,175800,,https://www.sec.gov/Archives/edgar/data/2041217/000204121726000003/0002041217-26-000003-index.htm,LOW
+2026-12-09T21:51:41+00:00,FORM_144,EVCM,EverCommerce Inc.,proposed sale $33K,33324,,https://www.sec.gov/Archives/edgar/data/1856906/000195917326008717/0001959173-26-008717-index.htm,LOW
+2026-12-09T21:51:41+00:00,FORM_144,WK,WORKIVA INC.,proposed sale $534K,534056,,https://www.sec.gov/Archives/edgar/data/1809344/000195004726012086/0001950047-26-012086-index.htm,LOW
