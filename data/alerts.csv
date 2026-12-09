@@ -10390,3 +10390,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T16:31:37+00:00,FORM_144,ICE,"Intercontinental Exchange, Inc.",proposed sale $288K,288000,,https://www.sec.gov/Archives/edgar/data/1918894/000196530126000198/0001965301-26-000198-index.htm,LOW
 2026-12-09T16:56:38+00:00,FORM_144,CON,"Concentra Group Holdings Parent, Inc.",proposed sale $374K,374020,,https://www.sec.gov/Archives/edgar/data/2029666/000195917326008700/0001959173-26-008700-index.htm,LOW
 2026-12-09T16:56:39+00:00,FORM_144,GLRE,"GREENLIGHT CAPITAL RE, LTD.",proposed sale $397K,397250,,https://www.sec.gov/Archives/edgar/data/1433548/000194984626000716/0001949846-26-000716-index.htm,LOW
+2026-12-09T17:06:43+00:00,STAKE_13G,,"D3 Fund, LP",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2164047/000216404726000003/0002164047-26-000003-index.htm,LOW
