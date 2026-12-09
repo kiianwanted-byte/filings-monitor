@@ -10357,3 +10357,12 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T02:31:50+00:00,FORM_144,SAIL,"SailPoint, Inc.",proposed sale $130.95M,130946516,,https://www.sec.gov/Archives/edgar/data/2030781/000119312526491317/0001193125-26-491317-index.htm,MEDIUM
 2026-12-09T02:31:51+00:00,STAKE_13D,,ICAHN CARL C, 7.3%,,,https://www.sec.gov/Archives/edgar/data/921669/000153949726003274/0001539497-26-003274-index.htm,HIGH
 2026-12-09T02:31:52+00:00,STAKE_13D,,"Centuri Holdings, Inc.","Centuri Holdings, Inc. 8.1%",,,https://www.sec.gov/Archives/edgar/data/1981599/000153949726003272/0001539497-26-003272-index.htm,HIGH
+2026-12-09T02:36:42+00:00,FORM_144,SAIL,"SailPoint, Inc.",proposed sale $49K,48634,,https://www.sec.gov/Archives/edgar/data/2030781/000119312526491338/0001193125-26-491338-index.htm,LOW
+2026-12-09T02:36:42+00:00,FORM_144,SAIL,"SailPoint, Inc.",proposed sale $1.58M,1584285,,https://www.sec.gov/Archives/edgar/data/2030781/000119312526491337/0001193125-26-491337-index.htm,LOW
+2026-12-09T02:36:42+00:00,FORM_144,SAIL,"SailPoint, Inc.",proposed sale $11.82M,11819939,,https://www.sec.gov/Archives/edgar/data/2030781/000119312526491336/0001193125-26-491336-index.htm,LOW
+2026-12-09T02:36:43+00:00,FORM_144,SAIL,"SailPoint, Inc.",proposed sale $2.98M,2983302,,https://www.sec.gov/Archives/edgar/data/2030781/000119312526491335/0001193125-26-491335-index.htm,LOW
+2026-12-09T02:36:43+00:00,FORM_144,SAIL,"SailPoint, Inc.",proposed sale $215.71M,215711499,,https://www.sec.gov/Archives/edgar/data/2030781/000119312526491329/0001193125-26-491329-index.htm,MEDIUM
+2026-12-09T02:36:44+00:00,FORM_144,ALMR,"Alamar Biosciences, Inc.",proposed sale $231K,230519,,https://www.sec.gov/Archives/edgar/data/2104204/000119312526491328/0001193125-26-491328-index.htm,LOW
+2026-12-09T02:36:45+00:00,FORM_144,SAIL,"SailPoint, Inc.",proposed sale $1.26M,1262279,,https://www.sec.gov/Archives/edgar/data/2030781/000119312526491325/0001193125-26-491325-index.htm,LOW
+2026-12-09T02:36:45+00:00,FORM_144,SAIL,"SailPoint, Inc.",proposed sale $230.41M,230411370,,https://www.sec.gov/Archives/edgar/data/2030781/000119312526491324/0001193125-26-491324-index.htm,MEDIUM
+2026-12-09T02:36:46+00:00,FORM_144,SAIL,"SailPoint, Inc.",proposed sale $45.25M,45250610,,https://www.sec.gov/Archives/edgar/data/2030781/000119312526491323/0001193125-26-491323-index.htm,MEDIUM
