@@ -10408,3 +10408,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T20:11:42+00:00,INSIDER_BUY,NE,Noble Corp plc,APMH Invest A/S $35.87M,35873662,2,https://www.sec.gov/Archives/edgar/data/1948709/000095010326019036/0000950103-26-019036-index.htm,HIGH
 2026-12-09T20:11:44+00:00,FORM_144,VMRK,VIVMARK RESIDENTIAL,proposed sale $3.27M,3274020,,https://www.sec.gov/Archives/edgar/data/1219726/000195917326008706/0001959173-26-008706-index.htm,LOW
 2026-12-09T20:46:44+00:00,FORM_144,BFLY,"Butterfly Network, Inc.",proposed sale $692K,691849,,https://www.sec.gov/Archives/edgar/data/1804176/000195917326008707/0001959173-26-008707-index.htm,LOW
+2026-12-09T20:51:51+00:00,FORM_144,FIX,COMFORT SYSTEMS USA INC,proposed sale $1.72M,1716019,,https://www.sec.gov/Archives/edgar/data/1527678/000100027526000142/0001000275-26-000142-index.htm,LOW
+2026-12-09T20:51:52+00:00,FORM_144,FOXA,Fox Corp,proposed sale $68.69M,68686010,,https://www.sec.gov/Archives/edgar/data/1754301/000195917326008708/0001959173-26-008708-index.htm,MEDIUM
