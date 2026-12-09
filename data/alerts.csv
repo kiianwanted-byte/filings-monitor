@@ -10375,3 +10375,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T13:06:39+00:00,INSIDER_CLUSTER,LUMN,"Lumen Technologies, Inc.",Johnson Kathleen E $201K,201210,1,https://www.sec.gov/Archives/edgar/data/1831269/000183126926000005/0001831269-26-000005-index.htm,HIGH
 2026-12-09T13:16:32+00:00,INSIDER_BUY,CVM,CEL SCI CORP,KERSTEN GEERT R $500K,500000,1,https://www.sec.gov/Archives/edgar/data/1236030/000123603026000010/0001236030-26-000010-index.htm,MEDIUM
 2026-12-09T13:21:36+00:00,FORM_144,RDCM,Radcom Ltd.,proposed sale $712,711,,https://www.sec.gov/Archives/edgar/data/2046196/000197640826001039/0001976408-26-001039-index.htm,LOW
+2026-12-09T14:41:38+00:00,FORM_144,CASY,CASEYS GENERAL STORES INC,proposed sale $849K,848975,,https://www.sec.gov/Archives/edgar/data/1791716/000197407826000438/0001974078-26-000438-index.htm,LOW
+2026-12-09T14:41:39+00:00,FORM_144,ZD,"ZIFF DAVIS, INC.",proposed sale $135K,134567,,https://www.sec.gov/Archives/edgar/data/1491021/000195917326008694/0001959173-26-008694-index.htm,LOW
