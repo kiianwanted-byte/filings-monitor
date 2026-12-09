@@ -10386,3 +10386,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T15:51:42+00:00,FORM_144,CRCL,"Circle Internet Group, Inc.",proposed sale $23K,23150,,https://www.sec.gov/Archives/edgar/data/2060529/000195917326008698/0001959173-26-008698-index.htm,LOW
 2026-12-09T16:01:41+00:00,FORM_144,CNOB,ConnectOne Bank Corp,proposed sale $4K,4392,,https://www.sec.gov/Archives/edgar/data/1226353/000162828026078059/0001628280-26-078059-index.htm,LOW
 2026-12-09T16:11:40+00:00,FORM_144,CRCL,"Circle Internet Group, Inc.",proposed sale $1.10M,1098971,,https://www.sec.gov/Archives/edgar/data/2060495/000195917326008699/0001959173-26-008699-index.htm,LOW
+2026-12-09T16:21:46+00:00,STAKE_13G,,Y.D. More Investments Ltd,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1870364/000117891326005614/0001178913-26-005614-index.htm,LOW
