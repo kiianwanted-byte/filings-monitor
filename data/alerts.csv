@@ -10374,3 +10374,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T13:01:56+00:00,STAKE_13D,,Lau Satria,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2167343/000121390026127860/0001213900-26-127860-index.htm,LOW
 2026-12-09T13:06:39+00:00,INSIDER_CLUSTER,LUMN,"Lumen Technologies, Inc.",Johnson Kathleen E $201K,201210,1,https://www.sec.gov/Archives/edgar/data/1831269/000183126926000005/0001831269-26-000005-index.htm,HIGH
 2026-12-09T13:16:32+00:00,INSIDER_BUY,CVM,CEL SCI CORP,KERSTEN GEERT R $500K,500000,1,https://www.sec.gov/Archives/edgar/data/1236030/000123603026000010/0001236030-26-000010-index.htm,MEDIUM
+2026-12-09T13:21:36+00:00,FORM_144,RDCM,Radcom Ltd.,proposed sale $712,711,,https://www.sec.gov/Archives/edgar/data/2046196/000197640826001039/0001976408-26-001039-index.htm,LOW
