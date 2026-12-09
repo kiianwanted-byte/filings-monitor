@@ -10501,3 +10501,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T22:36:37+00:00,FORM_144,PPHC,"Public Policy Holding Company, Inc.",proposed sale $40K,40000,,https://www.sec.gov/Archives/edgar/data/2095393/000197248126000322/0001972481-26-000322-index.htm,LOW
 2026-12-09T22:36:37+00:00,FORM_144,TPC,Tutor Perini Corporation,proposed sale $4.30M,4304636,,https://www.sec.gov/Archives/edgar/data/906134/000162828026078236/0001628280-26-078236-index.htm,LOW
 2026-12-09T22:56:46+00:00,FORM_144,PPHC,"Public Policy Holding Company, Inc.",proposed sale $200K,200100,,https://www.sec.gov/Archives/edgar/data/1903508/000197248126000323/0001972481-26-000323-index.htm,LOW
+2026-12-09T23:01:32+00:00,FORM_144,MYE,"Myers Industries, Inc.",proposed sale $271K,271000,,https://www.sec.gov/Archives/edgar/data/1424368/000196858226001244/0001968582-26-001244-index.htm,LOW
