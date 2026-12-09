@@ -10372,3 +10372,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T12:01:38+00:00,INSIDER_BUY,BHVN,Biohaven Ltd.,Yetimoglu John $10.97M,10967625,1,https://www.sec.gov/Archives/edgar/data/2150506/000215050626000009/0002150506-26-000009-index.htm,HIGH
 2026-12-09T12:21:52+00:00,FORM_144,CHKP,CHECK POINT SOFTWARE TECHNOLOGIES LTD,proposed sale $1.81M,1812241,,https://www.sec.gov/Archives/edgar/data/1966009/000197640826001036/0001976408-26-001036-index.htm,LOW
 2026-12-09T13:01:56+00:00,STAKE_13D,,Lau Satria,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2167343/000121390026127860/0001213900-26-127860-index.htm,LOW
+2026-12-09T13:06:39+00:00,INSIDER_CLUSTER,LUMN,"Lumen Technologies, Inc.",Johnson Kathleen E $201K,201210,1,https://www.sec.gov/Archives/edgar/data/1831269/000183126926000005/0001831269-26-000005-index.htm,HIGH
