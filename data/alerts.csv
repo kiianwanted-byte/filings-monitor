@@ -10397,3 +10397,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T17:56:42+00:00,INSIDER_CLUSTER,BULL,Webull Corp,Wang Anquan $778K,777500,0,https://www.sec.gov/Archives/edgar/data/2061858/000206185826000009/0002061858-26-000009-index.htm,HIGH
 2026-12-09T18:11:35+00:00,FORM_144,SPE,SPECIAL OPPORTUNITIES FUND,proposed sale $32K,32257,,https://www.sec.gov/Archives/edgar/data/1542153/000195917326008703/0001959173-26-008703-index.htm,LOW
 2026-12-09T18:16:58+00:00,FORM_144,SNOW,Snowflake Inc.,proposed sale $881K,880680,,https://www.sec.gov/Archives/edgar/data/1767659/000195917326008704/0001959173-26-008704-index.htm,LOW
+2026-12-09T18:21:44+00:00,FORM_144,TPC,TUTOR PERINI CORP,proposed sale $400K,399560,,https://www.sec.gov/Archives/edgar/data/1945448/000194984626000717/0001949846-26-000717-index.htm,LOW
+2026-12-09T18:21:44+00:00,FORM_144,PETS,"PetMed Express, Inc.",proposed sale $38K,38465,,https://www.sec.gov/Archives/edgar/data/2041727/000121390026127957/0001213900-26-127957-index.htm,LOW
