@@ -10511,3 +10511,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T23:31:58+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $2.32M,2324763,,https://www.sec.gov/Archives/edgar/data/2135135/000213513526000021/0002135135-26-000021-index.htm,LOW
 2026-12-09T23:36:41+00:00,FORM_144,CRAI,"CRA INTERNATIONAL, INC.",proposed sale $532K,531702,,https://www.sec.gov/Archives/edgar/data/1701764/000170176426000049/0001701764-26-000049-index.htm,LOW
 2026-12-09T23:36:42+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $4K,4179,,https://www.sec.gov/Archives/edgar/data/2126756/000212675626000011/0002126756-26-000011-index.htm,LOW
+2026-12-09T23:41:39+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $189K,188598,,https://www.sec.gov/Archives/edgar/data/2126754/000212675426000012/0002126754-26-000012-index.htm,LOW
+2026-12-09T23:41:39+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.10M,1104095,,https://www.sec.gov/Archives/edgar/data/2126755/000212675526000020/0002126755-26-000020-index.htm,LOW
