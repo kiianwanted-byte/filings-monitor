@@ -10351,3 +10351,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T01:11:42+00:00,STAKE_13D,,Archer Aviation Inc.,Archer Aviation Inc. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1824502/000119312526491269/0001193125-26-491269-index.htm,LOW
 2026-12-09T01:26:37+00:00,FORM_144,OHI,"OMEGA HEALTHCARE INVESTORS, INC.",proposed sale $380K,380480,,https://www.sec.gov/Archives/edgar/data/2051514/000205151426000017/0002051514-26-000017-index.htm,LOW
 2026-12-09T01:56:51+00:00,FORM_144,PAYS,"Paysign, Inc.",proposed sale $81K,81060,,https://www.sec.gov/Archives/edgar/data/2136145/000168316826009366/0001683168-26-009366-index.htm,LOW
+2026-12-09T02:11:33+00:00,STAKE_13D,,Brookfield Corp Ltd.,Brookfield Corp Ltd. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2161815/000110465926135691/0001104659-26-135691-index.htm,LOW
