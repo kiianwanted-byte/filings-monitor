@@ -10414,3 +10414,9 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T21:01:48+00:00,FORM_144,UTI,UNIVERSAL TECHNICAL INSTITUTE INC,proposed sale $236K,236168,,https://www.sec.gov/Archives/edgar/data/1799017/000195917326008709/0001959173-26-008709-index.htm,LOW
 2026-12-09T21:01:48+00:00,STAKE_13G,,Research Alliance Corp V,Research Alliance Corp V (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2137779/000117266126005489/0001172661-26-005489-index.htm,LOW
 2026-12-09T21:01:48+00:00,STAKE_13G,,Research Alliance Corp V,Research Alliance Corp V (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2137779/000119312526492016/0001193125-26-492016-index.htm,LOW
+2026-12-09T21:07:05+00:00,FORM_144,WAB,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORPORATION,proposed sale $389K,389209,,https://www.sec.gov/Archives/edgar/data/1767838/000195004726012046/0001950047-26-012046-index.htm,LOW
+2026-12-09T21:07:06+00:00,FORM_144,BETA,"BETA Technologies, Inc.",proposed sale $237K,237204,,https://www.sec.gov/Archives/edgar/data/2090083/000195917326008711/0001959173-26-008711-index.htm,LOW
+2026-12-09T21:07:06+00:00,FORM_144,SMSI,SMITH MICRO SOFTWARE INC.,proposed sale $1K,1380,,https://www.sec.gov/Archives/edgar/data/1251368/000195004726012045/0001950047-26-012045-index.htm,LOW
+2026-12-09T21:07:07+00:00,FORM_144,PINS,"PINTEREST, INC.",proposed sale $949K,948632,,https://www.sec.gov/Archives/edgar/data/1773914/000192109426001315/0001921094-26-001315-index.htm,LOW
+2026-12-09T21:07:07+00:00,FORM_144,ONEW,OneWater Marine Inc.,proposed sale $465K,465371,,https://www.sec.gov/Archives/edgar/data/1789800/000197407826000439/0001974078-26-000439-index.htm,LOW
+2026-12-09T21:07:08+00:00,FORM_144,HLF,HERBALIFE LTD.,proposed sale $85K,85386,,https://www.sec.gov/Archives/edgar/data/1775818/000192109426001314/0001921094-26-001314-index.htm,LOW
