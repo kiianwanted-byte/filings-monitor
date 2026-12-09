@@ -10382,3 +10382,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T14:51:40+00:00,STAKE_13G,,A2Z CUST2MATE SOLUTIONS CORP.,A2Z CUST2MATE SOLUTIONS CORP. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1866030/000121390026127896/0001213900-26-127896-index.htm,LOW
 2026-12-09T14:51:40+00:00,STAKE_13G,,"Diametric Capital, LP",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1719087/000121390026127895/0001213900-26-127895-index.htm,LOW
 2026-12-09T15:01:48+00:00,FORM_144,SNOW,Snowflake Inc.,proposed sale $816K,815971,,https://www.sec.gov/Archives/edgar/data/1979088/000195917326008696/0001959173-26-008696-index.htm,LOW
+2026-12-09T15:41:47+00:00,FORM_144,CHWY,"Chewy, Inc.",proposed sale $20K,19750,,https://www.sec.gov/Archives/edgar/data/1879000/000195917326008697/0001959173-26-008697-index.htm,LOW
