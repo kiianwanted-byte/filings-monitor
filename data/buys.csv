@@ -3808,3 +3808,5 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-08T23:36:51+00:00,2026-12-04,,Keenova Therapeutics plc,"Silver Point Capital, L.P.",10% owner,118000,85.50,10089000,2.0,0001193125-26-491201
 2026-12-08T23:56:42+00:00,2026-12-08,VTIX,Virtuix Holdings Inc.,Goetgeluk Jan Roger,"Director, Chief Executive Officer",40000,0.38,15132,1.0,0001213900-26-127782
 2026-12-08T23:56:43+00:00,2026-12-08,VTIX,Virtuix Holdings Inc.,McGinnis Thomas Lynn,Chief Financial Officer,20000,0.37,7470,6.2,0001213900-26-127781
+2026-12-09T00:06:54+00:00,2026-12-04,NTB,Bank of N.T. Butterfield & Son Ltd,Lynch Mark T,Director,2000,52.50,105000,0.8,0001653242-26-000186
+2026-12-09T00:06:54+00:00,2026-12-08,ECF,ELLSWORTH GROWTH & INCOME FUND LTD,"Saba Capital Management, L.P.",10% owner,19038,10.43,198566,1.0,0001510281-26-000519
