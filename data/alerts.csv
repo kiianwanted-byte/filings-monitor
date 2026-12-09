@@ -10482,3 +10482,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T21:46:43+00:00,FORM_144,,FRMO CORP,proposed sale $176K,175800,,https://www.sec.gov/Archives/edgar/data/2041217/000204121726000003/0002041217-26-000003-index.htm,LOW
 2026-12-09T21:51:41+00:00,FORM_144,EVCM,EverCommerce Inc.,proposed sale $33K,33324,,https://www.sec.gov/Archives/edgar/data/1856906/000195917326008717/0001959173-26-008717-index.htm,LOW
 2026-12-09T21:51:41+00:00,FORM_144,WK,WORKIVA INC.,proposed sale $534K,534056,,https://www.sec.gov/Archives/edgar/data/1809344/000195004726012086/0001950047-26-012086-index.htm,LOW
+2026-12-09T21:56:45+00:00,FORM_144,WMS,"ADVANCED DRAINAGE SYSTEMS, INC.",proposed sale $289K,288591,,https://www.sec.gov/Archives/edgar/data/1716232/000195004726012087/0001950047-26-012087-index.htm,LOW
+2026-12-09T21:56:46+00:00,FORM_144,ASTI,"Ascent Solar Technologies, Inc.",proposed sale $130,130,,https://www.sec.gov/Archives/edgar/data/1947969/000107997326001596/0001079973-26-001596-index.htm,LOW
