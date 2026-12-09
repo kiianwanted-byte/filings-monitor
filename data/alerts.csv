@@ -10403,3 +10403,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T18:47:06+00:00,STAKE_13G,,Baggett Benjamin Matthew Wall,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2163771/000216377126000003/0002163771-26-000003-index.htm,LOW
 2026-12-09T18:47:06+00:00,STAKE_13D,,Bradley & Daytona Railway & Land Co. LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2005138/000200513826000015/0002005138-26-000015-index.htm,LOW
 2026-12-09T19:01:47+00:00,FORM_144,EPAM,"EPAM Systems, Inc.",proposed sale $2.71M,2706660,,https://www.sec.gov/Archives/edgar/data/1662857/000196922326001261/0001969223-26-001261-index.htm,LOW
+2026-12-09T19:26:42+00:00,STAKE_13D,,J.J. Astor & Co.,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2131791/000121390026127983/0001213900-26-127983-index.htm,LOW
