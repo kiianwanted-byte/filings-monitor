@@ -10369,3 +10369,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T02:41:32+00:00,STAKE_13D,,Metaplanet Inc.,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2100603/000119312526491340/0001193125-26-491340-index.htm,LOW
 2026-12-09T11:26:32+00:00,INSIDER_CLUSTER,BZUN,Baozun Inc.,Wu Junhua $62K,62400,2,https://www.sec.gov/Archives/edgar/data/1964084/000110465926135737/0001104659-26-135737-index.htm,HIGH
 2026-12-09T11:51:41+00:00,STAKE_13G,,"Iroquois Capital Management, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1481867/000093041326003637/0000930413-26-003637-index.htm,LOW
+2026-12-09T12:01:38+00:00,INSIDER_BUY,BHVN,Biohaven Ltd.,Yetimoglu John $10.97M,10967625,1,https://www.sec.gov/Archives/edgar/data/2150506/000215050626000009/0002150506-26-000009-index.htm,HIGH
