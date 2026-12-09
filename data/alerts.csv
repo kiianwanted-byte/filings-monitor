@@ -10377,3 +10377,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T13:21:36+00:00,FORM_144,RDCM,Radcom Ltd.,proposed sale $712,711,,https://www.sec.gov/Archives/edgar/data/2046196/000197640826001039/0001976408-26-001039-index.htm,LOW
 2026-12-09T14:41:38+00:00,FORM_144,CASY,CASEYS GENERAL STORES INC,proposed sale $849K,848975,,https://www.sec.gov/Archives/edgar/data/1791716/000197407826000438/0001974078-26-000438-index.htm,LOW
 2026-12-09T14:41:39+00:00,FORM_144,ZD,"ZIFF DAVIS, INC.",proposed sale $135K,134567,,https://www.sec.gov/Archives/edgar/data/1491021/000195917326008694/0001959173-26-008694-index.htm,LOW
+2026-12-09T14:51:39+00:00,FORM_144,ADP,AUTOMATIC DATA PROCESSING INC,proposed sale $386K,386052,,https://www.sec.gov/Archives/edgar/data/1805287/000195917326008695/0001959173-26-008695-index.htm,LOW
+2026-12-09T14:51:39+00:00,STAKE_13G,,"Zapata Quantum, Inc.","Zapata Quantum, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/1843714/000121390026127897/0001213900-26-127897-index.htm,LOW
+2026-12-09T14:51:40+00:00,STAKE_13G,,A2Z CUST2MATE SOLUTIONS CORP.,A2Z CUST2MATE SOLUTIONS CORP. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1866030/000121390026127896/0001213900-26-127896-index.htm,LOW
+2026-12-09T14:51:40+00:00,STAKE_13G,,"Diametric Capital, LP",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1719087/000121390026127895/0001213900-26-127895-index.htm,LOW
