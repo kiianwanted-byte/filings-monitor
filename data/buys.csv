@@ -3895,3 +3895,8 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-09T21:27:16+00:00,2026-12-03,TMC,TMC the metals Co Inc.,Khama Sheila,Director,3700,2.52,9324,1.0,0001628280-26-078171
 2026-12-09T21:27:18+00:00,2026-12-08,AOMR,"Angel Oak Mortgage REIT, Inc.",MINAMI W D,Director,5000,4.96,24800,5.2,0001766478-26-000086
 2026-12-09T21:27:19+00:00,2026-12-08,AOMR,"Angel Oak Mortgage REIT, Inc.",Morgan Jonathan,Director,5000,5.05,25250,6.7,0001766478-26-000084
+2026-12-09T21:31:56+00:00,2026-12-07,FBLL,Football Manager SPAC Inc.,Lamberti Alessandro,"Director, Chairman and CEO, 10% owner",126008,,0,NEW,0001104659-26-135968
+2026-12-09T21:31:57+00:00,2026-12-07,FBLL,Football Manager SPAC Inc.,Carlson Peter M,Director,2382,,0,NEW,0001104659-26-135967
+2026-12-09T21:32:00+00:00,2026-12-07,HTLM,HomesToLife Ltd,Phua Yong Pin,"Director, 10% owner",240000,0.89,213600,NEW,0001493152-26-056031
+2026-12-09T21:32:01+00:00,2026-12-07,HTLM,HomesToLife Ltd,Phua Yong Tat,"Director, 10% owner",241000,0.89,214490,NEW,0001493152-26-056026
+2026-12-09T21:32:05+00:00,2026-12-07,FBLL,Football Manager SPAC Inc.,League Capital LLC,10% owner,121244,,0,NEW,0001104659-26-135962
