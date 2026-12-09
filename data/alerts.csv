@@ -10444,3 +10444,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T21:17:04+00:00,FORM_144,SO,The Southern Company,proposed sale $1.01M,1012407,,https://www.sec.gov/Archives/edgar/data/1831824/000162828026078156/0001628280-26-078156-index.htm,LOW
 2026-12-09T21:17:08+00:00,FORM_144,STEP,STEPSTONE GROUP INC.,proposed sale $2.23M,2225675,,https://www.sec.gov/Archives/edgar/data/1822443/000195004726012060/0001950047-26-012060-index.htm,LOW
 2026-12-09T21:17:08+00:00,FORM_144,AS,"AMER SPORTS, INC.",proposed sale $1.84M,1838922,,https://www.sec.gov/Archives/edgar/data/2065419/000195004726012059/0001950047-26-012059-index.htm,LOW
+2026-12-09T21:21:54+00:00,FORM_144,VCEL,Vericel Corp,proposed sale $1.25M,1248376,,https://www.sec.gov/Archives/edgar/data/1313403/000195917326008712/0001959173-26-008712-index.htm,LOW
+2026-12-09T21:21:54+00:00,FORM_144,RDDT,"REDDIT, INC.",proposed sale $490K,490000,,https://www.sec.gov/Archives/edgar/data/1924581/000195004726012067/0001950047-26-012067-index.htm,LOW
+2026-12-09T21:21:55+00:00,FORM_144,AVBP,"ARRIVENT BIOPHARMA, INC.",proposed sale $1.72M,1723226,,https://www.sec.gov/Archives/edgar/data/2009257/000195004726012066/0001950047-26-012066-index.htm,LOW
+2026-12-09T21:21:55+00:00,FORM_144,UONE,"URBAN ONE, INC.",proposed sale $32K,31603,,https://www.sec.gov/Archives/edgar/data/1162953/000196430626000540/0001964306-26-000540-index.htm,LOW
