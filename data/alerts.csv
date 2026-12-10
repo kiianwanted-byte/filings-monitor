@@ -10682,3 +10682,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T22:46:49+00:00,FORM_144,CDNS,CADENCE DESIGN SYSTEMS INC,proposed sale $56K,56136,,https://www.sec.gov/Archives/edgar/data/1494211/000196858226001247/0001968582-26-001247-index.htm,LOW
 2026-12-10T22:46:49+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.14M,1140103,,https://www.sec.gov/Archives/edgar/data/2135135/000213513526000022/0002135135-26-000022-index.htm,LOW
 2026-12-10T23:07:05+00:00,FORM_144,S,"SentinelOne, Inc.",proposed sale $2.74M,2736980,,https://www.sec.gov/Archives/edgar/data/1866222/000195824426000787/0001958244-26-000787-index.htm,LOW
+2026-12-10T23:11:36+00:00,FORM_144,VKTX,"Viking Therapeutics, Inc.",proposed sale $3.01M,3005700,,https://www.sec.gov/Archives/edgar/data/1607678/000196858226001249/0001968582-26-001249-index.htm,LOW
+2026-12-10T23:11:36+00:00,FORM_144,ADPT,Adaptive Biotechnologies Corporation,proposed sale $5.48M,5476102,,https://www.sec.gov/Archives/edgar/data/1780649/000195824426000788/0001958244-26-000788-index.htm,LOW
