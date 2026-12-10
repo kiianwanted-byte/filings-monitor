@@ -10589,3 +10589,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T19:01:46+00:00,FORM_144,QMCO,QUANTUM CORP /DE/,proposed sale $66K,65534,,https://www.sec.gov/Archives/edgar/data/2027146/000197337926000399/0001973379-26-000399-index.htm,LOW
 2026-12-10T19:06:40+00:00,FORM_144,CMS,CMS ENERGY CORP,proposed sale $196K,196000,,https://www.sec.gov/Archives/edgar/data/1910076/000195917326008725/0001959173-26-008725-index.htm,LOW
 2026-12-10T19:06:41+00:00,STAKE_13D,,Factor Bioscience LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2088183/000208818326000002/0002088183-26-000002-index.htm,LOW
+2026-12-10T19:11:35+00:00,FORM_144,ZGN,Ermenegildo Zegna N.V.,proposed sale $1.61M,1613248,,https://www.sec.gov/Archives/edgar/data/2022341/000197337926000400/0001973379-26-000400-index.htm,LOW
