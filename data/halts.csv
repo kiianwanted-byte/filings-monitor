@@ -509,3 +509,5 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-09T21:21:42+00:00,ACRV,"Acrivon Therapeutics, Inc.",T1,News pending,16:16:43.990 12/09/2026,,NASDAQ,yes
 2026-12-09T21:21:42+00:00,ALGS,"Aligos Therapeutics, Cmn Stk",T3,News and resumption times,16:01:00.000 12/09/2026,16:35 ET 9 Dec (05:35 SGT 10 Dec),NASDAQ,no
 2026-12-09T21:41:30+00:00,ACRV,"Acrivon Therapeutics, Inc.",T3,News and resumption times,16:16:43.990 12/09/2026,17:00 ET 9 Dec (06:00 SGT 10 Dec),NASDAQ,no
+2026-12-10T03:56:45+00:00,AIFC,AI Financial Corp Common Stock,M1,Corporate action,20:56:00.020 12/09/2026,,NASDAQ,no
+2026-12-10T03:56:45+00:00,AOMC,,M1,Corporate action,20:56:00.030 12/09/2026,,NASDAQ,no
