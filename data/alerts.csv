@@ -10553,3 +10553,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T11:06:49+00:00,STAKE_13D,,Evernorth Holdings Inc.,Evernorth Holdings Inc. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2092592/000114036126047594/0001140361-26-047594-index.htm,LOW
 2026-12-10T11:11:50+00:00,INSIDER_BUY,ECX,ECARX Holdings Inc.,Shen Ziyu $414K,413959,1,https://www.sec.gov/Archives/edgar/data/1965904/000110465926136068/0001104659-26-136068-index.htm,MEDIUM
 2026-12-10T11:41:38+00:00,FORM_144,SILC,SILICOM LTD.,proposed sale $1.31M,1306368,,https://www.sec.gov/Archives/edgar/data/2110971/000197640826001043/0001976408-26-001043-index.htm,LOW
+2026-12-10T12:51:30+00:00,STAKE_13G,,Sageworth Trust Co,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1482688/000148268826000015/0001482688-26-000015-index.htm,LOW
+2026-12-10T12:51:30+00:00,STAKE_13G,,KERSTEN GEERT R,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1236030/000165495426010475/0001654954-26-010475-index.htm,LOW
