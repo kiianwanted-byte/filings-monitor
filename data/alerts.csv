@@ -10563,3 +10563,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T15:31:56+00:00,FORM_144,BLLN,"BillionToOne, Inc.",proposed sale $246K,246427,,https://www.sec.gov/Archives/edgar/data/2070849/000195917326008719/0001959173-26-008719-index.htm,LOW
 2026-12-10T15:31:57+00:00,FORM_144,RMNI,"Rimini Street, Inc.",proposed sale $2.01M,2006459,,https://www.sec.gov/Archives/edgar/data/1717861/000194984626000720/0001949846-26-000720-index.htm,LOW
 2026-12-10T15:41:50+00:00,FORM_144,POOL,POOL CORP,proposed sale $543K,542858,,https://www.sec.gov/Archives/edgar/data/1207898/000094584126000133/0000945841-26-000133-index.htm,LOW
+2026-12-10T15:51:36+00:00,STAKE_13G,,Research Alliance Corp V,Research Alliance Corp V (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2137779/000121390026128229/0001213900-26-128229-index.htm,LOW
