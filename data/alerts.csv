@@ -10626,3 +10626,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T21:26:48+00:00,FORM_144,AVY,Avery Dennison Corp,proposed sale $1.63M,1626135,,https://www.sec.gov/Archives/edgar/data/1392133/000195917326008735/0001959173-26-008735-index.htm,LOW
 2026-12-10T21:26:49+00:00,FORM_144,SWBI,"SMITH & WESSON BRANDS, INC.",proposed sale $778K,777840,,https://www.sec.gov/Archives/edgar/data/1712371/000195004726012104/0001950047-26-012104-index.htm,LOW
 2026-12-10T21:26:50+00:00,FORM_144,TFSL,TFS FINANCIAL CORPORATION,proposed sale $234K,234271,,https://www.sec.gov/Archives/edgar/data/1388161/000162828026078416/0001628280-26-078416-index.htm,LOW
+2026-12-10T21:31:56+00:00,FORM_144,LSCC,LATTICE SEMICONDUCTOR CORPORATION,proposed sale $214K,214127,,https://www.sec.gov/Archives/edgar/data/2055582/000195004726012107/0001950047-26-012107-index.htm,LOW
+2026-12-10T21:31:57+00:00,FORM_144,LYV,"LIVE NATION ENTERTAINMENT, INC.",proposed sale $193K,193483,,https://www.sec.gov/Archives/edgar/data/1335258/000195004726012106/0001950047-26-012106-index.htm,LOW
+2026-12-10T21:31:57+00:00,FORM_144,SITM,SITIME CORPORATION,proposed sale $684K,683906,,https://www.sec.gov/Archives/edgar/data/1790756/000195004726012105/0001950047-26-012105-index.htm,LOW
+2026-12-10T21:31:58+00:00,STAKE_13D,,Research Alliance Holdings V LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2137808/000213780826000007/0002137808-26-000007-index.htm,LOW
