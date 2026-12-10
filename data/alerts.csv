@@ -10668,3 +10668,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T22:01:55+00:00,FORM_144,OMDA,"Omada Health, Inc.",proposed sale $190K,189992,,https://www.sec.gov/Archives/edgar/data/2069522/000195004726012138/0001950047-26-012138-index.htm,LOW
 2026-12-10T22:12:14+00:00,FORM_144,CRAI,"CRA INTERNATIONAL, INC.",proposed sale $26K,25718,,https://www.sec.gov/Archives/edgar/data/1868844/000186884426000018/0001868844-26-000018-index.htm,LOW
 2026-12-10T22:12:14+00:00,FORM_144,AII,"American Integrity Insurance Group, Inc.",proposed sale $2.42M,2420000,,https://www.sec.gov/Archives/edgar/data/2063495/000208554126000007/0002085541-26-000007-index.htm,LOW
+2026-12-10T22:16:46+00:00,FORM_144,SWK,"STANLEY BLACK & DECKER, INC.",proposed sale $3.13M,3127500,,https://www.sec.gov/Archives/edgar/data/1115715/000195917326008736/0001959173-26-008736-index.htm,LOW
+2026-12-10T22:16:47+00:00,STAKE_13G,,"Allarity Therapeutics, Inc.","Allarity Therapeutics, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/1860657/000185141626000037/0001851416-26-000037-index.htm,LOW
