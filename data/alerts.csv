@@ -10622,3 +10622,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T21:21:44+00:00,FORM_144,PBAM,Private Bancorp of America Inc.,proposed sale $114K,113967,,https://www.sec.gov/Archives/edgar/data/1712251/000195004726012103/0001950047-26-012103-index.htm,LOW
 2026-12-10T21:21:44+00:00,FORM_144,EVCM,EverCommerce Inc.,proposed sale $3K,3008,,https://www.sec.gov/Archives/edgar/data/1856906/000195917326008734/0001959173-26-008734-index.htm,LOW
 2026-12-10T21:21:45+00:00,FORM_144,SITM,SITIME CORPORATION,proposed sale $275K,275453,,https://www.sec.gov/Archives/edgar/data/1834679/000195004726012102/0001950047-26-012102-index.htm,LOW
+2026-12-10T21:26:48+00:00,FORM_144,OSPN,Onespan Inc,proposed sale $1.29M,1294920,,https://www.sec.gov/Archives/edgar/data/1383360/000196922326001264/0001969223-26-001264-index.htm,LOW
+2026-12-10T21:26:48+00:00,FORM_144,AVY,Avery Dennison Corp,proposed sale $1.63M,1626135,,https://www.sec.gov/Archives/edgar/data/1392133/000195917326008735/0001959173-26-008735-index.htm,LOW
+2026-12-10T21:26:49+00:00,FORM_144,SWBI,"SMITH & WESSON BRANDS, INC.",proposed sale $778K,777840,,https://www.sec.gov/Archives/edgar/data/1712371/000195004726012104/0001950047-26-012104-index.htm,LOW
+2026-12-10T21:26:50+00:00,FORM_144,TFSL,TFS FINANCIAL CORPORATION,proposed sale $234K,234271,,https://www.sec.gov/Archives/edgar/data/1388161/000162828026078416/0001628280-26-078416-index.htm,LOW
