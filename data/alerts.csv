@@ -10594,3 +10594,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T19:31:39+00:00,FORM_144,HTFL,"Heartflow, Inc.",proposed sale $1.33M,1327159,,https://www.sec.gov/Archives/edgar/data/1900415/000195917326008727/0001959173-26-008727-index.htm,LOW
 2026-12-10T19:31:39+00:00,FORM_144,ELMT,Elmet Group Co.,proposed sale $346K,346400,,https://www.sec.gov/Archives/edgar/data/2129235/000195917326008726/0001959173-26-008726-index.htm,LOW
 2026-12-10T19:46:42+00:00,FORM_144,BVFL,"BV Financial, Inc.",proposed sale $151K,150917,,https://www.sec.gov/Archives/edgar/data/1531236/000195917326008728/0001959173-26-008728-index.htm,LOW
+2026-12-10T20:01:44+00:00,FORM_144,TROW,PRICE T ROWE GROUP INC,proposed sale $471K,471040,,https://www.sec.gov/Archives/edgar/data/2006959/000200695926000002/0002006959-26-000002-index.htm,LOW
