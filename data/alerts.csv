@@ -10679,3 +10679,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T22:36:43+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $204K,204197,,https://www.sec.gov/Archives/edgar/data/2137290/000213729026000003/0002137290-26-000003-index.htm,LOW
 2026-12-10T22:41:41+00:00,FORM_144,NVDA,NVIDIA Corporation,proposed sale $4.38M,4383899,,https://www.sec.gov/Archives/edgar/data/1588670/000195824426000786/0001958244-26-000786-index.htm,LOW
 2026-12-10T22:41:41+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $17K,17016,,https://www.sec.gov/Archives/edgar/data/2137243/000213724326000007/0002137243-26-000007-index.htm,LOW
+2026-12-10T22:46:49+00:00,FORM_144,CDNS,CADENCE DESIGN SYSTEMS INC,proposed sale $56K,56136,,https://www.sec.gov/Archives/edgar/data/1494211/000196858226001247/0001968582-26-001247-index.htm,LOW
+2026-12-10T22:46:49+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.14M,1140103,,https://www.sec.gov/Archives/edgar/data/2135135/000213513526000022/0002135135-26-000022-index.htm,LOW
