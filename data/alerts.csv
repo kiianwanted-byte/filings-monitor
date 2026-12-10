@@ -10632,3 +10632,13 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T21:31:58+00:00,STAKE_13D,,Research Alliance Holdings V LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2137808/000213780826000007/0002137808-26-000007-index.htm,LOW
 2026-12-10T21:36:48+00:00,FORM_144,DG,DOLLAR GENERAL CORPORATION,proposed sale $666K,665709,,https://www.sec.gov/Archives/edgar/data/1826409/000195004726012109/0001950047-26-012109-index.htm,LOW
 2026-12-10T21:36:49+00:00,FORM_144,OSW,ONESPAWORLD HOLDINGS LIMITED,proposed sale $325K,324796,,https://www.sec.gov/Archives/edgar/data/1758488/000195004726012108/0001950047-26-012108-index.htm,LOW
+2026-12-10T21:41:35+00:00,INSIDER_CLUSTER,MTDR,Matador Resources Co,Ward Susan M $240K,239500,1,https://www.sec.gov/Archives/edgar/data/1623187/000162318726000005/0001623187-26-000005-index.htm,HIGH
+2026-12-10T21:41:43+00:00,FORM_144,OMDA,"Omada Health, Inc.",proposed sale $86K,86351,,https://www.sec.gov/Archives/edgar/data/2067605/000195004726012118/0001950047-26-012118-index.htm,LOW
+2026-12-10T21:41:43+00:00,FORM_144,OKTA,"Okta, Inc.",proposed sale $3.47M,3467101,,https://www.sec.gov/Archives/edgar/data/2010033/000195004726012117/0001950047-26-012117-index.htm,LOW
+2026-12-10T21:41:44+00:00,FORM_144,P,"Everpure, Inc.",proposed sale $5.66M,5664000,,https://www.sec.gov/Archives/edgar/data/1651902/000195004726012116/0001950047-26-012116-index.htm,LOW
+2026-12-10T21:41:44+00:00,FORM_144,P,"Everpure, Inc.",proposed sale $5.66M,5664000,,https://www.sec.gov/Archives/edgar/data/1651902/000195004726012115/0001950047-26-012115-index.htm,LOW
+2026-12-10T21:41:45+00:00,FORM_144,OMDA,"Omada Health, Inc.",proposed sale $51K,51005,,https://www.sec.gov/Archives/edgar/data/2069137/000195004726012114/0001950047-26-012114-index.htm,LOW
+2026-12-10T21:41:46+00:00,FORM_144,OMER,OMEROS CORPORATION,proposed sale $762K,761500,,https://www.sec.gov/Archives/edgar/data/1778968/000195004726012113/0001950047-26-012113-index.htm,LOW
+2026-12-10T21:41:46+00:00,FORM_144,RSKD,Riskified Ltd.,proposed sale $8.84M,8839175,,https://www.sec.gov/Archives/edgar/data/1907705/000195004726012112/0001950047-26-012112-index.htm,LOW
+2026-12-10T21:41:47+00:00,FORM_144,INTA,INTAPP INC,proposed sale $1.83M,1825200,,https://www.sec.gov/Archives/edgar/data/1565687/000195004726012111/0001950047-26-012111-index.htm,LOW
+2026-12-10T21:41:47+00:00,FORM_144,DFTX,"DEFINIUM THERAPEUTICS, INC.",proposed sale $3.81M,3811244,,https://www.sec.gov/Archives/edgar/data/1897557/000195004726012110/0001950047-26-012110-index.htm,LOW
