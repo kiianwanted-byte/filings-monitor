@@ -10544,3 +10544,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T01:06:35+00:00,FORM_144,SYM,Symbotic Inc.,proposed sale $351.54M,351540225,,https://www.sec.gov/Archives/edgar/data/2167857/000149315226056073/0001493152-26-056073-index.htm,MEDIUM
 2026-12-10T01:11:48+00:00,INSIDER_CLUSTER,QTRX,Quanterix Corp,Flynn Karen $273K,272899,2,https://www.sec.gov/Archives/edgar/data/1553599/000155359926000004/0001553599-26-000004-index.htm,HIGH
 2026-12-10T01:11:50+00:00,STAKE_13D,,"Saba Capital Management, L.P.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1510281/000106299326006464/0001062993-26-006464-index.htm,LOW
+2026-12-10T01:16:44+00:00,FORM_144,SARO,"StandardAero, Inc.",proposed sale $452.45M,452454355,,https://www.sec.gov/Archives/edgar/data/2035691/000149315226056074/0001493152-26-056074-index.htm,MEDIUM
