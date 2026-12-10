@@ -10665,3 +10665,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T21:51:59+00:00,FORM_144,MYO,"MYOMO, INC.",proposed sale $17K,16672,,https://www.sec.gov/Archives/edgar/data/1853204/000195004726012130/0001950047-26-012130-index.htm,LOW
 2026-12-10T21:52:00+00:00,FORM_144,SPOT,SPOTIFY TECHNOLOGY S.A.,proposed sale $1.60M,1604367,,https://www.sec.gov/Archives/edgar/data/1967030/000195004726012129/0001950047-26-012129-index.htm,LOW
 2026-12-10T21:56:45+00:00,FORM_144,AMAL,Amalgamated Financial Corp.,proposed sale $352K,352160,,https://www.sec.gov/Archives/edgar/data/1848474/000197407826000441/0001974078-26-000441-index.htm,LOW
+2026-12-10T22:01:55+00:00,FORM_144,OMDA,"Omada Health, Inc.",proposed sale $190K,189992,,https://www.sec.gov/Archives/edgar/data/2069522/000195004726012138/0001950047-26-012138-index.htm,LOW
