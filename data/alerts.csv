@@ -10583,3 +10583,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T18:26:40+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $238,238,,https://www.sec.gov/Archives/edgar/data/2126748/000212674826000023/0002126748-26-000023-index.htm,LOW
 2026-12-10T18:31:48+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.58M,1581881,,https://www.sec.gov/Archives/edgar/data/2126744/000212674426000029/0002126744-26-000029-index.htm,LOW
 2026-12-10T18:36:40+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $21K,20599,,https://www.sec.gov/Archives/edgar/data/2152878/000215287826000014/0002152878-26-000014-index.htm,LOW
+2026-12-10T18:41:45+00:00,FORM_144,VMRK,VIVMARK RESIDENTIAL,proposed sale $3.28M,3279290,,https://www.sec.gov/Archives/edgar/data/1219726/000195917326008724/0001959173-26-008724-index.htm,LOW
