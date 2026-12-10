@@ -10672,3 +10672,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T22:16:47+00:00,STAKE_13G,,"Allarity Therapeutics, Inc.","Allarity Therapeutics, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/1860657/000185141626000037/0001851416-26-000037-index.htm,LOW
 2026-12-10T22:21:55+00:00,FORM_144,BKSY,BlackSky Technology Inc.,proposed sale $228K,227839,,https://www.sec.gov/Archives/edgar/data/1753539/000134998326000017/0001349983-26-000017-index.htm,LOW
 2026-12-10T22:21:55+00:00,STAKE_13G,,HIGH WEST PARTNERS LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2168740/000119312526493393/0001193125-26-493393-index.htm,LOW
+2026-12-10T22:32:10+00:00,FORM_144,BKSY,BlackSky Technology Inc.,proposed sale $195K,195288,,https://www.sec.gov/Archives/edgar/data/1753539/000140095426000015/0001400954-26-000015-index.htm,LOW
+2026-12-10T22:32:11+00:00,FORM_144,AAOI,"APPLIED OPTOELECTRONICS, INC.",proposed sale $147K,147499,,https://www.sec.gov/Archives/edgar/data/1587599/000197407826000442/0001974078-26-000442-index.htm,LOW
