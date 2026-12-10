@@ -10551,3 +10551,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T02:36:44+00:00,FORM_144,SARO,"StandardAero, Inc.",proposed sale $106.02M,106017681,,https://www.sec.gov/Archives/edgar/data/2038483/000090514826005269/0000905148-26-005269-index.htm,MEDIUM
 2026-12-10T11:06:49+00:00,FORM_144,RDCM,Radcom Ltd.,proposed sale $19K,19056,,https://www.sec.gov/Archives/edgar/data/2046196/000197640826001042/0001976408-26-001042-index.htm,LOW
 2026-12-10T11:06:49+00:00,STAKE_13D,,Evernorth Holdings Inc.,Evernorth Holdings Inc. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2092592/000114036126047594/0001140361-26-047594-index.htm,LOW
+2026-12-10T11:11:50+00:00,INSIDER_BUY,ECX,ECARX Holdings Inc.,Shen Ziyu $414K,413959,1,https://www.sec.gov/Archives/edgar/data/1965904/000110465926136068/0001104659-26-136068-index.htm,MEDIUM
