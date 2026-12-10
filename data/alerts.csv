@@ -10520,3 +10520,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-09T23:56:40+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.22M,1219645,,https://www.sec.gov/Archives/edgar/data/2126752/000212675226000038/0002126752-26-000038-index.htm,LOW
 2026-12-10T00:01:39+00:00,INSIDER_CLUSTER,NTHI,"NEONC TECHNOLOGIES HOLDINGS, INC.",CHEN THOMAS C $15K,14820,2,https://www.sec.gov/Archives/edgar/data/1998682/000121390026128106/0001213900-26-128106-index.htm,HIGH
 2026-12-10T00:01:42+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $68K,68258,,https://www.sec.gov/Archives/edgar/data/2135154/000213515426000010/0002135154-26-000010-index.htm,LOW
+2026-12-10T00:06:38+00:00,FORM_144,GE,GENERAL ELECTRIC CO,proposed sale $3.52M,3519267,,https://www.sec.gov/Archives/edgar/data/1205247/000197372726000066/0001973727-26-000066-index.htm,LOW
+2026-12-10T00:06:38+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $986,986,,https://www.sec.gov/Archives/edgar/data/2126748/000212674826000022/0002126748-26-000022-index.htm,LOW
