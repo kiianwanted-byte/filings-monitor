@@ -10630,3 +10630,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T21:31:57+00:00,FORM_144,LYV,"LIVE NATION ENTERTAINMENT, INC.",proposed sale $193K,193483,,https://www.sec.gov/Archives/edgar/data/1335258/000195004726012106/0001950047-26-012106-index.htm,LOW
 2026-12-10T21:31:57+00:00,FORM_144,SITM,SITIME CORPORATION,proposed sale $684K,683906,,https://www.sec.gov/Archives/edgar/data/1790756/000195004726012105/0001950047-26-012105-index.htm,LOW
 2026-12-10T21:31:58+00:00,STAKE_13D,,Research Alliance Holdings V LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2137808/000213780826000007/0002137808-26-000007-index.htm,LOW
+2026-12-10T21:36:48+00:00,FORM_144,DG,DOLLAR GENERAL CORPORATION,proposed sale $666K,665709,,https://www.sec.gov/Archives/edgar/data/1826409/000195004726012109/0001950047-26-012109-index.htm,LOW
+2026-12-10T21:36:49+00:00,FORM_144,OSW,ONESPAWORLD HOLDINGS LIMITED,proposed sale $325K,324796,,https://www.sec.gov/Archives/edgar/data/1758488/000195004726012108/0001950047-26-012108-index.htm,LOW
