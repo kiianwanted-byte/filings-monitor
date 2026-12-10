@@ -10526,3 +10526,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T00:16:40+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $20K,20287,,https://www.sec.gov/Archives/edgar/data/2152878/000215287826000013/0002152878-26-000013-index.htm,LOW
 2026-12-10T00:21:51+00:00,INSIDER_CLUSTER,REI,"RING ENERGY, INC.",Johl Sundip Singh $142K,142240,0,https://www.sec.gov/Archives/edgar/data/2111739/000162828026078252/0001628280-26-078252-index.htm,HIGH
 2026-12-10T00:26:36+00:00,FORM_144,AETR,Aetherion Technologies Inc.,proposed sale $285K,284935,,https://www.sec.gov/Archives/edgar/data/1370416/000119312526492331/0001193125-26-492331-index.htm,LOW
+2026-12-10T00:31:34+00:00,FORM_144,WGS,GeneDx Holdings Corp.,proposed sale $322K,322500,,https://www.sec.gov/Archives/edgar/data/1944119/000162828026078257/0001628280-26-078257-index.htm,LOW
+2026-12-10T00:31:34+00:00,FORM_144,WGS,GeneDx Holdings Corp.,proposed sale $911K,910600,,https://www.sec.gov/Archives/edgar/data/1818331/000162828026078254/0001628280-26-078254-index.htm,LOW
