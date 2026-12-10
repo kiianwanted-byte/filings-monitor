@@ -10523,3 +10523,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T00:06:38+00:00,FORM_144,GE,GENERAL ELECTRIC CO,proposed sale $3.52M,3519267,,https://www.sec.gov/Archives/edgar/data/1205247/000197372726000066/0001973727-26-000066-index.htm,LOW
 2026-12-10T00:06:38+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $986,986,,https://www.sec.gov/Archives/edgar/data/2126748/000212674826000022/0002126748-26-000022-index.htm,LOW
 2026-12-10T00:11:39+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.77M,1767971,,https://www.sec.gov/Archives/edgar/data/2126744/000212674426000028/0002126744-26-000028-index.htm,LOW
+2026-12-10T00:16:40+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $20K,20287,,https://www.sec.gov/Archives/edgar/data/2152878/000215287826000013/0002152878-26-000013-index.htm,LOW
