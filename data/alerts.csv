@@ -10548,3 +10548,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T01:46:31+00:00,STAKE_13G,,"Elroy Air, Inc.","Elroy Air, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/2088805/000121390026128120/0001213900-26-128120-index.htm,LOW
 2026-12-10T02:01:39+00:00,INSIDER_CLUSTER,CTRN,Citi Trends Inc,Faw Benjamin Taylor $185K,185000,5,https://www.sec.gov/Archives/edgar/data/2105018/000110465926136043/0001104659-26-136043-index.htm,HIGH
 2026-12-10T02:06:44+00:00,INSIDER_CLUSTER,CTRN,Citi Trends Inc,Heath David A $38K,37939,5,https://www.sec.gov/Archives/edgar/data/2027104/000110465926136044/0001104659-26-136044-index.htm,HIGH
+2026-12-10T02:36:44+00:00,FORM_144,SARO,"StandardAero, Inc.",proposed sale $106.02M,106017681,,https://www.sec.gov/Archives/edgar/data/2038483/000090514826005269/0000905148-26-005269-index.htm,MEDIUM
