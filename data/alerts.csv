@@ -10568,3 +10568,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T16:11:38+00:00,FORM_144,NXT,Nextpower Inc.,proposed sale $1.48M,1476714,,https://www.sec.gov/Archives/edgar/data/1852131/000195917326008721/0001959173-26-008721-index.htm,LOW
 2026-12-10T16:16:38+00:00,INSIDER_CLUSTER,CLF,CLEVELAND-CLIFFS INC.,Goncalves Celso L Jr $1.10M,1104040,0,https://www.sec.gov/Archives/edgar/data/1880965/000076406526000121/0000764065-26-000121-index.htm,HIGH
 2026-12-10T16:31:34+00:00,FORM_144,BV,"BrightView Holdings, Inc.",proposed sale $394K,393580,,https://www.sec.gov/Archives/edgar/data/1734713/000195917326008722/0001959173-26-008722-index.htm,LOW
+2026-12-10T16:41:42+00:00,INSIDER_BUY,,"Partners Group Growth, LLC",Partners Group Finance (USD) AG $10.00M,10000000,9,https://www.sec.gov/Archives/edgar/data/2089261/000208926126000009/0002089261-26-000009-index.htm,LOW
