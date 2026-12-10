@@ -10566,3 +10566,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T15:51:36+00:00,STAKE_13G,,Research Alliance Corp V,Research Alliance Corp V (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2137779/000121390026128229/0001213900-26-128229-index.htm,LOW
 2026-12-10T15:56:50+00:00,FORM_144,SHOO,"STEVEN MADDEN, LTD.",proposed sale $186K,186340,,https://www.sec.gov/Archives/edgar/data/1428774/000195917326008720/0001959173-26-008720-index.htm,LOW
 2026-12-10T16:11:38+00:00,FORM_144,NXT,Nextpower Inc.,proposed sale $1.48M,1476714,,https://www.sec.gov/Archives/edgar/data/1852131/000195917326008721/0001959173-26-008721-index.htm,LOW
+2026-12-10T16:16:38+00:00,INSIDER_CLUSTER,CLF,CLEVELAND-CLIFFS INC.,Goncalves Celso L Jr $1.10M,1104040,0,https://www.sec.gov/Archives/edgar/data/1880965/000076406526000121/0000764065-26-000121-index.htm,HIGH
