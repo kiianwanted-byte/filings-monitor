@@ -10666,3 +10666,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T21:52:00+00:00,FORM_144,SPOT,SPOTIFY TECHNOLOGY S.A.,proposed sale $1.60M,1604367,,https://www.sec.gov/Archives/edgar/data/1967030/000195004726012129/0001950047-26-012129-index.htm,LOW
 2026-12-10T21:56:45+00:00,FORM_144,AMAL,Amalgamated Financial Corp.,proposed sale $352K,352160,,https://www.sec.gov/Archives/edgar/data/1848474/000197407826000441/0001974078-26-000441-index.htm,LOW
 2026-12-10T22:01:55+00:00,FORM_144,OMDA,"Omada Health, Inc.",proposed sale $190K,189992,,https://www.sec.gov/Archives/edgar/data/2069522/000195004726012138/0001950047-26-012138-index.htm,LOW
+2026-12-10T22:12:14+00:00,FORM_144,CRAI,"CRA INTERNATIONAL, INC.",proposed sale $26K,25718,,https://www.sec.gov/Archives/edgar/data/1868844/000186884426000018/0001868844-26-000018-index.htm,LOW
+2026-12-10T22:12:14+00:00,FORM_144,AII,"American Integrity Insurance Group, Inc.",proposed sale $2.42M,2420000,,https://www.sec.gov/Archives/edgar/data/2063495/000208554126000007/0002085541-26-000007-index.htm,LOW
