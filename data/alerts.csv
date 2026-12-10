@@ -10607,3 +10607,8 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T21:07:29+00:00,FORM_144,SND,"Smart Sand, Inc.",proposed sale $226K,226500,,https://www.sec.gov/Archives/edgar/data/1529628/000196922326001263/0001969223-26-001263-index.htm,LOW
 2026-12-10T21:07:30+00:00,STAKE_13G,,"JANE STREET GROUP, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1595888/000159588826000178/0001595888-26-000178-index.htm,LOW
 2026-12-10T21:07:30+00:00,STAKE_13D,,PRF Technologies Ltd.,PRF Technologies Ltd. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1801834/000117891326005646/0001178913-26-005646-index.htm,LOW
+2026-12-10T21:11:46+00:00,INSIDER_BUY,OIG,Orion180 Insurance Group Inc.,DEUTSCH ROBERT V $286K,285852,1,https://www.sec.gov/Archives/edgar/data/2124472/000162828026078400/0001628280-26-078400-index.htm,MEDIUM
+2026-12-10T21:11:54+00:00,FORM_144,VRSK,"Verisk Analytics, Inc.",proposed sale $1.19M,1190952,,https://www.sec.gov/Archives/edgar/data/1707813/000196430626000541/0001964306-26-000541-index.htm,LOW
+2026-12-10T21:11:54+00:00,FORM_144,INSW,"INTERNATIONAL SEAWAYS, INC.",proposed sale $1.04M,1037059,,https://www.sec.gov/Archives/edgar/data/1679049/000195004726012099/0001950047-26-012099-index.htm,LOW
+2026-12-10T21:11:55+00:00,FORM_144,AS,"AMER SPORTS, INC.",proposed sale $5.89M,5891069,,https://www.sec.gov/Archives/edgar/data/1988894/000195004726012098/0001950047-26-012098-index.htm,LOW
+2026-12-10T21:11:56+00:00,FORM_144,TRUP,"TRUPANION, INC.",proposed sale $77K,77160,,https://www.sec.gov/Archives/edgar/data/1657025/000195004726012097/0001950047-26-012097-index.htm,LOW
