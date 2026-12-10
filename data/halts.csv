@@ -525,3 +525,4 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-10T15:11:44+00:00,HOID,Tuttle - Rareview Humanoid Robotics ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",10:10:56.523 12/10/2026,,Non NASDAQ,no
 2026-12-10T15:11:44+00:00,BURU,"Nuburu, Inc.",T3,News and resumption times,09:26:22.895 12/10/2026,09:50 ET 10 Dec (22:50 SGT),AMEX,no
 2026-12-10T15:16:32+00:00,BURU,"Nuburu, Inc",H11,Regulatory concern,09:54:58.398 12/10/2026,,AMEX,no
+2026-12-10T16:11:32+00:00,RYDE,Ryde Group Ltd. Class A Ordinary Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",11:10:41.683 12/10/2026,,AMEX,no
