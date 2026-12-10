@@ -10597,3 +10597,13 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T20:01:44+00:00,FORM_144,TROW,PRICE T ROWE GROUP INC,proposed sale $471K,471040,,https://www.sec.gov/Archives/edgar/data/2006959/000200695926000002/0002006959-26-000002-index.htm,LOW
 2026-12-10T20:51:35+00:00,FORM_144,FERG,Ferguson Enterprises Inc. /DE/,proposed sale $233K,232656,,https://www.sec.gov/Archives/edgar/data/2011641/000195917326008729/0001959173-26-008729-index.htm,LOW
 2026-12-10T20:51:36+00:00,FORM_144,ODC,Oil-Dri Corporation of America,proposed sale $779K,779425,,https://www.sec.gov/Archives/edgar/data/1660689/000162828026078378/0001628280-26-078378-index.htm,LOW
+2026-12-10T21:07:18+00:00,FORM_144,SNPS,"SYNOPSYS, INC.",proposed sale $1.01M,1007673,,https://www.sec.gov/Archives/edgar/data/1711671/000195004726012096/0001950047-26-012096-index.htm,LOW
+2026-12-10T21:07:20+00:00,FORM_144,WAB,WESTINGHOUSE AIR BRAKE TECHNOLOGIES CORPORATION,proposed sale $382K,382357,,https://www.sec.gov/Archives/edgar/data/1767838/000195004726012095/0001950047-26-012095-index.htm,LOW
+2026-12-10T21:07:22+00:00,FORM_144,BETA,"BETA Technologies, Inc.",proposed sale $258K,258194,,https://www.sec.gov/Archives/edgar/data/2090083/000195917326008730/0001959173-26-008730-index.htm,LOW
+2026-12-10T21:07:24+00:00,FORM_144,OPRT,Oportun Financial Corp,proposed sale $61K,60745,,https://www.sec.gov/Archives/edgar/data/1853965/000192109426001318/0001921094-26-001318-index.htm,LOW
+2026-12-10T21:07:25+00:00,FORM_144,NTAP,"NETAPP, INC.",proposed sale $181K,180520,,https://www.sec.gov/Archives/edgar/data/1911064/000195004726012094/0001950047-26-012094-index.htm,LOW
+2026-12-10T21:07:27+00:00,FORM_144,DXCM,"DEXCOM, INC.",proposed sale $340K,340406,,https://www.sec.gov/Archives/edgar/data/1681267/000195004726012093/0001950047-26-012093-index.htm,LOW
+2026-12-10T21:07:27+00:00,FORM_144,ACGL,ARCH CAPITAL GROUP LTD.,proposed sale $1.75M,1753468,,https://www.sec.gov/Archives/edgar/data/1227095/000192109426001317/0001921094-26-001317-index.htm,LOW
+2026-12-10T21:07:29+00:00,FORM_144,SND,"Smart Sand, Inc.",proposed sale $226K,226500,,https://www.sec.gov/Archives/edgar/data/1529628/000196922326001263/0001969223-26-001263-index.htm,LOW
+2026-12-10T21:07:30+00:00,STAKE_13G,,"JANE STREET GROUP, LLC",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1595888/000159588826000178/0001595888-26-000178-index.htm,LOW
+2026-12-10T21:07:30+00:00,STAKE_13D,,PRF Technologies Ltd.,PRF Technologies Ltd. (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1801834/000117891326005646/0001178913-26-005646-index.htm,LOW
