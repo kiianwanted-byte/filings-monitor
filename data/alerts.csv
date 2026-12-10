@@ -10619,3 +10619,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T21:16:51+00:00,FORM_144,COHN,Cohen & Co Inc.,proposed sale $4K,3535,,https://www.sec.gov/Archives/edgar/data/1478247/000195779926000221/0001957799-26-000221-index.htm,LOW
 2026-12-10T21:16:52+00:00,FORM_144,FSTR,FOSTER L B CO,proposed sale $194K,193716,,https://www.sec.gov/Archives/edgar/data/1228393/000195917326008731/0001959173-26-008731-index.htm,LOW
 2026-12-10T21:16:52+00:00,FORM_144,INSW,"INTERNATIONAL SEAWAYS, INC.",proposed sale $594K,593583,,https://www.sec.gov/Archives/edgar/data/1699442/000195004726012100/0001950047-26-012100-index.htm,LOW
+2026-12-10T21:21:44+00:00,FORM_144,PBAM,Private Bancorp of America Inc.,proposed sale $114K,113967,,https://www.sec.gov/Archives/edgar/data/1712251/000195004726012103/0001950047-26-012103-index.htm,LOW
+2026-12-10T21:21:44+00:00,FORM_144,EVCM,EverCommerce Inc.,proposed sale $3K,3008,,https://www.sec.gov/Archives/edgar/data/1856906/000195917326008734/0001959173-26-008734-index.htm,LOW
+2026-12-10T21:21:45+00:00,FORM_144,SITM,SITIME CORPORATION,proposed sale $275K,275453,,https://www.sec.gov/Archives/edgar/data/1834679/000195004726012102/0001950047-26-012102-index.htm,LOW
