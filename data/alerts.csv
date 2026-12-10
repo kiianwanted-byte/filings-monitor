@@ -10560,3 +10560,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T14:41:38+00:00,FORM_144,CGNX,COGNEX CORP,proposed sale $1.25M,1251523,,https://www.sec.gov/Archives/edgar/data/1199723/000119972326000008/0001199723-26-000008-index.htm,LOW
 2026-12-10T15:06:33+00:00,FORM_144,UMAC,"Unusual Machines, Inc.",proposed sale $908K,908000,,https://www.sec.gov/Archives/edgar/data/1956955/000194984626000719/0001949846-26-000719-index.htm,LOW
 2026-12-10T15:06:34+00:00,FORM_144,BLBD,Blue Bird Corp,proposed sale $170K,170000,,https://www.sec.gov/Archives/edgar/data/1884757/000188475726000008/0001884757-26-000008-index.htm,LOW
+2026-12-10T15:31:56+00:00,FORM_144,BLLN,"BillionToOne, Inc.",proposed sale $246K,246427,,https://www.sec.gov/Archives/edgar/data/2070849/000195917326008719/0001959173-26-008719-index.htm,LOW
+2026-12-10T15:31:57+00:00,FORM_144,RMNI,"Rimini Street, Inc.",proposed sale $2.01M,2006459,,https://www.sec.gov/Archives/edgar/data/1717861/000194984626000720/0001949846-26-000720-index.htm,LOW
