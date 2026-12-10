@@ -529,3 +529,4 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-10T16:31:40+00:00,RYDE,Ryde Group Ltd. Class A Ordinary Shares,M,"Volatility pause, single stock (NYSE or other exchange listed)",11:31:19.493 12/10/2026,,AMEX,no
 2026-12-10T16:46:34+00:00,XX,"Roundhill S&P 500 Target 10,000 2030 ETF",M,"Volatility pause, single stock (NYSE or other exchange listed)",11:43:30.250 12/10/2026,,Non NASDAQ,no
 2026-12-10T19:16:36+00:00,WWJD,Inspire International ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",14:13:37.716 12/10/2026,,NYSE Arca,no
+2026-12-10T19:21:42+00:00,WWJD,Inspire International ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",14:18:52.720 12/10/2026,,NYSE Arca,no
