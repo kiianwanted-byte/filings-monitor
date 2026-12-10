@@ -511,3 +511,10 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-09T21:41:30+00:00,ACRV,"Acrivon Therapeutics, Inc.",T3,News and resumption times,16:16:43.990 12/09/2026,17:00 ET 9 Dec (06:00 SGT 10 Dec),NASDAQ,no
 2026-12-10T03:56:45+00:00,AIFC,AI Financial Corp Common Stock,M1,Corporate action,20:56:00.020 12/09/2026,,NASDAQ,no
 2026-12-10T03:56:45+00:00,AOMC,,M1,Corporate action,20:56:00.030 12/09/2026,,NASDAQ,no
+2026-12-10T14:02:02+00:00,RNAQW,Rainier Acquisition Corp Wrrnt,T3,News and resumption times,07:55:00.000 12/10/2026,08:35 ET 10 Dec (21:35 SGT),NASDAQ,no
+2026-12-10T14:02:02+00:00,RNAQ,Rainier Acquisition Co Cl A OS,T3,News and resumption times,07:55:00.000 12/10/2026,08:30 ET 10 Dec (21:30 SGT),NASDAQ,no
+2026-12-10T14:02:02+00:00,RNAQU,Rainier Acquisition Corp Unit,T3,News and resumption times,07:55:00.000 12/10/2026,08:35 ET 10 Dec (21:35 SGT),NASDAQ,no
+2026-12-10T14:02:02+00:00,BRKHU,Burtech Acquisition Co II Unit,T3,News and resumption times,07:10:00.003 12/10/2026,08:10 ET 10 Dec (21:10 SGT),NASDAQ,no
+2026-12-10T14:02:02+00:00,BRKH,Burtech Acq Corp II Cl A Ord S,T3,News and resumption times,07:10:00.000 12/10/2026,08:05 ET 10 Dec (21:05 SGT),NASDAQ,no
+2026-12-10T14:02:02+00:00,BRKHW,Burtech Acquisition Co II Wrt,T3,News and resumption times,07:10:00.003 12/10/2026,08:10 ET 10 Dec (21:10 SGT),NASDAQ,no
+2026-12-10T14:02:02+00:00,RPID,Rapid Micro Biosystems Cl A Cm,D,Security deletion or delisting,19:50:00.000 12/08/2026,00:00 ET 10 Dec (13:00 SGT),NASDAQ,no
