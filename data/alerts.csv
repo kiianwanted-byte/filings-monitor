@@ -10556,3 +10556,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T12:51:30+00:00,STAKE_13G,,Sageworth Trust Co,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1482688/000148268826000015/0001482688-26-000015-index.htm,LOW
 2026-12-10T12:51:30+00:00,STAKE_13G,,KERSTEN GEERT R,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1236030/000165495426010475/0001654954-26-010475-index.htm,LOW
 2026-12-10T13:41:43+00:00,INSIDER_CLUSTER,CADL,"Candel Therapeutics, Inc.",Schoch Charles $15K,14760,1,https://www.sec.gov/Archives/edgar/data/2007349/000200734926000002/0002007349-26-000002-index.htm,HIGH
+2026-12-10T14:21:51+00:00,FORM_144,TFSL,TFS FINANCIAL CORPORATION,proposed sale $126K,125545,,https://www.sec.gov/Archives/edgar/data/1757689/000195917326008718/0001959173-26-008718-index.htm,LOW
