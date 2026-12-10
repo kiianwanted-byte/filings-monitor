@@ -10541,3 +10541,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T00:56:41+00:00,FORM_144,ESTC,Elastic N.V.,proposed sale $498K,497880,,https://www.sec.gov/Archives/edgar/data/1753445/000112329226001624/0001123292-26-001624-index.htm,LOW
 2026-12-10T01:01:45+00:00,FORM_144,ESTC,Elastic N.V.,proposed sale $678K,678427,,https://www.sec.gov/Archives/edgar/data/1894706/000112329226001634/0001123292-26-001634-index.htm,LOW
 2026-12-10T01:01:46+00:00,FORM_144,ESTC,Elastic N.V.,proposed sale $2.21M,2212828,,https://www.sec.gov/Archives/edgar/data/1829070/000112329226001632/0001123292-26-001632-index.htm,LOW
+2026-12-10T01:06:35+00:00,FORM_144,SYM,Symbotic Inc.,proposed sale $351.54M,351540225,,https://www.sec.gov/Archives/edgar/data/2167857/000149315226056073/0001493152-26-056073-index.htm,MEDIUM
