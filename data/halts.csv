@@ -518,3 +518,6 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-10T14:02:02+00:00,BRKH,Burtech Acq Corp II Cl A Ord S,T3,News and resumption times,07:10:00.000 12/10/2026,08:05 ET 10 Dec (21:05 SGT),NASDAQ,no
 2026-12-10T14:02:02+00:00,BRKHW,Burtech Acquisition Co II Wrt,T3,News and resumption times,07:10:00.003 12/10/2026,08:10 ET 10 Dec (21:10 SGT),NASDAQ,no
 2026-12-10T14:02:02+00:00,RPID,Rapid Micro Biosystems Cl A Cm,D,Security deletion or delisting,19:50:00.000 12/08/2026,00:00 ET 10 Dec (13:00 SGT),NASDAQ,no
+2026-12-10T14:36:43+00:00,NVOH,Novo Nordisk A/S B Shares ADRhedged,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:33:27.090 12/10/2026,,NYSE Arca,no
+2026-12-10T14:36:43+00:00,WBIE,William Blair International Equity ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:32:46.816 12/10/2026,,NYSE Arca,no
+2026-12-10T14:36:43+00:00,BURU,"Nuburu, Inc.",T1,News pending,09:26:22.895 12/10/2026,,AMEX,yes
