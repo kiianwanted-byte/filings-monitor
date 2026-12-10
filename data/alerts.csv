@@ -10612,3 +10612,10 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T21:11:54+00:00,FORM_144,INSW,"INTERNATIONAL SEAWAYS, INC.",proposed sale $1.04M,1037059,,https://www.sec.gov/Archives/edgar/data/1679049/000195004726012099/0001950047-26-012099-index.htm,LOW
 2026-12-10T21:11:55+00:00,FORM_144,AS,"AMER SPORTS, INC.",proposed sale $5.89M,5891069,,https://www.sec.gov/Archives/edgar/data/1988894/000195004726012098/0001950047-26-012098-index.htm,LOW
 2026-12-10T21:11:56+00:00,FORM_144,TRUP,"TRUPANION, INC.",proposed sale $77K,77160,,https://www.sec.gov/Archives/edgar/data/1657025/000195004726012097/0001950047-26-012097-index.htm,LOW
+2026-12-10T21:16:49+00:00,FORM_144,SNOW,Snowflake Inc.,proposed sale $291K,291461,,https://www.sec.gov/Archives/edgar/data/1715472/000195917326008733/0001959173-26-008733-index.htm,LOW
+2026-12-10T21:16:49+00:00,FORM_144,VCEL,Vericel Corp,proposed sale $1.16M,1156965,,https://www.sec.gov/Archives/edgar/data/1313403/000195917326008732/0001959173-26-008732-index.htm,LOW
+2026-12-10T21:16:50+00:00,FORM_144,GEF,"GREIF, INC",proposed sale $129K,128832,,https://www.sec.gov/Archives/edgar/data/1628498/000197248126000324/0001972481-26-000324-index.htm,LOW
+2026-12-10T21:16:50+00:00,FORM_144,INSW,"INTERNATIONAL SEAWAYS, INC.",proposed sale $518K,518354,,https://www.sec.gov/Archives/edgar/data/1699272/000195004726012101/0001950047-26-012101-index.htm,LOW
+2026-12-10T21:16:51+00:00,FORM_144,COHN,Cohen & Co Inc.,proposed sale $4K,3535,,https://www.sec.gov/Archives/edgar/data/1478247/000195779926000221/0001957799-26-000221-index.htm,LOW
+2026-12-10T21:16:52+00:00,FORM_144,FSTR,FOSTER L B CO,proposed sale $194K,193716,,https://www.sec.gov/Archives/edgar/data/1228393/000195917326008731/0001959173-26-008731-index.htm,LOW
+2026-12-10T21:16:52+00:00,FORM_144,INSW,"INTERNATIONAL SEAWAYS, INC.",proposed sale $594K,593583,,https://www.sec.gov/Archives/edgar/data/1699442/000195004726012100/0001950047-26-012100-index.htm,LOW
