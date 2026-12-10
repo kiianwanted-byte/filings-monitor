@@ -10670,3 +10670,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T22:12:14+00:00,FORM_144,AII,"American Integrity Insurance Group, Inc.",proposed sale $2.42M,2420000,,https://www.sec.gov/Archives/edgar/data/2063495/000208554126000007/0002085541-26-000007-index.htm,LOW
 2026-12-10T22:16:46+00:00,FORM_144,SWK,"STANLEY BLACK & DECKER, INC.",proposed sale $3.13M,3127500,,https://www.sec.gov/Archives/edgar/data/1115715/000195917326008736/0001959173-26-008736-index.htm,LOW
 2026-12-10T22:16:47+00:00,STAKE_13G,,"Allarity Therapeutics, Inc.","Allarity Therapeutics, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/1860657/000185141626000037/0001851416-26-000037-index.htm,LOW
+2026-12-10T22:21:55+00:00,FORM_144,BKSY,BlackSky Technology Inc.,proposed sale $228K,227839,,https://www.sec.gov/Archives/edgar/data/1753539/000134998326000017/0001349983-26-000017-index.htm,LOW
+2026-12-10T22:21:55+00:00,STAKE_13G,,HIGH WEST PARTNERS LLC,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2168740/000119312526493393/0001193125-26-493393-index.htm,LOW
