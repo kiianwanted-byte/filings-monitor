@@ -10575,3 +10575,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T18:01:55+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $276K,275774,,https://www.sec.gov/Archives/edgar/data/2126753/000212675326000019/0002126753-26-000019-index.htm,LOW
 2026-12-10T18:01:56+00:00,FORM_144,CZR,"Caesars Entertainment, Inc.",proposed sale $151K,150809,,https://www.sec.gov/Archives/edgar/data/1663606/000166360626000015/0001663606-26-000015-index.htm,LOW
 2026-12-10T18:01:57+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $46K,45799,,https://www.sec.gov/Archives/edgar/data/2126754/000212675426000013/0002126754-26-000013-index.htm,LOW
+2026-12-10T18:11:48+00:00,FORM_144,BOX,BOX INC,proposed sale $818K,818052,,https://www.sec.gov/Archives/edgar/data/1606410/000195917326008723/0001959173-26-008723-index.htm,LOW
+2026-12-10T18:11:49+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1.04M,1035792,,https://www.sec.gov/Archives/edgar/data/2126752/000212675226000039/0002126752-26-000039-index.htm,LOW
+2026-12-10T18:11:49+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $65K,64634,,https://www.sec.gov/Archives/edgar/data/2137613/000213761326000010/0002137613-26-000010-index.htm,LOW
