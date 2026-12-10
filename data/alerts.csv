@@ -10685,3 +10685,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T23:11:36+00:00,FORM_144,VKTX,"Viking Therapeutics, Inc.",proposed sale $3.01M,3005700,,https://www.sec.gov/Archives/edgar/data/1607678/000196858226001249/0001968582-26-001249-index.htm,LOW
 2026-12-10T23:11:36+00:00,FORM_144,ADPT,Adaptive Biotechnologies Corporation,proposed sale $5.48M,5476102,,https://www.sec.gov/Archives/edgar/data/1780649/000195824426000788/0001958244-26-000788-index.htm,LOW
 2026-12-10T23:31:42+00:00,INSIDER_BUY,MELI,MERCADOLIBRE INC,Sanders Richard A $5.03M,5027851,2,https://www.sec.gov/Archives/edgar/data/1912731/000162828026078478/0001628280-26-078478-index.htm,MEDIUM
+2026-12-10T23:46:41+00:00,FORM_144,KNTK,Kinetik Holdings Inc.,proposed sale $6.51M,6508423,,https://www.sec.gov/Archives/edgar/data/1904934/000090514826005274/0000905148-26-005274-index.htm,LOW
