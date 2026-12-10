@@ -10572,3 +10572,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-10T16:47:02+00:00,STAKE_13G,,Viking Capital Corp./ON,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2169621/000216962126000001/0002169621-26-000001-index.htm,LOW
 2026-12-10T17:01:38+00:00,STAKE_13G,,Viking Capital Corp./ON,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2169621/000216962126000002/0002169621-26-000002-index.htm,LOW
 2026-12-10T17:06:34+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $1K,1025,,https://www.sec.gov/Archives/edgar/data/2126756/000212675626000012/0002126756-26-000012-index.htm,LOW
+2026-12-10T18:01:55+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $276K,275774,,https://www.sec.gov/Archives/edgar/data/2126753/000212675326000019/0002126753-26-000019-index.htm,LOW
+2026-12-10T18:01:56+00:00,FORM_144,CZR,"Caesars Entertainment, Inc.",proposed sale $151K,150809,,https://www.sec.gov/Archives/edgar/data/1663606/000166360626000015/0001663606-26-000015-index.htm,LOW
+2026-12-10T18:01:57+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $46K,45799,,https://www.sec.gov/Archives/edgar/data/2126754/000212675426000013/0002126754-26-000013-index.htm,LOW
