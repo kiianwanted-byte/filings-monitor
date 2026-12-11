@@ -10753,3 +10753,10 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T21:07:13+00:00,FORM_144,BETA,"BETA Technologies, Inc.",proposed sale $250K,249647,,https://www.sec.gov/Archives/edgar/data/2090083/000195917326008752/0001959173-26-008752-index.htm,LOW
 2026-12-11T21:07:13+00:00,FORM_144,NTAP,"NETAPP, INC.",proposed sale $438K,437607,,https://www.sec.gov/Archives/edgar/data/2016949/000195004726012145/0001950047-26-012145-index.htm,LOW
 2026-12-11T21:07:14+00:00,FORM_144,AEIS,"ADVANCED ENERGY INDUSTRIES, INC.",proposed sale $69K,69333,,https://www.sec.gov/Archives/edgar/data/1923149/000195004726012144/0001950047-26-012144-index.htm,LOW
+2026-12-11T21:11:46+00:00,INSIDER_BUY,SUPA,"Superplanet, Inc.","Metaplanet Holdings, Inc. $2.50M",2500000,1,https://www.sec.gov/Archives/edgar/data/2169183/000119312526494443/0001193125-26-494443-index.htm,MEDIUM
+2026-12-11T21:11:50+00:00,FORM_144,CPB,CAMPBELL'S Co,proposed sale $286K,286390,,https://www.sec.gov/Archives/edgar/data/2001522/000194984626000724/0001949846-26-000724-index.htm,LOW
+2026-12-11T21:11:51+00:00,FORM_144,PFGC,PERFORMANCE FOOD GROUP COMPANY,proposed sale $146K,145770,,https://www.sec.gov/Archives/edgar/data/1678896/000195004726012153/0001950047-26-012153-index.htm,LOW
+2026-12-11T21:11:51+00:00,FORM_144,VMRK,VIVMARK RESIDENTIAL,proposed sale $115K,114621,,https://www.sec.gov/Archives/edgar/data/2009341/000162828026078619/0001628280-26-078619-index.htm,LOW
+2026-12-11T21:11:52+00:00,FORM_144,MET,METLIFE INC,proposed sale $15K,15107,,https://www.sec.gov/Archives/edgar/data/2027739/000162828026078617/0001628280-26-078617-index.htm,LOW
+2026-12-11T21:11:52+00:00,FORM_144,EGBN,EAGLE BANCORP INC,proposed sale $354K,354360,,https://www.sec.gov/Archives/edgar/data/1292826/000196922326001266/0001969223-26-001266-index.htm,LOW
+2026-12-11T21:11:53+00:00,STAKE_13G,,Slate Path Capital LP,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1559706/000091957426008454/0000919574-26-008454-index.htm,LOW
