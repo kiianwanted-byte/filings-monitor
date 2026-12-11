@@ -10720,3 +10720,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T17:31:52+00:00,FORM_144,DGICB,DONEGAL GROUP INC,proposed sale $77K,77085,,https://www.sec.gov/Archives/edgar/data/1478360/000197337926000402/0001973379-26-000402-index.htm,LOW
 2026-12-11T17:56:51+00:00,FORM_144,HTO,H2O AMERICA,proposed sale $374K,374157,,https://www.sec.gov/Archives/edgar/data/1639398/000197249026000026/0001972490-26-000026-index.htm,LOW
 2026-12-11T18:07:01+00:00,FORM_144,VMRK,VIVMARK RESIDENTIAL,proposed sale $3.34M,3335958,,https://www.sec.gov/Archives/edgar/data/1219726/000195917326008744/0001959173-26-008744-index.htm,LOW
+2026-12-11T18:16:44+00:00,FORM_144,LVWR,"LiveWire Group, Inc.",proposed sale $4K,4186,,https://www.sec.gov/Archives/edgar/data/2149850/000195917326008745/0001959173-26-008745-index.htm,LOW
