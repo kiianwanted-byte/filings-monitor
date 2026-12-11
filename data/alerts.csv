@@ -10732,3 +10732,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T20:36:49+00:00,FORM_144,IBEX,IBEX Ltd,proposed sale $6.01M,6014000,,https://www.sec.gov/Archives/edgar/data/1845874/000199937126027499/0001999371-26-027499-index.htm,LOW
 2026-12-11T20:41:39+00:00,FORM_144,DE,DEERE & CO,proposed sale $87K,87140,,https://www.sec.gov/Archives/edgar/data/1772874/000195917326008750/0001959173-26-008750-index.htm,LOW
 2026-12-11T20:46:41+00:00,FORM_144,SCI,SERVICE CORP INTERNATIONAL,proposed sale $500K,500205,,https://www.sec.gov/Archives/edgar/data/1300936/000195779926000222/0001957799-26-000222-index.htm,LOW
+2026-12-11T20:51:35+00:00,FORM_144,DELL,Dell Technologies Inc.,proposed sale $355K,354688,,https://www.sec.gov/Archives/edgar/data/2081802/000195917326008751/0001959173-26-008751-index.htm,LOW
