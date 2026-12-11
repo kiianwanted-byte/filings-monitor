@@ -10697,3 +10697,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T00:41:34+00:00,FORM_144,STX,Seagate Technology Holdings plc,proposed sale $167K,167342,,https://www.sec.gov/Archives/edgar/data/1988271/000198827126000017/0001988271-26-000017-index.htm,LOW
 2026-12-11T00:46:41+00:00,FORM_144,QTWO,"Q2 Holdings, Inc.",proposed sale $241K,240779,,https://www.sec.gov/Archives/edgar/data/2059189/000141038426000068/0001410384-26-000068-index.htm,LOW
 2026-12-11T00:46:41+00:00,STAKE_13D,,"Saba Capital Management, L.P.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1510281/000106299326006484/0001062993-26-006484-index.htm,LOW
+2026-12-11T01:31:35+00:00,FORM_144,CHWY,"Chewy, Inc.",proposed sale $429.67M,429666675,,https://www.sec.gov/Archives/edgar/data/1777952/000119312526493631/0001193125-26-493631-index.htm,MEDIUM
