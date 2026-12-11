@@ -10717,3 +10717,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T17:01:46+00:00,FORM_144,BKE,BUCKLE INC,proposed sale $80K,80360,,https://www.sec.gov/Archives/edgar/data/1192952/000194984626000723/0001949846-26-000723-index.htm,LOW
 2026-12-11T17:21:46+00:00,FORM_144,STT,STATE STREET CORP,proposed sale $995K,995160,,https://www.sec.gov/Archives/edgar/data/1698378/000195917326008743/0001959173-26-008743-index.htm,LOW
 2026-12-11T17:21:46+00:00,STAKE_13D,,Rubric Capital Management LP,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1687509/000110465926136489/0001104659-26-136489-index.htm,LOW
+2026-12-11T17:31:52+00:00,FORM_144,DGICB,DONEGAL GROUP INC,proposed sale $77K,77085,,https://www.sec.gov/Archives/edgar/data/1478360/000197337926000402/0001973379-26-000402-index.htm,LOW
