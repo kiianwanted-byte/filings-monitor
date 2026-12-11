@@ -10723,3 +10723,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T18:16:44+00:00,FORM_144,LVWR,"LiveWire Group, Inc.",proposed sale $4K,4186,,https://www.sec.gov/Archives/edgar/data/2149850/000195917326008745/0001959173-26-008745-index.htm,LOW
 2026-12-11T18:26:56+00:00,FORM_144,ALB,Albemarle,proposed sale $108K,108000,,https://www.sec.gov/Archives/edgar/data/2001108/000162828026078579/0001628280-26-078579-index.htm,LOW
 2026-12-11T18:51:51+00:00,INSIDER_CLUSTER,ECF,ELLSWORTH GROWTH & INCOME FUND LTD,Dinsmore James Andrew $10K,10250,1,https://www.sec.gov/Archives/edgar/data/1476425/000147642526000005/0001476425-26-000005-index.htm,HIGH
+2026-12-11T18:56:52+00:00,FORM_144,TENB,"Tenable Holdings, Inc.",proposed sale $245K,245295,,https://www.sec.gov/Archives/edgar/data/1878127/000195917326008746/0001959173-26-008746-index.htm,LOW
