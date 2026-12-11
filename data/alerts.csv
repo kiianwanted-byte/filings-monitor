@@ -10802,3 +10802,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T21:42:03+00:00,FORM_144,DHI,D.R. Horton,proposed sale $2.91M,2908414,,https://www.sec.gov/Archives/edgar/data/1592026/000196922326001267/0001969223-26-001267-index.htm,LOW
 2026-12-11T21:42:04+00:00,FORM_144,CARL,"CARLSMED, INC.",proposed sale $172K,171574,,https://www.sec.gov/Archives/edgar/data/1794546/000195917326008761/0001959173-26-008761-index.htm,LOW
 2026-12-11T21:46:43+00:00,INSIDER_BUY,GAIIX,Gladstone Alternative Income Fund,GLADSTONE DAVID $414K,413524,2,https://www.sec.gov/Archives/edgar/data/2026098/000090019926000003/0000900199-26-000003-index.htm,MEDIUM
+2026-12-11T21:51:47+00:00,STAKE_13G,,"QumulusAI, Inc.","QumulusAI, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/2084026/000194797526000034/0001947975-26-000034-index.htm,LOW
