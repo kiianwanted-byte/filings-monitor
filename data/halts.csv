@@ -531,3 +531,11 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-10T19:16:36+00:00,WWJD,Inspire International ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",14:13:37.716 12/10/2026,,NYSE Arca,no
 2026-12-10T19:21:42+00:00,WWJD,Inspire International ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",14:18:52.720 12/10/2026,,NYSE Arca,no
 2026-12-10T20:26:32+00:00,IFED,ETRACS IFED Invest with the Fed TR Index ETN,M,"Volatility pause, single stock (NYSE or other exchange listed)",15:24:39.470 12/10/2026,,NYSE Arca,no
+2026-12-11T14:01:30+00:00,CETX,Cemtrex Inc.,M1,Corporate action,20:56:00.036 12/10/2026,08:00 ET 11 Dec (21:00 SGT),NASDAQ,no
+2026-12-11T14:01:30+00:00,HPAI,Helport AI Limited Ord Shs,M1,Corporate action,20:56:00.086 12/10/2026,08:00 ET 11 Dec (21:00 SGT),NASDAQ,no
+2026-12-11T14:01:30+00:00,ELPW,Elg Pwr Hldg Ltd Ord A,M1,Corporate action,20:56:00.046 12/10/2026,08:00 ET 11 Dec (21:00 SGT),NASDAQ,no
+2026-12-11T14:01:30+00:00,MYSZ,"My Size, Inc. Cmn Stk",M1,Corporate action,20:56:00.106 12/10/2026,08:00 ET 11 Dec (21:00 SGT),NASDAQ,no
+2026-12-11T14:01:30+00:00,CYPH,Cypherpunk Technologies CMN,M1,Corporate action,20:56:00.043 12/10/2026,08:00 ET 11 Dec (21:00 SGT),NASDAQ,no
+2026-12-11T14:01:30+00:00,BLNK,Blink Energy Co. Common Stk,M1,Corporate action,20:56:00.030 12/10/2026,08:00 ET 11 Dec (21:00 SGT),NASDAQ,no
+2026-12-11T14:01:30+00:00,JDZG,JIADE LIMITED CL A OS,M1,Corporate action,20:56:00.100 12/10/2026,08:00 ET 11 Dec (21:00 SGT),NASDAQ,no
+2026-12-11T14:01:30+00:00,GVAI,,M1,Corporate action,20:56:00.076 12/10/2026,08:00 ET 11 Dec (21:00 SGT),NASDAQ,no
