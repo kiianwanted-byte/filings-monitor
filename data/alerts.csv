@@ -10805,3 +10805,7 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T21:51:47+00:00,STAKE_13G,,"QumulusAI, Inc.","QumulusAI, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/2084026/000194797526000034/0001947975-26-000034-index.htm,LOW
 2026-12-11T21:57:06+00:00,FORM_144,ADPT,Adaptive Biotechnologies Corporation,proposed sale $7.03M,7026246,,https://www.sec.gov/Archives/edgar/data/1780649/000195824426000789/0001958244-26-000789-index.htm,LOW
 2026-12-11T21:57:07+00:00,FORM_144,CORT,CORCEPT THERAPEUTICS INC,proposed sale $2.80M,2799385,,https://www.sec.gov/Archives/edgar/data/2150104/000197248126000328/0001972481-26-000328-index.htm,LOW
+2026-12-11T22:02:09+00:00,FORM_144,WMS,"ADVANCED DRAINAGE SYSTEMS, INC.",proposed sale $172K,171649,,https://www.sec.gov/Archives/edgar/data/1716232/000195004726012176/0001950047-26-012176-index.htm,LOW
+2026-12-11T22:02:10+00:00,FORM_144,AX,"AXOS FINANCIAL, INC.",proposed sale $173K,172613,,https://www.sec.gov/Archives/edgar/data/1529312/000195004726012175/0001950047-26-012175-index.htm,LOW
+2026-12-11T22:02:10+00:00,FORM_144,NXXT,"NEXTNRG, INC.",proposed sale $70K,69678,,https://www.sec.gov/Archives/edgar/data/2165493/000121390026128971/0001213900-26-128971-index.htm,LOW
+2026-12-11T22:02:11+00:00,FORM_144,PANW,"Palo Alto Networks, Inc.",proposed sale $21.99M,21991000,,https://www.sec.gov/Archives/edgar/data/1682260/000195824426000790/0001958244-26-000790-index.htm,LOW
