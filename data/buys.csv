@@ -3995,3 +3995,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-10T23:46:41+00:00,2026-12-08,MOBI,"Mobia Medical, Inc.",Ellison Douglas T,Chief Commercial Officer,4000,17.65,70600,35.4,0001193125-26-493522
 2026-12-10T23:51:43+00:00,2026-12-09,TCPC,BlackRock TCP Capital Corp.,"Saba Capital Management, L.P.",10% owner,339315,4.02,1364046,4.0,0001510281-26-000530
 2026-12-11T00:06:52+00:00,2026-12-09,BKV,BKV Corp,MILLER CHARLES C III,Director,50000,11.64,582215,387.9,0001628280-26-078489
+2026-12-11T00:16:39+00:00,2026-12-09,BKV,BKV Corp,Kalnin Christopher P,"Director, Chief Executive Officer",43240,11.59,501108,3.6,0001628280-26-078491
