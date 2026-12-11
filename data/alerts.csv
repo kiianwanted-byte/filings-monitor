@@ -10818,3 +10818,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T22:36:38+00:00,INSIDER_BUY,,Diameter Credit Co,"Apollo Principal Holdings B, L.P. $26.25M",26250000,2,https://www.sec.gov/Archives/edgar/data/2012136/000110465926136612/0001104659-26-136612-index.htm,LOW
 2026-12-11T22:41:46+00:00,FORM_144,BNAI,BRAND ENGAGEMENT NETWORK INC,proposed sale $70K,70280,,https://www.sec.gov/Archives/edgar/data/2012910/000196858226001256/0001968582-26-001256-index.htm,LOW
 2026-12-11T22:41:46+00:00,FORM_144,SYNA,SYNAPTICS INCORPORATED,proposed sale $3.03M,3026147,,https://www.sec.gov/Archives/edgar/data/2014633/000195004726012179/0001950047-26-012179-index.htm,LOW
+2026-12-11T23:11:39+00:00,FORM_144,FSLY,"Fastly, Inc.",proposed sale $702K,701747,,https://www.sec.gov/Archives/edgar/data/2024441/000151741326000404/0001517413-26-000404-index.htm,LOW
+2026-12-11T23:11:39+00:00,FORM_144,FSLY,"Fastly, Inc.",proposed sale $218K,218027,,https://www.sec.gov/Archives/edgar/data/1993556/000199355626000013/0001993556-26-000013-index.htm,LOW
