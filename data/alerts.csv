@@ -10812,3 +10812,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T22:06:50+00:00,FORM_144,SHOP,SHOPIFY INC.,proposed sale $1.61M,1611206,,https://www.sec.gov/Archives/edgar/data/1962731/000195004726012178/0001950047-26-012178-index.htm,LOW
 2026-12-11T22:06:50+00:00,STAKE_13G,,Orca Capital AG,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2052389/000149315226056452/0001493152-26-056452-index.htm,LOW
 2026-12-11T22:11:55+00:00,FORM_144,SCI,SERVICE CORP INTERNATIONAL,proposed sale $522K,522016,,https://www.sec.gov/Archives/edgar/data/1078417/000196530126000200/0001965301-26-000200-index.htm,LOW
+2026-12-11T22:16:46+00:00,INSIDER_BUY,SKYD,Skydance Corp,Cardinale Gerald J. $11.00M,11000055,2,https://www.sec.gov/Archives/edgar/data/2041610/000089534526000520/0000895345-26-000520-index.htm,HIGH
+2026-12-11T22:16:48+00:00,FORM_144,CMP,"Compass Minerals International, Inc.",proposed sale $50.69M,50693573,,https://www.sec.gov/Archives/edgar/data/1947799/000119312526494649/0001193125-26-494649-index.htm,MEDIUM
