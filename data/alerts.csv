@@ -10702,3 +10702,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T11:36:50+00:00,INSIDER_BUY,ECX,ECARX Holdings Inc.,Shen Ziyu $518K,517872,1,https://www.sec.gov/Archives/edgar/data/1965904/000110465926136384/0001104659-26-136384-index.htm,MEDIUM
 2026-12-11T11:36:52+00:00,FORM_144,SILC,SILICOM LTD.,proposed sale $1.09M,1088668,,https://www.sec.gov/Archives/edgar/data/2110910/000197640826001045/0001976408-26-001045-index.htm,LOW
 2026-12-11T11:41:31+00:00,STAKE_13D,,"HK EDUCATION VISION HOLDING CO., Ltd",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2166462/000121390026128643/0001213900-26-128643-index.htm,LOW
+2026-12-11T12:56:45+00:00,STAKE_13G,,Rumi Mustasim N,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/2167411/000216741126000002/0002167411-26-000002-index.htm,LOW
