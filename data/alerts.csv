@@ -10821,3 +10821,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T23:11:39+00:00,FORM_144,FSLY,"Fastly, Inc.",proposed sale $702K,701747,,https://www.sec.gov/Archives/edgar/data/2024441/000151741326000404/0001517413-26-000404-index.htm,LOW
 2026-12-11T23:11:39+00:00,FORM_144,FSLY,"Fastly, Inc.",proposed sale $218K,218027,,https://www.sec.gov/Archives/edgar/data/1993556/000199355626000013/0001993556-26-000013-index.htm,LOW
 2026-12-11T23:16:48+00:00,FORM_144,AEYE,"AUDIOEYE, INC.",proposed sale $3.29M,3290975,,https://www.sec.gov/Archives/edgar/data/1658843/000165884326000016/0001658843-26-000016-index.htm,LOW
+2026-12-11T23:56:46+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $5K,4925,,https://www.sec.gov/Archives/edgar/data/2126756/000212675626000013/0002126756-26-000013-index.htm,LOW
