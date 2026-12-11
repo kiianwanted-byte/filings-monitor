@@ -10760,3 +10760,10 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T21:11:52+00:00,FORM_144,MET,METLIFE INC,proposed sale $15K,15107,,https://www.sec.gov/Archives/edgar/data/2027739/000162828026078617/0001628280-26-078617-index.htm,LOW
 2026-12-11T21:11:52+00:00,FORM_144,EGBN,EAGLE BANCORP INC,proposed sale $354K,354360,,https://www.sec.gov/Archives/edgar/data/1292826/000196922326001266/0001969223-26-001266-index.htm,LOW
 2026-12-11T21:11:53+00:00,STAKE_13G,,Slate Path Capital LP,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1559706/000091957426008454/0000919574-26-008454-index.htm,LOW
+2026-12-11T21:17:09+00:00,INSIDER_BUY,VYLR,Vylor Inc.,Kalathur Rajesh $502K,502342,1,https://www.sec.gov/Archives/edgar/data/2128626/000122520826009592/0001225208-26-009592-index.htm,MEDIUM
+2026-12-11T21:17:16+00:00,FORM_144,COHN,Cohen & Co Inc.,proposed sale $9K,8870,,https://www.sec.gov/Archives/edgar/data/1478247/000195779926000223/0001957799-26-000223-index.htm,LOW
+2026-12-11T21:17:16+00:00,FORM_144,DG,DOLLAR GENERAL CORPORATION,proposed sale $629K,628952,,https://www.sec.gov/Archives/edgar/data/1191206/000195004726012154/0001950047-26-012154-index.htm,LOW
+2026-12-11T21:17:17+00:00,FORM_144,TARS,"Tarsus Pharmaceuticals, Inc.",proposed sale $1.27M,1273734,,https://www.sec.gov/Archives/edgar/data/1827722/000195917326008755/0001959173-26-008755-index.htm,LOW
+2026-12-11T21:17:18+00:00,FORM_144,OSW,ONESPAWORLD HOLDINGS Ltd,proposed sale $5K,5383,,https://www.sec.gov/Archives/edgar/data/1758488/000197248126000326/0001972481-26-000326-index.htm,LOW
+2026-12-11T21:17:18+00:00,FORM_144,SNOW,Snowflake Inc.,proposed sale $268K,267876,,https://www.sec.gov/Archives/edgar/data/1715472/000195917326008754/0001959173-26-008754-index.htm,LOW
+2026-12-11T21:17:19+00:00,FORM_144,MSTR,Strategy Inc,proposed sale $58K,58287,,https://www.sec.gov/Archives/edgar/data/1309191/000195917326008753/0001959173-26-008753-index.htm,LOW
