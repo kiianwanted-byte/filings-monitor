@@ -10711,3 +10711,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T15:16:50+00:00,FORM_144,PTGX,"Protagonist Therapeutics, Inc",proposed sale $1.42M,1418500,,https://www.sec.gov/Archives/edgar/data/1377121/000194984626000722/0001949846-26-000722-index.htm,LOW
 2026-12-11T15:31:47+00:00,FORM_144,GD,GENERAL DYNAMICS CORP,proposed sale $14.00M,13995043,,https://www.sec.gov/Archives/edgar/data/1637884/000195917326008741/0001959173-26-008741-index.htm,LOW
 2026-12-11T15:56:30+00:00,INSIDER_CLUSTER,BORR,Borr Drilling Ltd,Vaaler Magnus $913K,913000,2,https://www.sec.gov/Archives/edgar/data/2118679/000162828026078546/0001628280-26-078546-index.htm,HIGH
+2026-12-11T16:06:43+00:00,FORM_144,ATRC,"AtriCure, Inc",proposed sale $350K,350000,,https://www.sec.gov/Archives/edgar/data/1860008/000196922326001265/0001969223-26-001265-index.htm,LOW
