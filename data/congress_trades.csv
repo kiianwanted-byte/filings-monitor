@@ -3635,3 +3635,8 @@ timestamp,chamber,member,ticker,asset,action,amount_low,amount_high,trade_date,f
 2026-12-09T17:21:50+00:00,House,Maria Elvira Salazar,PFE,"Pfizer, Inc. Common Stock",BUY,1001,15000,2026-11-05,2026-12-08,33,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf,ST
 2026-12-09T17:21:50+00:00,House,Maria Elvira Salazar,PFE,"Pfizer, Inc. Common Stock",BUY,1001,15000,2026-11-05,2026-12-08,33,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf,ST
 2026-12-09T17:21:50+00:00,House,Maria Elvira Salazar,GWW,"W.W. Grainger, Inc. Common Stock",BUY,1001,15000,2026-11-05,2026-12-08,33,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20037940.pdf,ST
+2026-12-11T18:01:47+00:00,House,Jake Auchincloss,STT,State Street Corporation Common,SELL (partial),50001,100000,2026-11-17,2026-12-10,23,MEDIUM,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20036867.pdf,ST
+2026-12-11T18:01:50+00:00,House,David J. Taylor,T,AT&T Inc,SELL,1001,15000,2026-12-09,2026-12-10,1,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf,ST
+2026-12-11T18:01:50+00:00,House,David J. Taylor,T,AT&T Inc,SELL,1001,15000,2026-12-09,2026-12-10,1,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf,ST
+2026-12-11T18:01:50+00:00,House,David J. Taylor,JPM,JP Morgan Chase & Co. Common,BUY,1001,15000,2026-12-09,2026-12-10,1,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf,ST
+2026-12-11T18:01:50+00:00,House,David J. Taylor,JPM,JP Morgan Chase & Co. Common,BUY,1001,15000,2026-12-09,2026-12-10,1,LOW,https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20038015.pdf,ST
