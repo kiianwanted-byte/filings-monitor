@@ -10791,3 +10791,6 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T21:27:04+00:00,FORM_144,RYTM,RHYTHM PHARMACEUTICALS INC,proposed sale $1.96M,1962021,,https://www.sec.gov/Archives/edgar/data/1909855/000195004726012166/0001950047-26-012166-index.htm,LOW
 2026-12-11T21:27:04+00:00,FORM_144,CSCO,"CISCO SYSTEMS, INC.",proposed sale $160K,159958,,https://www.sec.gov/Archives/edgar/data/2080779/000195004726012165/0001950047-26-012165-index.htm,LOW
 2026-12-11T21:27:05+00:00,FORM_144,CSCO,"CISCO SYSTEMS, INC.",proposed sale $1.89M,1888853,,https://www.sec.gov/Archives/edgar/data/1779016/000195004726012164/0001950047-26-012164-index.htm,LOW
+2026-12-11T21:32:00+00:00,FORM_144,SARO,"STANDARDAERO, INC.",proposed sale $9K,9090,,https://www.sec.gov/Archives/edgar/data/2037482/000195004726012174/0001950047-26-012174-index.htm,LOW
+2026-12-11T21:32:00+00:00,FORM_144,SI,"SHOULDER INNOVATIONS, INC.",proposed sale $120K,119900,,https://www.sec.gov/Archives/edgar/data/2070664/000195004726012173/0001950047-26-012173-index.htm,LOW
+2026-12-11T21:32:00+00:00,FORM_144,PRVA,"Privia Health Group, Inc.",proposed sale $1.98M,1981752,,https://www.sec.gov/Archives/edgar/data/1858398/000195917326008758/0001959173-26-008758-index.htm,LOW
