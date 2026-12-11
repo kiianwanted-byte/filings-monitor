@@ -10767,3 +10767,17 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T21:17:18+00:00,FORM_144,OSW,ONESPAWORLD HOLDINGS Ltd,proposed sale $5K,5383,,https://www.sec.gov/Archives/edgar/data/1758488/000197248126000326/0001972481-26-000326-index.htm,LOW
 2026-12-11T21:17:18+00:00,FORM_144,SNOW,Snowflake Inc.,proposed sale $268K,267876,,https://www.sec.gov/Archives/edgar/data/1715472/000195917326008754/0001959173-26-008754-index.htm,LOW
 2026-12-11T21:17:19+00:00,FORM_144,MSTR,Strategy Inc,proposed sale $58K,58287,,https://www.sec.gov/Archives/edgar/data/1309191/000195917326008753/0001959173-26-008753-index.htm,LOW
+2026-12-11T21:21:42+00:00,FORM_144,RBLX,Roblox Corporation,proposed sale $3.21M,3208748,,https://www.sec.gov/Archives/edgar/data/1834991/000195004726012163/0001950047-26-012163-index.htm,LOW
+2026-12-11T21:21:43+00:00,FORM_144,MGNI,"MAGNITE, INC.",proposed sale $635K,635198,,https://www.sec.gov/Archives/edgar/data/1865116/000195004726012162/0001950047-26-012162-index.htm,LOW
+2026-12-11T21:21:43+00:00,FORM_144,OLLI,"Ollies Bargain Outlet Holdings, Inc.",proposed sale $500K,499609,,https://www.sec.gov/Archives/edgar/data/1773812/000195004726012161/0001950047-26-012161-index.htm,LOW
+2026-12-11T21:21:44+00:00,FORM_144,ANET,"Arista Networks, Inc.",proposed sale $188K,188070,,https://www.sec.gov/Archives/edgar/data/1944844/000195004726012160/0001950047-26-012160-index.htm,LOW
+2026-12-11T21:21:45+00:00,FORM_144,GILD,"GILEAD SCIENCES, INC.",proposed sale $51K,51325,,https://www.sec.gov/Archives/edgar/data/2110603/000195004726012159/0001950047-26-012159-index.htm,LOW
+2026-12-11T21:21:45+00:00,FORM_144,APPF,"AppFolio, Inc.",proposed sale $309K,309033,,https://www.sec.gov/Archives/edgar/data/2043379/000195004726012158/0001950047-26-012158-index.htm,LOW
+2026-12-11T21:21:45+00:00,FORM_144,DIBS,"1stdibs.com, Inc.",proposed sale $41K,41324,,https://www.sec.gov/Archives/edgar/data/1600641/000195917326008757/0001959173-26-008757-index.htm,LOW
+2026-12-11T21:21:46+00:00,FORM_144,VCEL,Vericel Corp,proposed sale $308K,307849,,https://www.sec.gov/Archives/edgar/data/1300997/000010362326000050/0000103623-26-000050-index.htm,LOW
+2026-12-11T21:21:46+00:00,FORM_144,PLMR,"Palomar Holdings, Inc.",proposed sale $846K,845760,,https://www.sec.gov/Archives/edgar/data/1772379/000195004726012157/0001950047-26-012157-index.htm,LOW
+2026-12-11T21:21:47+00:00,FORM_144,XPO,XPO INC,proposed sale $379K,379300,,https://www.sec.gov/Archives/edgar/data/1534839/000195004726012156/0001950047-26-012156-index.htm,LOW
+2026-12-11T21:21:47+00:00,FORM_144,TFSL,TFS Financial Corporation,proposed sale $485K,485100,,https://www.sec.gov/Archives/edgar/data/1388161/000196858226001255/0001968582-26-001255-index.htm,LOW
+2026-12-11T21:21:48+00:00,FORM_144,CHYM,"Chime Financial, Inc.",proposed sale $1.06M,1064611,,https://www.sec.gov/Archives/edgar/data/2061361/000195004726012155/0001950047-26-012155-index.htm,LOW
+2026-12-11T21:21:48+00:00,FORM_144,EVCM,EverCommerce Inc.,proposed sale $81K,80618,,https://www.sec.gov/Archives/edgar/data/1856906/000195917326008756/0001959173-26-008756-index.htm,LOW
+2026-12-11T21:21:49+00:00,STAKE_13G,,"Gossamer Bio, Inc.","Gossamer Bio, Inc. (not on watchlist)",,,https://www.sec.gov/Archives/edgar/data/1728117/000093583626000671/0000935836-26-000671-index.htm,LOW
