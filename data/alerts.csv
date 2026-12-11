@@ -10799,3 +10799,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T21:36:46+00:00,FORM_144,MAX,"MediaAlpha, Inc.",proposed sale $1.08M,1083835,,https://www.sec.gov/Archives/edgar/data/1830016/000192109426001322/0001921094-26-001322-index.htm,LOW
 2026-12-11T21:36:47+00:00,FORM_144,FLYW,Flywire Corp,proposed sale $1.86M,1857373,,https://www.sec.gov/Archives/edgar/data/2013285/000195917326008759/0001959173-26-008759-index.htm,LOW
 2026-12-11T21:36:48+00:00,FORM_144,MAX,"MediaAlpha, Inc.",proposed sale $653K,652554,,https://www.sec.gov/Archives/edgar/data/1829946/000192109426001321/0001921094-26-001321-index.htm,LOW
+2026-12-11T21:42:03+00:00,FORM_144,DHI,D.R. Horton,proposed sale $2.91M,2908414,,https://www.sec.gov/Archives/edgar/data/1592026/000196922326001267/0001969223-26-001267-index.htm,LOW
+2026-12-11T21:42:04+00:00,FORM_144,CARL,"CARLSMED, INC.",proposed sale $172K,171574,,https://www.sec.gov/Archives/edgar/data/1794546/000195917326008761/0001959173-26-008761-index.htm,LOW
