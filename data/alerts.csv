@@ -10713,3 +10713,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T15:56:30+00:00,INSIDER_CLUSTER,BORR,Borr Drilling Ltd,Vaaler Magnus $913K,913000,2,https://www.sec.gov/Archives/edgar/data/2118679/000162828026078546/0001628280-26-078546-index.htm,HIGH
 2026-12-11T16:06:43+00:00,FORM_144,ATRC,"AtriCure, Inc",proposed sale $350K,350000,,https://www.sec.gov/Archives/edgar/data/1860008/000196922326001265/0001969223-26-001265-index.htm,LOW
 2026-12-11T16:36:38+00:00,INSIDER_BUY,TISI,TEAM INC,Roeder Clinton William $275K,275311,2,https://www.sec.gov/Archives/edgar/data/2141866/000214186626000010/0002141866-26-000010-index.htm,MEDIUM
+2026-12-11T16:56:37+00:00,FORM_144,SERV,Serve Robotics Inc. /DE/,proposed sale $28K,27638,,https://www.sec.gov/Archives/edgar/data/1983441/000195917326008742/0001959173-26-008742-index.htm,LOW
