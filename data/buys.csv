@@ -4001,3 +4001,4 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-11T02:31:41+00:00,2026-12-08,LAB,"TREELINE BIOSCIENCES, INC.","Casdin Partners Master Fund, L.P.","Director, 10% owner",35000,23.71,829753,0.9,0000919574-26-008421
 2026-12-11T11:06:41+00:00,2026-12-09,ELTK,ELTEK LTD,Nissan Yitzhak,Director,501,5.36,2686,0.0,0001178913-26-005657
 2026-12-11T11:06:42+00:00,2026-12-10,NTHI,"NEONC TECHNOLOGIES HOLDINGS, INC.",Heshmatpour Amir F,"Director, CEO, President, 10% owner",52000,2.78,144560,1.5,0001213900-26-128617
+2026-12-11T11:31:32+00:00,2026-12-09,OSTX,OS Therapies Inc,Francis Knuettel II,Chief Financial Officer,50000,0.86,43000,250.0,0001213900-26-128638
