@@ -4002,3 +4002,7 @@ timestamp,trade_date,ticker,company,insider,role,shares,price,value_usd,holding_
 2026-12-11T11:06:41+00:00,2026-12-09,ELTK,ELTEK LTD,Nissan Yitzhak,Director,501,5.36,2686,0.0,0001178913-26-005657
 2026-12-11T11:06:42+00:00,2026-12-10,NTHI,"NEONC TECHNOLOGIES HOLDINGS, INC.",Heshmatpour Amir F,"Director, CEO, President, 10% owner",52000,2.78,144560,1.5,0001213900-26-128617
 2026-12-11T11:31:32+00:00,2026-12-09,OSTX,OS Therapies Inc,Francis Knuettel II,Chief Financial Officer,50000,0.86,43000,250.0,0001213900-26-128638
+2026-12-11T11:36:49+00:00,2026-12-09,YSG,Yatsen Holding Ltd,Yang Donghao,"Director, Chief Financial Officer",1231320,0.12,153237,1.4,0001193125-26-493814
+2026-12-11T11:36:50+00:00,2026-12-10,ECX,ECARX Holdings Inc.,Shen Ziyu,"Director, Chief Executive Officer",539900,0.96,517872,NEW,0001104659-26-136384
+2026-12-11T11:36:51+00:00,2026-12-09,OSTX,OS Therapies Inc,Romness Paul A.,"Director, President and CEO",50000,0.89,44500,2.0,0001213900-26-128640
+2026-12-11T11:36:51+00:00,2026-12-09,OSTX,OS Therapies Inc,Clem Kerry M,Chief Commercial Officer,30000,0.88,26400,13.3,0001213900-26-128639

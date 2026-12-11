@@ -10699,3 +10699,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T00:46:41+00:00,STAKE_13D,,"Saba Capital Management, L.P.",filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1510281/000106299326006484/0001062993-26-006484-index.htm,LOW
 2026-12-11T01:31:35+00:00,FORM_144,CHWY,"Chewy, Inc.",proposed sale $429.67M,429666675,,https://www.sec.gov/Archives/edgar/data/1777952/000119312526493631/0001193125-26-493631-index.htm,MEDIUM
 2026-12-11T11:16:30+00:00,FORM_144,VNET,"VNET Group, Inc.",proposed sale $29K,28709,,https://www.sec.gov/Archives/edgar/data/1508475/000110465926136378/0001104659-26-136378-index.htm,LOW
+2026-12-11T11:36:50+00:00,INSIDER_BUY,ECX,ECARX Holdings Inc.,Shen Ziyu $518K,517872,1,https://www.sec.gov/Archives/edgar/data/1965904/000110465926136384/0001104659-26-136384-index.htm,MEDIUM
+2026-12-11T11:36:52+00:00,FORM_144,SILC,SILICOM LTD.,proposed sale $1.09M,1088668,,https://www.sec.gov/Archives/edgar/data/2110910/000197640826001045/0001976408-26-001045-index.htm,LOW
