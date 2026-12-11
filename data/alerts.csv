@@ -10816,3 +10816,5 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T22:16:48+00:00,FORM_144,CMP,"Compass Minerals International, Inc.",proposed sale $50.69M,50693573,,https://www.sec.gov/Archives/edgar/data/1947799/000119312526494649/0001193125-26-494649-index.htm,MEDIUM
 2026-12-11T22:26:42+00:00,FORM_144,NTSK,Netskope Inc,proposed sale $154K,154156,,https://www.sec.gov/Archives/edgar/data/2063196/000162828026078683/0001628280-26-078683-index.htm,LOW
 2026-12-11T22:36:38+00:00,INSIDER_BUY,,Diameter Credit Co,"Apollo Principal Holdings B, L.P. $26.25M",26250000,2,https://www.sec.gov/Archives/edgar/data/2012136/000110465926136612/0001104659-26-136612-index.htm,LOW
+2026-12-11T22:41:46+00:00,FORM_144,BNAI,BRAND ENGAGEMENT NETWORK INC,proposed sale $70K,70280,,https://www.sec.gov/Archives/edgar/data/2012910/000196858226001256/0001968582-26-001256-index.htm,LOW
+2026-12-11T22:41:46+00:00,FORM_144,SYNA,SYNAPTICS INCORPORATED,proposed sale $3.03M,3026147,,https://www.sec.gov/Archives/edgar/data/2014633/000195004726012179/0001950047-26-012179-index.htm,LOW
