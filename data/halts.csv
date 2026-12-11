@@ -539,3 +539,4 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-11T14:01:30+00:00,BLNK,Blink Energy Co. Common Stk,M1,Corporate action,20:56:00.030 12/10/2026,08:00 ET 11 Dec (21:00 SGT),NASDAQ,no
 2026-12-11T14:01:30+00:00,JDZG,JIADE LIMITED CL A OS,M1,Corporate action,20:56:00.100 12/10/2026,08:00 ET 11 Dec (21:00 SGT),NASDAQ,no
 2026-12-11T14:01:30+00:00,GVAI,,M1,Corporate action,20:56:00.076 12/10/2026,08:00 ET 11 Dec (21:00 SGT),NASDAQ,no
+2026-12-11T14:31:41+00:00,FHIL,Federated Hermes International Leaders ETF,M,"Volatility pause, single stock (NYSE or other exchange listed)",09:30:42.653 12/11/2026,,Non NASDAQ,no
