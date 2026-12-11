@@ -10708,3 +10708,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T14:51:48+00:00,FORM_144,KGS,"Kodiak Gas Services, Inc.",proposed sale $44K,43550,,https://www.sec.gov/Archives/edgar/data/1971854/000195917326008738/0001959173-26-008738-index.htm,LOW
 2026-12-11T15:01:37+00:00,FORM_144,SMTC,SEMTECH CORP,proposed sale $95K,94576,,https://www.sec.gov/Archives/edgar/data/1994152/000195917326008740/0001959173-26-008740-index.htm,LOW
 2026-12-11T15:01:41+00:00,FORM_144,ADI,ANALOG DEVICES INC,proposed sale $3.32M,3318400,,https://www.sec.gov/Archives/edgar/data/1201872/000195917326008739/0001959173-26-008739-index.htm,LOW
+2026-12-11T15:16:50+00:00,FORM_144,PTGX,"Protagonist Therapeutics, Inc",proposed sale $1.42M,1418500,,https://www.sec.gov/Archives/edgar/data/1377121/000194984626000722/0001949846-26-000722-index.htm,LOW
