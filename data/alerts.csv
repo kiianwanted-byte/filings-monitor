@@ -10794,3 +10794,8 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T21:32:00+00:00,FORM_144,SARO,"STANDARDAERO, INC.",proposed sale $9K,9090,,https://www.sec.gov/Archives/edgar/data/2037482/000195004726012174/0001950047-26-012174-index.htm,LOW
 2026-12-11T21:32:00+00:00,FORM_144,SI,"SHOULDER INNOVATIONS, INC.",proposed sale $120K,119900,,https://www.sec.gov/Archives/edgar/data/2070664/000195004726012173/0001950047-26-012173-index.htm,LOW
 2026-12-11T21:32:00+00:00,FORM_144,PRVA,"Privia Health Group, Inc.",proposed sale $1.98M,1981752,,https://www.sec.gov/Archives/edgar/data/1858398/000195917326008758/0001959173-26-008758-index.htm,LOW
+2026-12-11T21:36:45+00:00,FORM_144,BBNX,"Beta Bionics, INC",proposed sale $114K,114440,,https://www.sec.gov/Archives/edgar/data/2048593/000162828026078653/0001628280-26-078653-index.htm,LOW
+2026-12-11T21:36:46+00:00,FORM_144,LVWR,"LiveWire Group, Inc.",proposed sale $1K,1375,,https://www.sec.gov/Archives/edgar/data/2149850/000195917326008760/0001959173-26-008760-index.htm,LOW
+2026-12-11T21:36:46+00:00,FORM_144,MAX,"MediaAlpha, Inc.",proposed sale $1.08M,1083835,,https://www.sec.gov/Archives/edgar/data/1830016/000192109426001322/0001921094-26-001322-index.htm,LOW
+2026-12-11T21:36:47+00:00,FORM_144,FLYW,Flywire Corp,proposed sale $1.86M,1857373,,https://www.sec.gov/Archives/edgar/data/2013285/000195917326008759/0001959173-26-008759-index.htm,LOW
+2026-12-11T21:36:48+00:00,FORM_144,MAX,"MediaAlpha, Inc.",proposed sale $653K,652554,,https://www.sec.gov/Archives/edgar/data/1829946/000192109426001321/0001921094-26-001321-index.htm,LOW
