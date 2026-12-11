@@ -10692,3 +10692,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-11T00:21:43+00:00,INSIDER_BUY,UTI,UNIVERSAL TECHNICAL INSTITUTE INC,"Coliseum Capital Management, LLC $32.52M",32518081,2,https://www.sec.gov/Archives/edgar/data/1454123/000119312526493596/0001193125-26-493596-index.htm,HIGH
 2026-12-11T00:31:57+00:00,INSIDER_BUY,SKYD,Skydance Corp,Cardinale Gerald J. $9.84M,9838374,2,https://www.sec.gov/Archives/edgar/data/2041610/000089534526000515/0000895345-26-000515-index.htm,MEDIUM
 2026-12-11T00:31:58+00:00,FORM_144,STX,Seagate Technology Holdings plc,proposed sale $690K,689748,,https://www.sec.gov/Archives/edgar/data/1388390/000138839026000018/0001388390-26-000018-index.htm,LOW
+2026-12-11T00:36:52+00:00,FORM_144,STX,Seagate Technology Holdings plc,proposed sale $433K,432710,,https://www.sec.gov/Archives/edgar/data/1764650/000176465026000016/0001764650-26-000016-index.htm,LOW
