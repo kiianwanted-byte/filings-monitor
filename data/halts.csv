@@ -546,3 +546,5 @@ timestamp,symbol,name,code,reason,halted,resumes,market,alerted
 2026-12-11T15:31:42+00:00,CABO,"Cable One, Inc. Common Stock",M,"Volatility pause, single stock (NYSE or other exchange listed)",10:28:07.173 12/11/2026,,NYSE,no
 2026-12-11T15:41:41+00:00,CABO,"Cable One, Inc. Common Stock",M,"Volatility pause, single stock (NYSE or other exchange listed)",10:39:18.640 12/11/2026,,NYSE,no
 2026-12-11T16:41:34+00:00,AMTD,"AMTD IDEA Group American Depositary Shares, each representin",M,"Volatility pause, single stock (NYSE or other exchange listed)",11:37:44.370 12/11/2026,,NYSE,no
+2026-12-12T02:55:12+00:00,VNDA,Vanda Pharmaceuticals Inc.,T3,News and resumption times,16:53:50.236 12/11/2026,18:00 ET 11 Dec (07:00 SGT 12 Dec),NASDAQ,no
+2026-12-12T02:55:12+00:00,STEM,"Stem, Inc.",D,Security deletion or delisting,16:04:39.172 12/11/2026,17:05 ET 11 Dec (06:05 SGT 12 Dec),NYSE,no
