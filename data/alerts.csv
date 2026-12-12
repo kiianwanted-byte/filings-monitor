@@ -10831,3 +10831,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-12T00:21:33+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $982K,981551,,https://www.sec.gov/Archives/edgar/data/2126751/000212675126000025/0002126751-26-000025-index.htm,LOW
 2026-12-12T00:26:32+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $57K,56942,,https://www.sec.gov/Archives/edgar/data/2126748/000212674826000024/0002126748-26-000024-index.htm,LOW
 2026-12-12T00:31:47+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $6.54M,6542901,,https://www.sec.gov/Archives/edgar/data/2126744/000212674426000030/0002126744-26-000030-index.htm,LOW
+2026-12-12T01:01:44+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $217K,216622,,https://www.sec.gov/Archives/edgar/data/2152878/000215287826000015/0002152878-26-000015-index.htm,LOW
