@@ -10834,3 +10834,4 @@ timestamp,type,ticker,company,headline,value_usd,lag_days,link,priority
 2026-12-12T01:01:44+00:00,FORM_144,AUGO,Aura Minerals Inc.,proposed sale $217K,216622,,https://www.sec.gov/Archives/edgar/data/2152878/000215287826000015/0002152878-26-000015-index.htm,LOW
 2026-12-12T01:41:43+00:00,STAKE_13G,,Butcher Jason Thomas Kelly,filer not parsed (not on watchlist),,,https://www.sec.gov/Archives/edgar/data/1876295/000110465926136652/0001104659-26-136652-index.htm,LOW
 2026-12-12T01:56:30+00:00,FORM_144,PDD,PDD Holdings Inc.,proposed sale $83.09M,83087000,,https://www.sec.gov/Archives/edgar/data/2155119/000215511926000002/0002155119-26-000002-index.htm,MEDIUM
+2026-12-12T02:31:38+00:00,STAKE_13D,,"Centuri Holdings, Inc.","Centuri Holdings, Inc. 6.3%",,,https://www.sec.gov/Archives/edgar/data/1981599/000153949726003324/0001539497-26-003324-index.htm,HIGH
